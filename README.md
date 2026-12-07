@@ -41,6 +41,18 @@
 
 > **关于稳健性**：组合式 purged CV（10 块取 2，45 个切分，1 日 embargo）显示单个「折」的 Pooled AUC 标准差约 0.027、95% 区间约 [0.478, 0.572]，因此上表中 0.01 量级的差异应视为噪声。门控在 Train 类体制下与纯离散度打平，其增量只出现在市场宽度持续性为正的体制里。详见 [模型诊断与改进记录.md](模型诊断与改进记录.md) 第八节。
 
+## K 线形态检索模块
+
+课程要求项，独立于预测管线：[SourceCode/kline_retrieval.py](SourceCode/kline_retrieval.py) 在 20 万个匿名 10 日窗口上实现欧氏距离粗筛（全部窗口）+ 多变量 DTW 精排（Sakoe-Chiba 带宽 2，按路径长度归一），排除自身后输出 Top-K 邻居与对比图。
+
+```powershell
+.\.venv\Scripts\python SourceCode/kline_retrieval.py
+```
+
+产物：`Results/kline_retrieval.json`（邻居索引与两种距离）、`Results/kline_retrieval.png`（查询 vs Top-3 六通道对比）。
+
+库虽带有 `channel_names`（return / opening_gap / body / upper_shadow / lower_shadow / amplitude）与 5 档分位编码，但没有股票 ID、日期与次日标签，**因此不报告任何「近邻上涨比例」**。把面板股票日反查回库的定量结论见诊断文档第十节：语义可对齐，但每个股票日平均对应约 37 个候选窗口，无法唯一定位。
+
 ## 复现
 
 克隆后运行 `git lfs pull` 取回 Parquet 文件。主流程使用 Python 3.13。下面的依赖版本与本地项目环境一致。

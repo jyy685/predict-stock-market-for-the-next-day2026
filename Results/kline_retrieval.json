@@ -1,0 +1,190 @@
+{
+ "library_shape": [
+  200000,
+  10,
+  6
+ ],
+ "channels": [
+  "return",
+  "opening_gap",
+  "body",
+  "upper_shadow",
+  "lower_shadow",
+  "amplitude"
+ ],
+ "n_bins": 5,
+ "window_length": 10,
+ "coarse_screen": 200,
+ "dtw_band": 2,
+ "queries": [
+  {
+   "name": "sustained advance",
+   "index": 361,
+   "neighbours": [
+    {
+     "index": 145570,
+     "euclidean": 11.445523262023926,
+     "dtw": 4.15
+    },
+    {
+     "index": 186439,
+     "euclidean": 9.219544410705566,
+     "dtw": 4.2
+    },
+    {
+     "index": 26536,
+     "euclidean": 11.269427299499512,
+     "dtw": 4.5
+    },
+    {
+     "index": 190374,
+     "euclidean": 9.539392471313477,
+     "dtw": 4.55
+    },
+    {
+     "index": 150402,
+     "euclidean": 10.24695110321045,
+     "dtw": 4.6
+    },
+    {
+     "index": 114836,
+     "euclidean": 10.198039054870605,
+     "dtw": 4.75
+    },
+    {
+     "index": 139486,
+     "euclidean": 11.180339813232422,
+     "dtw": 4.75
+    },
+    {
+     "index": 95243,
+     "euclidean": 11.87434196472168,
+     "dtw": 4.95
+    },
+    {
+     "index": 109043,
+     "euclidean": 10.862780570983887,
+     "dtw": 5.15
+    },
+    {
+     "index": 117722,
+     "euclidean": 12.449899673461914,
+     "dtw": 5.15
+    }
+   ]
+  },
+  {
+   "name": "dip then rebound",
+   "index": 77883,
+   "neighbours": [
+    {
+     "index": 31658,
+     "euclidean": 11.832159996032715,
+     "dtw": 3.65
+    },
+    {
+     "index": 177014,
+     "euclidean": 8.9442720413208,
+     "dtw": 4.0
+    },
+    {
+     "index": 187393,
+     "euclidean": 11.618949890136719,
+     "dtw": 4.2
+    },
+    {
+     "index": 53593,
+     "euclidean": 12.884099006652832,
+     "dtw": 4.65
+    },
+    {
+     "index": 146163,
+     "euclidean": 11.313708305358887,
+     "dtw": 5.05
+    },
+    {
+     "index": 155574,
+     "euclidean": 10.24695110321045,
+     "dtw": 5.1
+    },
+    {
+     "index": 100675,
+     "euclidean": 12.688577651977539,
+     "dtw": 5.2
+    },
+    {
+     "index": 143226,
+     "euclidean": 12.083045959472656,
+     "dtw": 5.3
+    },
+    {
+     "index": 125358,
+     "euclidean": 12.727922439575195,
+     "dtw": 5.3
+    },
+    {
+     "index": 27495,
+     "euclidean": 11.789826393127441,
+     "dtw": 5.55
+    }
+   ]
+  },
+  {
+   "name": "high-amplitude chop",
+   "index": 89560,
+   "neighbours": [
+    {
+     "index": 55266,
+     "euclidean": 11.747340202331543,
+     "dtw": 4.8
+    },
+    {
+     "index": 590,
+     "euclidean": 10.049875259399414,
+     "dtw": 5.05
+    },
+    {
+     "index": 65125,
+     "euclidean": 10.535654067993164,
+     "dtw": 5.55
+    },
+    {
+     "index": 17521,
+     "euclidean": 11.269427299499512,
+     "dtw": 5.55
+    },
+    {
+     "index": 16457,
+     "euclidean": 10.58300495147705,
+     "dtw": 5.6
+    },
+    {
+     "index": 8711,
+     "euclidean": 10.72380542755127,
+     "dtw": 5.75
+    },
+    {
+     "index": 196514,
+     "euclidean": 12.041594505310059,
+     "dtw": 5.75
+    },
+    {
+     "index": 60378,
+     "euclidean": 10.770329475402832,
+     "dtw": 5.8
+    },
+    {
+     "index": 141721,
+     "euclidean": 10.816654205322266,
+     "dtw": 5.85
+    },
+    {
+     "index": 189565,
+     "euclidean": 12.206555366516113,
+     "dtw": 5.85
+    }
+   ]
+  }
+ ],
+ "compliance": "the library has no stock/date/label mapping, so no neighbour up-rate is reported; see experiments/kline_match_audit.py for the identification limit (~37 candidate windows per panel day)."
+}

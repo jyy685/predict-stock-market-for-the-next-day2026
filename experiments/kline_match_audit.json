@@ -1,0 +1,79 @@
+{
+ "library_shape": [
+  200000,
+  10,
+  6
+ ],
+ "channels": [
+  "return",
+  "opening_gap",
+  "body",
+  "upper_shadow",
+  "lower_shadow",
+  "amplitude"
+ ],
+ "sample_days": [
+  180,
+  200,
+  220,
+  240,
+  260,
+  280
+ ],
+ "results": {
+  "abs|per_day|oldest_first": {
+   "rows": 19096,
+   "hit_rate": 0.66129,
+   "unique_rate": 0.03111,
+   "mean_candidates": 38.72
+  },
+  "abs|per_day|newest_first": {
+   "rows": 19096,
+   "hit_rate": 0.66401,
+   "unique_rate": 0.02817,
+   "mean_candidates": 36.86
+  },
+  "abs|global|oldest_first": {
+   "rows": 19096,
+   "hit_rate": 0.65364,
+   "unique_rate": 0.03404,
+   "mean_candidates": 37.34
+  },
+  "abs|global|newest_first": {
+   "rows": 19096,
+   "hit_rate": 0.65024,
+   "unique_rate": 0.02922,
+   "mean_candidates": 35.68
+  },
+  "norm|per_day|oldest_first": {
+   "rows": 19096,
+   "hit_rate": 0.40412,
+   "unique_rate": 0.04179,
+   "mean_candidates": 22.19
+  },
+  "norm|per_day|newest_first": {
+   "rows": 19096,
+   "hit_rate": 0.42035,
+   "unique_rate": 0.04074,
+   "mean_candidates": 24.96
+  },
+  "norm|global|oldest_first": {
+   "rows": 19096,
+   "hit_rate": 0.41647,
+   "unique_rate": 0.04226,
+   "mean_candidates": 21.56
+  },
+  "norm|global|newest_first": {
+   "rows": 19096,
+   "hit_rate": 0.427,
+   "unique_rate": 0.03482,
+   "mean_candidates": 24.32
+  },
+  "permutation_control": {
+   "rows": 19096,
+   "hit_rate": 0.23942,
+   "mean_candidates": 5.34
+  }
+ },
+ "best_configuration": "abs|per_day|newest_first"
+}
