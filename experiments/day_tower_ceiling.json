@@ -1,0 +1,139 @@
+{
+ "label_features": [
+  {
+   "feature": "streak_up2",
+   "partials": [
+    -0.035,
+    -0.097,
+    -0.192
+   ],
+   "holdout": 0.2633,
+   "passes_gate": true
+  },
+  {
+   "feature": "streak_dn2",
+   "partials": [
+    0.026,
+    0.031,
+    0.13
+   ],
+   "holdout": -0.3405,
+   "passes_gate": true
+  },
+  {
+   "feature": "switch_rate",
+   "partials": [
+    -0.034,
+    -0.057,
+    0.011
+   ],
+   "holdout": 0.3503,
+   "passes_gate": false
+  },
+  {
+   "feature": "all_up5",
+   "partials": [
+    -0.155,
+    -0.042,
+    -0.29
+   ],
+   "holdout": 0.0287,
+   "passes_gate": false
+  },
+  {
+   "feature": "all_dn5",
+   "partials": [
+    0.012,
+    -0.121,
+    0.254
+   ],
+   "holdout": 0.0166,
+   "passes_gate": false
+  },
+  {
+   "feature": "upcount_mean",
+   "partials": [
+    -0.107,
+    0.059,
+    -0.269
+   ],
+   "holdout": 0.0253,
+   "passes_gate": false
+  },
+  {
+   "feature": "upcount_sd",
+   "partials": [
+    0.194,
+    0.239,
+    0.089
+   ],
+   "holdout": -0.0391,
+   "passes_gate": true
+  },
+  {
+   "feature": "streak3",
+   "partials": [
+    -0.038,
+    -0.058,
+    -0.176
+   ],
+   "holdout": 0.2601,
+   "passes_gate": false
+  }
+ ],
+ "insample_ceiling": {
+  "B": {
+   "alpha": 10.0,
+   "features": "gated",
+   "pooled_auc": 0.58355
+  },
+  "C": {
+   "alpha": 10.0,
+   "features": "gated",
+   "pooled_auc": 0.62722
+  },
+  "D": {
+   "alpha": 10.0,
+   "features": "gated",
+   "pooled_auc": 0.62232
+  },
+  "E": {
+   "alpha": 10.0,
+   "features": "gated",
+   "pooled_auc": 0.79052
+  }
+ },
+ "recency": {
+  "expanding": {
+   "B": 0.50156,
+   "C": 0.55941,
+   "D": 0.54493,
+   "E": 0.59628
+  },
+  "recent25": {
+   "B": 0.52536,
+   "C": 0.57176,
+   "D": 0.53507,
+   "E": 0.72266
+  },
+  "recent50": {
+   "B": 0.50139,
+   "C": 0.55901,
+   "D": 0.54358,
+   "E": 0.77999
+  },
+  "recent100": {
+   "B": 0.50156,
+   "C": 0.56269,
+   "D": 0.54931,
+   "E": 0.77375
+  },
+  "fixed_gate": {
+   "B": 0.55819,
+   "C": 0.54521,
+   "D": 0.54176,
+   "E": 0.75196
+  }
+ },
+ "metric_note": "pooled 0.80 needs cross-day AUC ~0.82 because cross-day pairs are 94.4% of the metric"
+}
