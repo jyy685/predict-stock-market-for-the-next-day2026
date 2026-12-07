@@ -1,0 +1,42 @@
+{
+  "selected_experiment": "lgbm_stock_only_mkt",
+  "features": [
+    "feature001",
+    "feature002",
+    "feature003",
+    "feature011",
+    "feature012",
+    "feature013",
+    "feature014",
+    "up_lag0",
+    "up_lag1",
+    "up_lag2",
+    "up_lag3",
+    "up_lag4",
+    "missing_up_lag0",
+    "missing_up_lag1",
+    "missing_up_lag2",
+    "missing_up_lag3",
+    "missing_up_lag4",
+    "hl_spread",
+    "oc_body",
+    "chg_x_turn",
+    "chg_x_liq",
+    "up_lag_sum",
+    "mkt_chg_iqr",
+    "mkt_chg_sd",
+    "mkt_up0_rate",
+    "mkt_turn_sd"
+  ],
+  "seed": 20261207,
+  "submission_stats": {
+    "rows": 57138,
+    "min": 0.27234858350206326,
+    "p05": 0.33225313754117114,
+    "median": 0.47566385848490944,
+    "mean": 0.45664191313602664,
+    "p95": 0.5549192536063924,
+    "max": 0.6466676747573847,
+    "std": 0.07401762624506947
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "periods": {
+    "100-149": {
+      "all_stock_iqr": {
+        "pooled_auc": 0.4832821904476135,
+        "day_spearman": -0.05824729891956783,
+        "standardized_coefficients": {
+          "all_stock_iqr": -0.09429556058009676
+        }
+      },
+      "classified_stock_iqr": {
+        "pooled_auc": 0.4823118297981786,
+        "day_spearman": -0.062472989195678265,
+        "standardized_coefficients": {
+          "classified_stock_iqr": -0.09879347010682915
+        }
+      },
+      "within_industry": {
+        "pooled_auc": 0.47617612746317634,
+        "day_spearman": -0.12557022809123647,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.012555568877675482
+        }
+      },
+      "between_industries": {
+        "pooled_auc": 0.5390555334810561,
+        "day_spearman": 0.20653061224489797,
+        "standardized_coefficients": {
+          "between_industries_sd": -0.015690901025345465
+        }
+      },
+      "within_and_between": {
+        "pooled_auc": 0.563437483367973,
+        "day_spearman": 0.3136134453781513,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.05430517219582851,
+          "between_industries_sd": -0.0561027866497476
+        }
+      }
+    },
+    "150-199": {
+      "all_stock_iqr": {
+        "pooled_auc": 0.4796724117388788,
+        "day_spearman": -0.0805282112845138,
+        "standardized_coefficients": {
+          "all_stock_iqr": -0.010079960863667938
+        }
+      },
+      "classified_stock_iqr": {
+        "pooled_auc": 0.4798202614520688,
+        "day_spearman": -0.07995198079231693,
+        "standardized_coefficients": {
+          "classified_stock_iqr": -0.014657382289909274
+        }
+      },
+      "within_industry": {
+        "pooled_auc": 0.525274558671375,
+        "day_spearman": 0.09186074429771908,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.004362668034365168
+        }
+      },
+      "between_industries": {
+        "pooled_auc": 0.5033469143725928,
+        "day_spearman": 0.010612244897959183,
+        "standardized_coefficients": {
+          "between_industries_sd": -0.03936868153388866
+        }
+      },
+      "within_and_between": {
+        "pooled_auc": 0.49004534759903484,
+        "day_spearman": -0.05152460984393757,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.10739424296104289,
+          "between_industries_sd": -0.12670056038698002
+        }
+      }
+    },
+    "200-249": {
+      "all_stock_iqr": {
+        "pooled_auc": 0.5496638990230444,
+        "day_spearman": 0.20297719087635052,
+        "standardized_coefficients": {
+          "all_stock_iqr": 0.023570058843121702
+        }
+      },
+      "classified_stock_iqr": {
+        "pooled_auc": 0.5489008945499573,
+        "day_spearman": 0.2,
+        "standardized_coefficients": {
+          "classified_stock_iqr": 0.019898199628288274
+        }
+      },
+      "within_industry": {
+        "pooled_auc": 0.5377046530131571,
+        "day_spearman": 0.15505402160864346,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.008164189977014995
+        }
+      },
+      "between_industries": {
+        "pooled_auc": 0.43650932827729144,
+        "day_spearman": -0.2568547418967587,
+        "standardized_coefficients": {
+          "between_industries_sd": -0.05355171731301336
+        }
+      },
+      "within_and_between": {
+        "pooled_auc": 0.4576345661254455,
+        "day_spearman": -0.18002400960384152,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.12580459677187739,
+          "between_industries_sd": -0.1513417068963052
+        }
+      }
+    },
+    "official": {
+      "all_stock_iqr": {
+        "pooled_auc": 0.6866753031958586,
+        "day_spearman": 0.4576923076923077,
+        "standardized_coefficients": {
+          "all_stock_iqr": 0.06860807396606376
+        }
+      },
+      "classified_stock_iqr": {
+        "pooled_auc": 0.6923753043340362,
+        "day_spearman": 0.4746153846153846,
+        "standardized_coefficients": {
+          "classified_stock_iqr": 0.06432066717363412
+        }
+      },
+      "within_industry": {
+        "pooled_auc": 0.4591379581527634,
+        "day_spearman": -0.08230769230769232,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.04616671760007539
+        }
+      },
+      "between_industries": {
+        "pooled_auc": 0.5698427708968149,
+        "day_spearman": 0.20230769230769227,
+        "standardized_coefficients": {
+          "between_industries_sd": 0.005275541752222043
+        }
+      },
+      "within_and_between": {
+        "pooled_auc": 0.29926507106316264,
+        "day_spearman": -0.46307692307692305,
+        "standardized_coefficients": {
+          "within_industry_sd": -0.11962253634896527,
+          "between_industries_sd": -0.09113818117731758
+        }
+      }
+    }
+  },
+  "classification_coverage": {
+    "100-149": 0.9851591787120603,
+    "150-199": 0.9926283519819397,
+    "200-249": 0.9892787506810307,
+    "official": 0.9859207276918922
+  },
+  "definition": "Stock-weighted decomposition of same-day cross-sectional variance among classifiable stocks, with standard deviations entered as predictors. All stocks remain in the next-day target and AUC population.",
+  "ridge_alpha": 10,
+  "all_models_daily_auc": 0.5
+}
