@@ -20,6 +20,7 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 from scipy.special import logit, ndtri
+from scipy.stats import rankdata, spearmanr
 from sklearn.metrics import roc_auc_score
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -143,6 +144,34 @@ def pooled_auc(day: pd.DataFrame, score: pd.Series, days: list[int]) -> float:
     if not np.isfinite(values).all():
         raise ValueError("non-finite day score")
     return float(roc_auc_score(labels, np.repeat(values, counts)))
+
+
+def residual_rank(x: np.ndarray, t: np.ndarray) -> np.ndarray:
+    """Ranks after removing the linear calendar trend, so a shared drift cannot fake a signal."""
+    ranks = rankdata(x)
+    design = np.column_stack([np.ones_like(t), t.astype(float)])
+    coef, *_ = np.linalg.lstsq(design, ranks, rcond=None)
+    return ranks - design @ coef
+
+
+def partial_rho(x: np.ndarray, y: np.ndarray, t: np.ndarray) -> float:
+    rx, ry = residual_rank(x, t), residual_rank(y, t)
+    if rx.std() < 1e-12 or ry.std() < 1e-12:
+        return np.nan
+    return float(np.corrcoef(rx, ry)[0, 1])
+
+
+def block_stats(day: pd.DataFrame, feature: str, lo: int, hi: int) -> tuple[float, float]:
+    """Trend-controlled association with the target and the feature's own calendar drift."""
+    mask = (day.index >= lo) & (day.index <= hi)
+    x_raw = day.loc[mask, feature].to_numpy(dtype=float)
+    y_raw = day.loc[mask, "target"].to_numpy(dtype=float)
+    ok = np.isfinite(x_raw) & np.isfinite(y_raw)
+    if ok.sum() < 15 or np.nanstd(x_raw[ok]) < 1e-12:
+        return np.nan, np.nan
+    x, y = x_raw[ok], y_raw[ok]
+    t = np.arange(len(x), dtype=float)
+    return partial_rho(x, y, t), float(spearmanr(x, t).statistic)
 
 
 def purged_combinations(days: np.ndarray, n_blocks: int = 8, k_test: int = 2,

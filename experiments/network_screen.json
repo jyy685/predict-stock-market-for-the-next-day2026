@@ -1,0 +1,314 @@
+{
+ "ranked": [
+  {
+   "feature": "shareholder_nodes",
+   "partials": [
+    -0.22634731527158086,
+    -0.11844219160366383,
+    -0.1773727741218813
+   ],
+   "train_partial": -0.17405409366570868,
+   "max_trend": 0.7822589565692212,
+   "holdout_partial": 0.0083,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "industry_deg_mean",
+   "partials": [
+    -0.014344223578363905,
+    -0.24776670164291867,
+    -0.25317266110961395
+   ],
+   "train_partial": -0.1717611954436322,
+   "max_trend": 0.8707859160291931,
+   "holdout_partial": 0.0863,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "industry_edges",
+   "partials": [
+    -0.07519643764151834,
+    -0.22390798603915144,
+    -0.20605589916820424
+   ],
+   "train_partial": -0.168386774282958,
+   "max_trend": 0.8541289728874722,
+   "holdout_partial": 0.0649,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "industry_nodes",
+   "partials": [
+    -0.08386669731186965,
+    -0.15463997421642378,
+    -0.1372823679650383
+   ],
+   "train_partial": -0.1252630131644439,
+   "max_trend": 0.6641067772438914,
+   "holdout_partial": 0.0083,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_edges",
+   "partials": [
+    -0.19190866695639214,
+    -0.2146188973509759,
+    0.03381594641176193
+   ],
+   "train_partial": -0.12423720596520203,
+   "max_trend": 0.8460998247083661,
+   "holdout_partial": 0.501,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "industry_deg_sd",
+   "partials": [
+    0.07250159630832864,
+    -0.02114384225865169,
+    -0.35763964317794905
+   ],
+   "train_partial": -0.10209396304275736,
+   "max_trend": 0.9002959365856522,
+   "holdout_partial": -0.0304,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_deg_sd",
+   "partials": [
+    0.2240068958859118,
+    -0.015038157431008359,
+    0.05223961046065878
+   ],
+   "train_partial": 0.08706944963852074,
+   "max_trend": 0.7203364662566226,
+   "holdout_partial": 0.1244,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_w_gt1_share",
+   "partials": [
+    0.04824695424951095,
+    0.11007176148402159,
+    0.08005220069071156
+   ],
+   "train_partial": 0.0794569721414147,
+   "max_trend": 0.7058410256737087,
+   "holdout_partial": -0.0205,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_deg_mean",
+   "partials": [
+    -0.021864247668922695,
+    0.12504220897258417,
+    0.1338669024447848
+   ],
+   "train_partial": 0.07901495458281542,
+   "max_trend": 0.973109243697479,
+   "holdout_partial": 0.2908,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "new_share_mean",
+   "partials": [
+    0.009767212459076413,
+    0.03877103383700836,
+    0.18187942773276825
+   ],
+   "train_partial": 0.076805891342951,
+   "max_trend": 0.4916686674669868,
+   "holdout_partial": -0.069,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_w_sd",
+   "partials": [
+    0.02958516028315958,
+    0.06969095797630993,
+    0.13095197863982522
+   ],
+   "train_partial": 0.07674269896643159,
+   "max_trend": 0.4500840336134454,
+   "holdout_partial": -0.1137,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_w_sd",
+   "partials": [
+    0.05883578101238093,
+    0.060695106398845546,
+    0.07917389393420494
+   ],
+   "train_partial": 0.0662349271151438,
+   "max_trend": 0.692564114129652,
+   "holdout_partial": -0.2005,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_w_mean",
+   "partials": [
+    0.04076526408750876,
+    0.05015125313800326,
+    0.10085281800590226
+   ],
+   "train_partial": 0.06392311174380476,
+   "max_trend": 0.7036282070830326,
+   "holdout_partial": -0.0205,
+   "sign_consistent": true,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_deg_mean",
+   "partials": [
+    0.1521745511748077,
+    -0.11162751020506573,
+    0.0991281096639036
+   ],
+   "train_partial": 0.04655838354454852,
+   "max_trend": 0.6891052293925082,
+   "holdout_partial": 0.2807,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_nodes",
+   "partials": [
+    -0.08868943358320491,
+    -0.04891698903210926,
+    0.030828985666174136
+   ],
+   "train_partial": -0.035592478983046676,
+   "max_trend": 0.9958195763313734,
+   "holdout_partial": -0.2202,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "edges_total",
+   "partials": [
+    -0.1256563171661831,
+    0.05259181031427111,
+    -0.008712122842155607
+   ],
+   "train_partial": -0.027258876564689203,
+   "max_trend": 0.9870104927332986,
+   "holdout_partial": 0.3201,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_w_gt1_share",
+   "partials": [
+    -0.04973044517967686,
+    0.13659590902499982,
+    -0.1655663440482775
+   ],
+   "train_partial": -0.026233626734318182,
+   "max_trend": 0.9986554621848739,
+   "holdout_partial": -0.0199,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "shareholder_deg_max",
+   "partials": [
+    -0.027124853612278232,
+    0.0451458797245469,
+    0.04449389086118838
+   ],
+   "train_partial": 0.020838305657819012,
+   "max_trend": 0.8641921144001237,
+   "holdout_partial": 0.2087,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_w_mean",
+   "partials": [
+    -0.08393730632425071,
+    0.05321740405129108,
+    -0.028350877131412572
+   ],
+   "train_partial": -0.019690259801457402,
+   "max_trend": 0.9697478991596639,
+   "holdout_partial": -0.0834,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_deg_max",
+   "partials": [
+    0.12669982357884163,
+    0.044427147401537116,
+    -0.21165087756559137
+   ],
+   "train_partial": -0.013507968861737543,
+   "max_trend": 0.9664073366142691,
+   "holdout_partial": 0.1858,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_edges",
+   "partials": [
+    -0.2180273806780499,
+    0.07954348362921275,
+    0.11086492482741193
+   ],
+   "train_partial": -0.009206324073808397,
+   "max_trend": 0.9932773109243697,
+   "holdout_partial": 0.2977,
+   "sign_consistent": false,
+   "passes_gate": false
+  },
+  {
+   "feature": "analyst_deg_sd",
+   "partials": [
+    -0.07819961686356085,
+    0.04869481423710877,
+    0.040888438241715945
+   ],
+   "train_partial": 0.003794545205087957,
+   "max_trend": 0.9583193277310924,
+   "holdout_partial": 0.2762,
+   "sign_consistent": false,
+   "passes_gate": false
+  }
+ ],
+ "variants": {},
+ "shipped_reference": {
+  "B": 0.55819,
+  "C": 0.54521,
+  "D": 0.54176,
+  "E": 0.75196
+ },
+ "churn_columns": [
+  "shareholder_new_share",
+  "shareholder_w_corr",
+  "shareholder_w_absdiff",
+  "industry_new_share",
+  "industry_w_corr",
+  "industry_w_absdiff",
+  "analyst_new_share",
+  "analyst_w_corr",
+  "analyst_w_absdiff"
+ ],
+ "baseline": {
+  "rolling_mean_pooled": 0.5435,
+  "rolling_worst_pooled": 0.52643,
+  "val_pooled": 0.54973
+ },
+ "max_trend": 0.3
+}
