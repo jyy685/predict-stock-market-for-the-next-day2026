@@ -1,0 +1,130 @@
+{
+ "bin_shallow": {
+  "config": {
+   "kind": "binary",
+   "num_leaves": 15,
+   "max_depth": 4,
+   "n_estimators": 120,
+   "learning_rate": 0.035,
+   "min_child_samples": 500
+  },
+  "folds": {
+   "100-149": {
+    "pooled": 0.546172882654878,
+    "daily": 0.5170854326426523
+   },
+   "150-199": {
+    "pooled": 0.5226732897701747,
+    "daily": 0.5170622229651223
+   },
+   "200-249": {
+    "pooled": 0.5476441837118428,
+    "daily": 0.5247299586642842
+   },
+   "official": {
+    "pooled": 0.4568824795318901,
+    "daily": 0.4706254041078923
+   }
+  },
+  "rolling_daily": 0.51963,
+  "rolling_pooled": 0.53883,
+  "val_daily": 0.47063,
+  "val_pooled": 0.45688
+ },
+ "bin_deep": {
+  "config": {
+   "kind": "binary",
+   "num_leaves": 31,
+   "max_depth": 6,
+   "n_estimators": 250,
+   "learning_rate": 0.03,
+   "min_child_samples": 500
+  },
+  "folds": {
+   "100-149": {
+    "pooled": 0.5512405674517408,
+    "daily": 0.5183739858604223
+   },
+   "150-199": {
+    "pooled": 0.5201667116292701,
+    "daily": 0.5173594253217416
+   },
+   "200-249": {
+    "pooled": 0.5364148341459738,
+    "daily": 0.520125283092032
+   },
+   "official": {
+    "pooled": 0.4794810571329748,
+    "daily": 0.45832363749979754
+   }
+  },
+  "rolling_daily": 0.51862,
+  "rolling_pooled": 0.53594,
+  "val_daily": 0.45832,
+  "val_pooled": 0.47948
+ },
+ "rank_shallow": {
+  "config": {
+   "kind": "ranker",
+   "num_leaves": 15,
+   "max_depth": 4,
+   "n_estimators": 120,
+   "learning_rate": 0.035,
+   "min_child_samples": 500
+  },
+  "folds": {
+   "100-149": {
+    "pooled": 0.5118663040230146,
+    "daily": 0.5035327376018295
+   },
+   "150-199": {
+    "pooled": 0.517586922921631,
+    "daily": 0.5161434930068881
+   },
+   "200-249": {
+    "pooled": 0.5326902274360511,
+    "daily": 0.5248120293163643
+   },
+   "official": {
+    "pooled": 0.3901125723060661,
+    "daily": 0.5134222207015241
+   }
+  },
+  "rolling_daily": 0.51483,
+  "rolling_pooled": 0.52071,
+  "val_daily": 0.51342,
+  "val_pooled": 0.39011
+ },
+ "rank_deep": {
+  "config": {
+   "kind": "ranker",
+   "num_leaves": 31,
+   "max_depth": 6,
+   "n_estimators": 250,
+   "learning_rate": 0.03,
+   "min_child_samples": 500
+  },
+  "folds": {
+   "100-149": {
+    "pooled": 0.5078916199760766,
+    "daily": 0.503799585012762
+   },
+   "150-199": {
+    "pooled": 0.5237333090388844,
+    "daily": 0.5154597753174434
+   },
+   "200-249": {
+    "pooled": 0.5182981785142178,
+    "daily": 0.5215876365380439
+   },
+   "official": {
+    "pooled": 0.577813921736825,
+    "daily": 0.48723700038805967
+   }
+  },
+  "rolling_daily": 0.51362,
+  "rolling_pooled": 0.51664,
+  "val_daily": 0.48724,
+  "val_pooled": 0.57781
+ }
+}

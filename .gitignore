@@ -1,5 +1,7 @@
 /.venv/
 /.venv-*/
+/.piptmp/
+/.tools/
 **/.venv/
 __pycache__/
 *.py[cod]

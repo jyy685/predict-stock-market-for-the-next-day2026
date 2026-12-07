@@ -1,0 +1,1104 @@
+{
+ "core": {
+  "chg_iqr_rel10": 1.0,
+  "chg_iqr_z10": 1.0,
+  "liq_sd_z5": 1.0,
+  "chg_q10_z20": -1.0,
+  "intraday_drift_lag3": -1.0,
+  "sh_nbr_turn_mean_z60": -1.0,
+  "ind_deg_sd_z60": -1.0,
+  "sh_diff_chg_sd_ma5": -1.0
+ },
+ "extra": {
+  "chg_iqr_z20": 1.0,
+  "turn_iqr_z20": 1.0,
+  "chg_med_ma5": 1.0,
+  "breadth_today_lag5": 1.0,
+  "size_mean_lag5": 1.0,
+  "ind_deg_sd": -1.0,
+  "sh_nbr_turn_mean": -1.0,
+  "ana_diff_chg_sd": 1.0
+ },
+ "variants": {
+  "dispersion_only|ridge|a3": {
+   "kind": "ridge",
+   "alpha": 3.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.0134,
+     "pooled_auc": 0.4993
+    },
+    "C": {
+     "spearman": -0.1,
+     "pooled_auc": 0.471
+    },
+    "D": {
+     "spearman": 0.2807,
+     "pooled_auc": 0.5666
+    },
+    "E": {
+     "spearman": 0.1454,
+     "pooled_auc": 0.5564
+    }
+   },
+   "train_rho_mean": 0.0558,
+   "val_rho": 0.1454,
+   "min_rho": -0.1,
+   "all_positive": false
+  },
+  "dispersion_only|ridge|a10": {
+   "kind": "ridge",
+   "alpha": 10.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.0524,
+     "pooled_auc": 0.4911
+    },
+    "C": {
+     "spearman": -0.106,
+     "pooled_auc": 0.468
+    },
+    "D": {
+     "spearman": 0.2842,
+     "pooled_auc": 0.5676
+    },
+    "E": {
+     "spearman": 0.14,
+     "pooled_auc": 0.5548
+    }
+   },
+   "train_rho_mean": 0.0419,
+   "val_rho": 0.14,
+   "min_rho": -0.106,
+   "all_positive": false
+  },
+  "dispersion_only|ridge|a30": {
+   "kind": "ridge",
+   "alpha": 30.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.0784,
+     "pooled_auc": 0.4843
+    },
+    "C": {
+     "spearman": -0.1136,
+     "pooled_auc": 0.4643
+    },
+    "D": {
+     "spearman": 0.2932,
+     "pooled_auc": 0.5698
+    },
+    "E": {
+     "spearman": 0.1408,
+     "pooled_auc": 0.5547
+    }
+   },
+   "train_rho_mean": 0.0337,
+   "val_rho": 0.1408,
+   "min_rho": -0.1136,
+   "all_positive": false
+  },
+  "dispersion_only|ridge|a100": {
+   "kind": "ridge",
+   "alpha": 100.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.0978,
+     "pooled_auc": 0.4799
+    },
+    "C": {
+     "spearman": -0.0996,
+     "pooled_auc": 0.4668
+    },
+    "D": {
+     "spearman": 0.286,
+     "pooled_auc": 0.5682
+    },
+    "E": {
+     "spearman": 0.1554,
+     "pooled_auc": 0.5598
+    }
+   },
+   "train_rho_mean": 0.0295,
+   "val_rho": 0.1554,
+   "min_rho": -0.0996,
+   "all_positive": false
+  },
+  "dispersion_only|ridge|a300": {
+   "kind": "ridge",
+   "alpha": 300.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.1149,
+     "pooled_auc": 0.4761
+    },
+    "C": {
+     "spearman": -0.0995,
+     "pooled_auc": 0.4669
+    },
+    "D": {
+     "spearman": 0.2861,
+     "pooled_auc": 0.5685
+    },
+    "E": {
+     "spearman": 0.1646,
+     "pooled_auc": 0.5629
+    }
+   },
+   "train_rho_mean": 0.0239,
+   "val_rho": 0.1646,
+   "min_rho": -0.1149,
+   "all_positive": false
+  },
+  "dispersion_only|ridge|a1000": {
+   "kind": "ridge",
+   "alpha": 1000.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.1178,
+     "pooled_auc": 0.4754
+    },
+    "C": {
+     "spearman": -0.0812,
+     "pooled_auc": 0.4725
+    },
+    "D": {
+     "spearman": 0.2739,
+     "pooled_auc": 0.5657
+    },
+    "E": {
+     "spearman": 0.1577,
+     "pooled_auc": 0.5595
+    }
+   },
+   "train_rho_mean": 0.025,
+   "val_rho": 0.1577,
+   "min_rho": -0.1178,
+   "all_positive": false
+  },
+  "dispersion_only|ridge|a3000": {
+   "kind": "ridge",
+   "alpha": 3000.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.1171,
+     "pooled_auc": 0.476
+    },
+    "C": {
+     "spearman": -0.0759,
+     "pooled_auc": 0.474
+    },
+    "D": {
+     "spearman": 0.2771,
+     "pooled_auc": 0.5666
+    },
+    "E": {
+     "spearman": 0.1577,
+     "pooled_auc": 0.5595
+    }
+   },
+   "train_rho_mean": 0.028,
+   "val_rho": 0.1577,
+   "min_rho": -0.1171,
+   "all_positive": false
+  },
+  "dispersion_only|composite": {
+   "kind": "composite",
+   "alpha": null,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.1633,
+     "pooled_auc": 0.5338
+    },
+    "C": {
+     "spearman": 0.2459,
+     "pooled_auc": 0.568
+    },
+    "D": {
+     "spearman": 0.3364,
+     "pooled_auc": 0.5803
+    },
+    "E": {
+     "spearman": 0.2062,
+     "pooled_auc": 0.5798
+    }
+   },
+   "train_rho_mean": 0.2485,
+   "val_rho": 0.2062,
+   "min_rho": 0.1633,
+   "all_positive": true
+  },
+  "tail_and_drift|ridge|a3": {
+   "kind": "ridge",
+   "alpha": 3.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2382,
+     "pooled_auc": 0.4356
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.0289,
+   "val_rho": 0.0515,
+   "min_rho": -0.2382,
+   "all_positive": false
+  },
+  "tail_and_drift|ridge|a10": {
+   "kind": "ridge",
+   "alpha": 10.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2409,
+     "pooled_auc": 0.4351
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.028,
+   "val_rho": 0.0515,
+   "min_rho": -0.2409,
+   "all_positive": false
+  },
+  "tail_and_drift|ridge|a30": {
+   "kind": "ridge",
+   "alpha": 30.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2424,
+     "pooled_auc": 0.4351
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.0275,
+   "val_rho": 0.0515,
+   "min_rho": -0.2424,
+   "all_positive": false
+  },
+  "tail_and_drift|ridge|a100": {
+   "kind": "ridge",
+   "alpha": 100.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2419,
+     "pooled_auc": 0.4352
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.0276,
+   "val_rho": 0.0515,
+   "min_rho": -0.2419,
+   "all_positive": false
+  },
+  "tail_and_drift|ridge|a300": {
+   "kind": "ridge",
+   "alpha": 300.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2444,
+     "pooled_auc": 0.4345
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.0268,
+   "val_rho": 0.0515,
+   "min_rho": -0.2444,
+   "all_positive": false
+  },
+  "tail_and_drift|ridge|a1000": {
+   "kind": "ridge",
+   "alpha": 1000.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2521,
+     "pooled_auc": 0.4329
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.0242,
+   "val_rho": 0.0515,
+   "min_rho": -0.2521,
+   "all_positive": false
+  },
+  "tail_and_drift|ridge|a3000": {
+   "kind": "ridge",
+   "alpha": 3000.0,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": -0.2521,
+     "pooled_auc": 0.4329
+    },
+    "C": {
+     "spearman": 0.1089,
+     "pooled_auc": 0.526
+    },
+    "D": {
+     "spearman": 0.2159,
+     "pooled_auc": 0.5527
+    },
+    "E": {
+     "spearman": 0.0515,
+     "pooled_auc": 0.5069
+    }
+   },
+   "train_rho_mean": 0.0242,
+   "val_rho": 0.0515,
+   "min_rho": -0.2521,
+   "all_positive": false
+  },
+  "tail_and_drift|composite": {
+   "kind": "composite",
+   "alpha": null,
+   "k": 2,
+   "blocks": {
+    "B": {
+     "spearman": 0.2091,
+     "pooled_auc": 0.5575
+    },
+    "C": {
+     "spearman": 0.102,
+     "pooled_auc": 0.5251
+    },
+    "D": {
+     "spearman": 0.2481,
+     "pooled_auc": 0.561
+    },
+    "E": {
+     "spearman": 0.0277,
+     "pooled_auc": 0.4992
+    }
+   },
+   "train_rho_mean": 0.1864,
+   "val_rho": 0.0277,
+   "min_rho": 0.0277,
+   "all_positive": true
+  },
+  "network_only|ridge|a3": {
+   "kind": "ridge",
+   "alpha": 3.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.0827,
+     "pooled_auc": 0.5117
+    },
+    "C": {
+     "spearman": -0.1839,
+     "pooled_auc": 0.452
+    },
+    "D": {
+     "spearman": 0.3309,
+     "pooled_auc": 0.5862
+    },
+    "E": {
+     "spearman": 0.45,
+     "pooled_auc": 0.6837
+    }
+   },
+   "train_rho_mean": 0.0766,
+   "val_rho": 0.45,
+   "min_rho": -0.1839,
+   "all_positive": false
+  },
+  "network_only|ridge|a10": {
+   "kind": "ridge",
+   "alpha": 10.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.0743,
+     "pooled_auc": 0.5097
+    },
+    "C": {
+     "spearman": -0.1839,
+     "pooled_auc": 0.452
+    },
+    "D": {
+     "spearman": 0.3309,
+     "pooled_auc": 0.5862
+    },
+    "E": {
+     "spearman": 0.4462,
+     "pooled_auc": 0.6824
+    }
+   },
+   "train_rho_mean": 0.0738,
+   "val_rho": 0.4462,
+   "min_rho": -0.1839,
+   "all_positive": false
+  },
+  "network_only|ridge|a30": {
+   "kind": "ridge",
+   "alpha": 30.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.0522,
+     "pooled_auc": 0.5059
+    },
+    "C": {
+     "spearman": -0.1839,
+     "pooled_auc": 0.452
+    },
+    "D": {
+     "spearman": 0.332,
+     "pooled_auc": 0.5865
+    },
+    "E": {
+     "spearman": 0.4454,
+     "pooled_auc": 0.684
+    }
+   },
+   "train_rho_mean": 0.0668,
+   "val_rho": 0.4454,
+   "min_rho": -0.1839,
+   "all_positive": false
+  },
+  "network_only|ridge|a100": {
+   "kind": "ridge",
+   "alpha": 100.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.0297,
+     "pooled_auc": 0.5032
+    },
+    "C": {
+     "spearman": -0.1838,
+     "pooled_auc": 0.4525
+    },
+    "D": {
+     "spearman": 0.3336,
+     "pooled_auc": 0.5868
+    },
+    "E": {
+     "spearman": 0.4454,
+     "pooled_auc": 0.6857
+    }
+   },
+   "train_rho_mean": 0.0598,
+   "val_rho": 0.4454,
+   "min_rho": -0.1838,
+   "all_positive": false
+  },
+  "network_only|ridge|a300": {
+   "kind": "ridge",
+   "alpha": 300.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.0038,
+     "pooled_auc": 0.4987
+    },
+    "C": {
+     "spearman": -0.1866,
+     "pooled_auc": 0.4519
+    },
+    "D": {
+     "spearman": 0.3433,
+     "pooled_auc": 0.5893
+    },
+    "E": {
+     "spearman": 0.4277,
+     "pooled_auc": 0.6769
+    }
+   },
+   "train_rho_mean": 0.0535,
+   "val_rho": 0.4277,
+   "min_rho": -0.1866,
+   "all_positive": false
+  },
+  "network_only|ridge|a1000": {
+   "kind": "ridge",
+   "alpha": 1000.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.0245,
+     "pooled_auc": 0.4926
+    },
+    "C": {
+     "spearman": -0.183,
+     "pooled_auc": 0.4531
+    },
+    "D": {
+     "spearman": 0.3416,
+     "pooled_auc": 0.5889
+    },
+    "E": {
+     "spearman": 0.3808,
+     "pooled_auc": 0.6588
+    }
+   },
+   "train_rho_mean": 0.0447,
+   "val_rho": 0.3808,
+   "min_rho": -0.183,
+   "all_positive": false
+  },
+  "network_only|ridge|a3000": {
+   "kind": "ridge",
+   "alpha": 3000.0,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": -0.0336,
+     "pooled_auc": 0.4905
+    },
+    "C": {
+     "spearman": -0.1849,
+     "pooled_auc": 0.4528
+    },
+    "D": {
+     "spearman": 0.3442,
+     "pooled_auc": 0.5896
+    },
+    "E": {
+     "spearman": 0.3823,
+     "pooled_auc": 0.6591
+    }
+   },
+   "train_rho_mean": 0.0419,
+   "val_rho": 0.3823,
+   "min_rho": -0.1849,
+   "all_positive": false
+  },
+  "network_only|composite": {
+   "kind": "composite",
+   "alpha": null,
+   "k": 3,
+   "blocks": {
+    "B": {
+     "spearman": 0.1537,
+     "pooled_auc": 0.5261
+    },
+    "C": {
+     "spearman": 0.1642,
+     "pooled_auc": 0.5383
+    },
+    "D": {
+     "spearman": 0.3282,
+     "pooled_auc": 0.5851
+    },
+    "E": {
+     "spearman": 0.3408,
+     "pooled_auc": 0.6411
+    }
+   },
+   "train_rho_mean": 0.2154,
+   "val_rho": 0.3408,
+   "min_rho": 0.1537,
+   "all_positive": true
+  },
+  "core8|ridge|a3": {
+   "kind": "ridge",
+   "alpha": 3.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": 0.0302,
+     "pooled_auc": 0.4991
+    },
+    "C": {
+     "spearman": -0.1129,
+     "pooled_auc": 0.4678
+    },
+    "D": {
+     "spearman": 0.5295,
+     "pooled_auc": 0.6349
+    },
+    "E": {
+     "spearman": 0.2292,
+     "pooled_auc": 0.5884
+    }
+   },
+   "train_rho_mean": 0.1489,
+   "val_rho": 0.2292,
+   "min_rho": -0.1129,
+   "all_positive": false
+  },
+  "core8|ridge|a10": {
+   "kind": "ridge",
+   "alpha": 10.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": 0.0293,
+     "pooled_auc": 0.4998
+    },
+    "C": {
+     "spearman": -0.1221,
+     "pooled_auc": 0.465
+    },
+    "D": {
+     "spearman": 0.5289,
+     "pooled_auc": 0.6348
+    },
+    "E": {
+     "spearman": 0.2331,
+     "pooled_auc": 0.5906
+    }
+   },
+   "train_rho_mean": 0.1454,
+   "val_rho": 0.2331,
+   "min_rho": -0.1221,
+   "all_positive": false
+  },
+  "core8|ridge|a30": {
+   "kind": "ridge",
+   "alpha": 30.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": 0.0016,
+     "pooled_auc": 0.4942
+    },
+    "C": {
+     "spearman": -0.1303,
+     "pooled_auc": 0.4634
+    },
+    "D": {
+     "spearman": 0.5266,
+     "pooled_auc": 0.6342
+    },
+    "E": {
+     "spearman": 0.2946,
+     "pooled_auc": 0.6138
+    }
+   },
+   "train_rho_mean": 0.1326,
+   "val_rho": 0.2946,
+   "min_rho": -0.1303,
+   "all_positive": false
+  },
+  "core8|ridge|a100": {
+   "kind": "ridge",
+   "alpha": 100.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": -0.0163,
+     "pooled_auc": 0.4916
+    },
+    "C": {
+     "spearman": -0.1336,
+     "pooled_auc": 0.4634
+    },
+    "D": {
+     "spearman": 0.5362,
+     "pooled_auc": 0.6361
+    },
+    "E": {
+     "spearman": 0.37,
+     "pooled_auc": 0.6419
+    }
+   },
+   "train_rho_mean": 0.1288,
+   "val_rho": 0.37,
+   "min_rho": -0.1336,
+   "all_positive": false
+  },
+  "core8|ridge|a300": {
+   "kind": "ridge",
+   "alpha": 300.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": -0.0587,
+     "pooled_auc": 0.4827
+    },
+    "C": {
+     "spearman": -0.1243,
+     "pooled_auc": 0.4659
+    },
+    "D": {
+     "spearman": 0.5401,
+     "pooled_auc": 0.6369
+    },
+    "E": {
+     "spearman": 0.4023,
+     "pooled_auc": 0.6564
+    }
+   },
+   "train_rho_mean": 0.119,
+   "val_rho": 0.4023,
+   "min_rho": -0.1243,
+   "all_positive": false
+  },
+  "core8|ridge|a1000": {
+   "kind": "ridge",
+   "alpha": 1000.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": -0.0597,
+     "pooled_auc": 0.4829
+    },
+    "C": {
+     "spearman": -0.096,
+     "pooled_auc": 0.473
+    },
+    "D": {
+     "spearman": 0.5375,
+     "pooled_auc": 0.6364
+    },
+    "E": {
+     "spearman": 0.4054,
+     "pooled_auc": 0.6601
+    }
+   },
+   "train_rho_mean": 0.1273,
+   "val_rho": 0.4054,
+   "min_rho": -0.096,
+   "all_positive": false
+  },
+  "core8|ridge|a3000": {
+   "kind": "ridge",
+   "alpha": 3000.0,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": -0.0697,
+     "pooled_auc": 0.4806
+    },
+    "C": {
+     "spearman": -0.1076,
+     "pooled_auc": 0.47
+    },
+    "D": {
+     "spearman": 0.5358,
+     "pooled_auc": 0.6361
+    },
+    "E": {
+     "spearman": 0.3838,
+     "pooled_auc": 0.6508
+    }
+   },
+   "train_rho_mean": 0.1195,
+   "val_rho": 0.3838,
+   "min_rho": -0.1076,
+   "all_positive": false
+  },
+  "core8|composite": {
+   "kind": "composite",
+   "alpha": null,
+   "k": 8,
+   "blocks": {
+    "B": {
+     "spearman": 0.1945,
+     "pooled_auc": 0.5418
+    },
+    "C": {
+     "spearman": 0.2383,
+     "pooled_auc": 0.562
+    },
+    "D": {
+     "spearman": 0.5552,
+     "pooled_auc": 0.6395
+    },
+    "E": {
+     "spearman": 0.5562,
+     "pooled_auc": 0.7269
+    }
+   },
+   "train_rho_mean": 0.3293,
+   "val_rho": 0.5562,
+   "min_rho": 0.1945,
+   "all_positive": true
+  },
+  "core8_plus|ridge|a3": {
+   "kind": "ridge",
+   "alpha": 3.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0705,
+     "pooled_auc": 0.507
+    },
+    "C": {
+     "spearman": 0.0198,
+     "pooled_auc": 0.5079
+    },
+    "D": {
+     "spearman": 0.2211,
+     "pooled_auc": 0.563
+    },
+    "E": {
+     "spearman": 0.0477,
+     "pooled_auc": 0.5188
+    }
+   },
+   "train_rho_mean": 0.1038,
+   "val_rho": 0.0477,
+   "min_rho": 0.0198,
+   "all_positive": true
+  },
+  "core8_plus|ridge|a10": {
+   "kind": "ridge",
+   "alpha": 10.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0613,
+     "pooled_auc": 0.5051
+    },
+    "C": {
+     "spearman": 0.0249,
+     "pooled_auc": 0.5084
+    },
+    "D": {
+     "spearman": 0.2643,
+     "pooled_auc": 0.5737
+    },
+    "E": {
+     "spearman": 0.0385,
+     "pooled_auc": 0.515
+    }
+   },
+   "train_rho_mean": 0.1168,
+   "val_rho": 0.0385,
+   "min_rho": 0.0249,
+   "all_positive": true
+  },
+  "core8_plus|ridge|a30": {
+   "kind": "ridge",
+   "alpha": 30.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0432,
+     "pooled_auc": 0.5008
+    },
+    "C": {
+     "spearman": 0.0151,
+     "pooled_auc": 0.504
+    },
+    "D": {
+     "spearman": 0.3108,
+     "pooled_auc": 0.5855
+    },
+    "E": {
+     "spearman": 0.0485,
+     "pooled_auc": 0.5186
+    }
+   },
+   "train_rho_mean": 0.123,
+   "val_rho": 0.0485,
+   "min_rho": 0.0151,
+   "all_positive": true
+  },
+  "core8_plus|ridge|a100": {
+   "kind": "ridge",
+   "alpha": 100.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0155,
+     "pooled_auc": 0.495
+    },
+    "C": {
+     "spearman": -0.0078,
+     "pooled_auc": 0.4966
+    },
+    "D": {
+     "spearman": 0.3613,
+     "pooled_auc": 0.598
+    },
+    "E": {
+     "spearman": 0.1469,
+     "pooled_auc": 0.5596
+    }
+   },
+   "train_rho_mean": 0.123,
+   "val_rho": 0.1469,
+   "min_rho": -0.0078,
+   "all_positive": false
+  },
+  "core8_plus|ridge|a300": {
+   "kind": "ridge",
+   "alpha": 300.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0163,
+     "pooled_auc": 0.4961
+    },
+    "C": {
+     "spearman": 0.0145,
+     "pooled_auc": 0.5021
+    },
+    "D": {
+     "spearman": 0.3952,
+     "pooled_auc": 0.6063
+    },
+    "E": {
+     "spearman": 0.1731,
+     "pooled_auc": 0.5681
+    }
+   },
+   "train_rho_mean": 0.142,
+   "val_rho": 0.1731,
+   "min_rho": 0.0145,
+   "all_positive": true
+  },
+  "core8_plus|ridge|a1000": {
+   "kind": "ridge",
+   "alpha": 1000.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0233,
+     "pooled_auc": 0.4982
+    },
+    "C": {
+     "spearman": 0.0463,
+     "pooled_auc": 0.5099
+    },
+    "D": {
+     "spearman": 0.437,
+     "pooled_auc": 0.6169
+    },
+    "E": {
+     "spearman": 0.2231,
+     "pooled_auc": 0.5874
+    }
+   },
+   "train_rho_mean": 0.1689,
+   "val_rho": 0.2231,
+   "min_rho": 0.0233,
+   "all_positive": true
+  },
+  "core8_plus|ridge|a3000": {
+   "kind": "ridge",
+   "alpha": 3000.0,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.0221,
+     "pooled_auc": 0.4983
+    },
+    "C": {
+     "spearman": 0.0456,
+     "pooled_auc": 0.5091
+    },
+    "D": {
+     "spearman": 0.4379,
+     "pooled_auc": 0.6165
+    },
+    "E": {
+     "spearman": 0.2323,
+     "pooled_auc": 0.5899
+    }
+   },
+   "train_rho_mean": 0.1685,
+   "val_rho": 0.2323,
+   "min_rho": 0.0221,
+   "all_positive": true
+  },
+  "core8_plus|composite": {
+   "kind": "composite",
+   "alpha": null,
+   "k": 16,
+   "blocks": {
+    "B": {
+     "spearman": 0.3012,
+     "pooled_auc": 0.5613
+    },
+    "C": {
+     "spearman": 0.2703,
+     "pooled_auc": 0.5697
+    },
+    "D": {
+     "spearman": 0.4833,
+     "pooled_auc": 0.625
+    },
+    "E": {
+     "spearman": 0.3954,
+     "pooled_auc": 0.6577
+    }
+   },
+   "train_rho_mean": 0.3516,
+   "val_rho": 0.3954,
+   "min_rho": 0.2703,
+   "all_positive": true
+  }
+ }
+}

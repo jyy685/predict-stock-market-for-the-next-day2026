@@ -5,12 +5,39 @@
 | 路径 | 内容 |
 | --- | --- |
 | `SourceCode/` | 网络特征构建、核心模型训练和提交文件生成 |
-| `Features/` | 已构建的股票网络特征 |
+| `Features/` | 已构建的股票网络特征与日度特征表 |
 | `Model/`、`Results/` | 已保存的模型、配置和消融结果 |
-| `experiments/` | 训练窗口、市场分散度、历史量价、成对排序和 TabM 对照实验 |
+| `experiments/` | 训练窗口、市场分散度、历史量价、成对排序、TabM 对照及双塔/诊断实验 |
 | `Train.parquet`、`Validation.parquet`、`Test.parquet`、`Relation.parquet` | 课程面板和关系数据 |
 | `Feature_dictionary.csv`、`Kline_history.npz` | 特征字典和匿名 K 线窗口库 |
 | `Submission_sample.csv`、`Submission.csv` | 官方格式模板和当前项目预测 |
+
+## 双塔模型（第二轮改进）
+
+对数据生成机制与评测指标的关键诊断见 [模型诊断与改进记录.md](模型诊断与改进记录.md)，核心结论：
+
+1. 342 个特征全部按日做了截面标准化，**市场方向信息在源头被移除**，唯一保留的日度方向信息是标签滞后 `up_lag0..4`（即市场宽度）。
+2. Pooled ROC-AUC 约 94% 由「跨日排序」决定，日内个股排序仅约 5% 权重。
+3. Test 是稀疏采样（≥12 个交易日间隔），任何按面板日 shift/rolling 的特征都会在 Test 上失真。
+
+据此实现 [SourceCode/two_tower.py](SourceCode/two_tower.py)：
+
+- **日度塔**：`disp3` 截面离散度（`chg_iqr, turn_iqr, liq_sd`）+ 体制门控的市场宽度。门控用「相邻标签滞后列的截面相关」这一每天都可算、Test 日也算得出的**体制探针**，自动在「宽度反转」与「宽度持续」之间换向。
+- **日内塔**：浅层 LightGBM lambdarank（15 叶/深度 4/120 轮）。
+- **β 选择**：脚本内置四条门槛（滚动均值/最差折 Pooled、验证 Pooled/Daily 均优于首版），在满足者中取滚动 Pooled 最大。
+
+复现（一条命令即可写出合规 `Submission.csv`、`Results/two_tower.json` 与模型）：
+
+```powershell
+.\.venv\Scripts\python SourceCode\two_tower.py
+```
+
+| 模型 | 滚动 B/C/D | 滚动均值 | 滚动最差折 | 验证 Pooled | 验证 Daily |
+| --- | --- | --- | --- | --- | --- |
+| 首版 `lgbm_stock_only_mkt` | 0.5264/0.5515/0.5526 | 0.5435 | 0.5264 | 0.5497 | 0.5035 |
+| 双塔（β=0.25，自动选中） | 0.5537/0.5486/0.5480 | **0.5501** | **0.5480** | **0.7495** | **0.5063** |
+
+首版提交已备份为 `Submission_round1_baseline.csv`。
 
 ## 复现
 
@@ -24,6 +51,6 @@ python -m venv .venv
 .\.venv\Scripts\python SourceCode/train_and_submit.py --out outputs/reproduced
 ```
 
-重建网络缓存时运行 `python SourceCode/build_network_features.py`。补充实验的输入、额外依赖和命令见 `experiments/` 中各脚本顶部说明。部分补充实验需要早期因子或行业实验的中间表；同目录保留了这些对照的已计算结果。
+重建网络缓存时运行 `python SourceCode/build_network_features.py`；重建日度特征缓存时运行 `python SourceCode/day_features.py`（生成 `Features/day_table.parquet`，供 `experiments/` 中部分脚本使用，未纳入版本库）。补充实验的输入、额外依赖和命令见 `experiments/` 中各脚本顶部说明。部分补充实验需要早期因子或行业实验的中间表；同目录保留了这些对照的已计算结果。
 
 [Kaggle 赛题与数据说明](https://www.kaggle.com/competitions/predict-stock-market-for-the-next-day2026/overview)
