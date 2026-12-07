@@ -1,0 +1,278 @@
+{
+ "variants": {
+  "dispersion_only": {
+   "100-149": 0.55245,
+   "150-199": 0.54742,
+   "200-249": 0.54016,
+   "official": 0.6915
+  },
+  "fixed_gate": {
+   "100-149": 0.55819,
+   "150-199": 0.54521,
+   "200-249": 0.54176,
+   "official": 0.75196
+  },
+  "learned_a10": {
+   "100-149": 0.49556,
+   "150-199": 0.5112,
+   "200-249": 0.5077,
+   "official": 0.42873
+  },
+  "learned_sim_a10": {
+   "100-149": 0.48411,
+   "150-199": 0.54791,
+   "200-249": 0.47615,
+   "official": 0.32238
+  },
+  "learned_a30": {
+   "100-149": 0.49814,
+   "150-199": 0.5152,
+   "200-249": 0.50499,
+   "official": 0.44689
+  },
+  "learned_sim_a30": {
+   "100-149": 0.48757,
+   "150-199": 0.54132,
+   "200-249": 0.47229,
+   "official": 0.31813
+  },
+  "learned_a100": {
+   "100-149": 0.50156,
+   "150-199": 0.51546,
+   "200-249": 0.50704,
+   "official": 0.46797
+  },
+  "learned_sim_a100": {
+   "100-149": 0.4753,
+   "150-199": 0.53769,
+   "200-249": 0.46946,
+   "official": 0.31341
+  },
+  "learned_a300": {
+   "100-149": 0.49096,
+   "150-199": 0.51463,
+   "200-249": 0.50688,
+   "official": 0.51114
+  },
+  "learned_sim_a300": {
+   "100-149": 0.46784,
+   "150-199": 0.53486,
+   "200-249": 0.46868,
+   "official": 0.31226
+  },
+  "learned_a1000": {
+   "100-149": 0.48161,
+   "150-199": 0.51537,
+   "200-249": 0.51129,
+   "official": 0.57324
+  },
+  "learned_sim_a1000": {
+   "100-149": 0.46423,
+   "150-199": 0.52609,
+   "200-249": 0.46626,
+   "official": 0.31281
+  },
+  "learned_a3000": {
+   "100-149": 0.47881,
+   "150-199": 0.51627,
+   "200-249": 0.51185,
+   "official": 0.60438
+  },
+  "learned_sim_a3000": {
+   "100-149": 0.46476,
+   "150-199": 0.52493,
+   "200-249": 0.4646,
+   "official": 0.31785
+  }
+ },
+ "coefficients": {
+  "learned_a10": {
+   "dispersion": 0.0863,
+   "breadth": -0.0931,
+   "ac_smooth10_x_breadth": -0.0262,
+   "ac_smooth10": 0.1101,
+   "ac_x_breadth": -0.0299,
+   "ac": -0.1131,
+   "chg_iqr_x_breadth": 0.0116,
+   "chg_iqr": 0.0326,
+   "turn_iqr_x_breadth": 0.0373,
+   "turn_iqr": 0.0488,
+   "liq_sd_x_breadth": 0.0316,
+   "liq_sd": -0.0738
+  },
+  "learned_sim_a10": {
+   "dispersion": -0.0204,
+   "breadth": -0.0013,
+   "ac_smooth10_x_breadth": -0.1546,
+   "ac_smooth10": 0.1291,
+   "ac_x_breadth": -0.0439,
+   "ac": -0.0232,
+   "chg_iqr_x_breadth": -0.0423,
+   "chg_iqr": 0.1193,
+   "turn_iqr_x_breadth": 0.0208,
+   "turn_iqr": 0.1119,
+   "liq_sd_x_breadth": 0.0048,
+   "liq_sd": 0.0061
+  },
+  "learned_a30": {
+   "dispersion": 0.0736,
+   "breadth": -0.0768,
+   "ac_smooth10_x_breadth": -0.0224,
+   "ac_smooth10": 0.0959,
+   "ac_x_breadth": -0.0332,
+   "ac": -0.0967,
+   "chg_iqr_x_breadth": 0.0087,
+   "chg_iqr": 0.0354,
+   "turn_iqr_x_breadth": 0.0357,
+   "turn_iqr": 0.0456,
+   "liq_sd_x_breadth": 0.0321,
+   "liq_sd": -0.0641
+  },
+  "learned_sim_a30": {
+   "dispersion": 0.0067,
+   "breadth": -0.0024,
+   "ac_smooth10_x_breadth": -0.139,
+   "ac_smooth10": 0.1126,
+   "ac_x_breadth": -0.0428,
+   "ac": -0.016,
+   "chg_iqr_x_breadth": -0.0355,
+   "chg_iqr": 0.0919,
+   "turn_iqr_x_breadth": 0.0194,
+   "turn_iqr": 0.0869,
+   "liq_sd_x_breadth": 0.0017,
+   "liq_sd": 0.0014
+  },
+  "learned_a100": {
+   "dispersion": 0.0536,
+   "breadth": -0.0475,
+   "ac_smooth10_x_breadth": -0.0153,
+   "ac_smooth10": 0.0668,
+   "ac_x_breadth": -0.0337,
+   "ac": -0.0641,
+   "chg_iqr_x_breadth": 0.0058,
+   "chg_iqr": 0.0338,
+   "turn_iqr_x_breadth": 0.0296,
+   "turn_iqr": 0.0364,
+   "liq_sd_x_breadth": 0.03,
+   "liq_sd": -0.0457
+  },
+  "learned_sim_a100": {
+   "dispersion": 0.0269,
+   "breadth": -0.0059,
+   "ac_smooth10_x_breadth": -0.1046,
+   "ac_smooth10": 0.079,
+   "ac_x_breadth": -0.0407,
+   "ac": -0.0042,
+   "chg_iqr_x_breadth": -0.0217,
+   "chg_iqr": 0.0557,
+   "turn_iqr_x_breadth": 0.0158,
+   "turn_iqr": 0.056,
+   "liq_sd_x_breadth": 0.0006,
+   "liq_sd": 0.0003
+  },
+  "learned_a300": {
+   "dispersion": 0.0339,
+   "breadth": -0.0221,
+   "ac_smooth10_x_breadth": -0.0083,
+   "ac_smooth10": 0.0363,
+   "ac_x_breadth": -0.025,
+   "ac": -0.0325,
+   "chg_iqr_x_breadth": 0.0047,
+   "chg_iqr": 0.0246,
+   "turn_iqr_x_breadth": 0.0188,
+   "turn_iqr": 0.0244,
+   "liq_sd_x_breadth": 0.0221,
+   "liq_sd": -0.0262
+  },
+  "learned_sim_a300": {
+   "dispersion": 0.024,
+   "breadth": -0.0087,
+   "ac_smooth10_x_breadth": -0.064,
+   "ac_smooth10": 0.0432,
+   "ac_x_breadth": -0.0338,
+   "ac": 0.0039,
+   "chg_iqr_x_breadth": -0.0093,
+   "chg_iqr": 0.0285,
+   "turn_iqr_x_breadth": 0.0097,
+   "turn_iqr": 0.0319,
+   "liq_sd_x_breadth": 0.0002,
+   "liq_sd": 0.0001
+  },
+  "learned_a1000": {
+   "dispersion": 0.0161,
+   "breadth": -0.0072,
+   "ac_smooth10_x_breadth": -0.003,
+   "ac_smooth10": 0.0141,
+   "ac_x_breadth": -0.0118,
+   "ac": -0.0117,
+   "chg_iqr_x_breadth": 0.0029,
+   "chg_iqr": 0.0124,
+   "turn_iqr_x_breadth": 0.0081,
+   "turn_iqr": 0.012,
+   "liq_sd_x_breadth": 0.0109,
+   "liq_sd": -0.0107
+  },
+  "learned_sim_a1000": {
+   "dispersion": 0.0118,
+   "breadth": -0.0072,
+   "ac_smooth10_x_breadth": -0.0288,
+   "ac_smooth10": 0.0169,
+   "ac_x_breadth": -0.0199,
+   "ac": 0.0047,
+   "chg_iqr_x_breadth": -0.0029,
+   "chg_iqr": 0.0107,
+   "turn_iqr_x_breadth": 0.0034,
+   "turn_iqr": 0.0133,
+   "liq_sd_x_breadth": 0.0001,
+   "liq_sd": 0.0
+  },
+  "learned_a3000": {
+   "dispersion": 0.0066,
+   "breadth": -0.0023,
+   "ac_smooth10_x_breadth": -0.001,
+   "ac_smooth10": 0.0051,
+   "ac_x_breadth": -0.0046,
+   "ac": -0.0041,
+   "chg_iqr_x_breadth": 0.0013,
+   "chg_iqr": 0.0052,
+   "turn_iqr_x_breadth": 0.0031,
+   "turn_iqr": 0.005,
+   "liq_sd_x_breadth": 0.0044,
+   "liq_sd": -0.004
+  },
+  "learned_sim_a3000": {
+   "dispersion": 0.0046,
+   "breadth": -0.0038,
+   "ac_smooth10_x_breadth": -0.0116,
+   "ac_smooth10": 0.0062,
+   "ac_x_breadth": -0.0091,
+   "ac": 0.0025,
+   "chg_iqr_x_breadth": -0.001,
+   "chg_iqr": 0.0038,
+   "turn_iqr_x_breadth": 0.0009,
+   "turn_iqr": 0.0049,
+   "liq_sd_x_breadth": 0.0,
+   "liq_sd": 0.0
+  }
+ },
+ "state_vector": [
+  "ac_smooth10",
+  "ac",
+  "chg_iqr",
+  "turn_iqr",
+  "liq_sd"
+ ],
+ "dispersion": [
+  "chg_iqr",
+  "turn_iqr",
+  "liq_sd"
+ ],
+ "alphas": [
+  10.0,
+  30.0,
+  100.0,
+  300.0,
+  1000.0,
+  3000.0
+ ]
+}
