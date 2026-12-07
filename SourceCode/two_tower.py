@@ -1,4 +1,4 @@
-"""Two-tower pipeline: a day-level water level plus a within-day ranking tower.
+﻿"""Two-tower pipeline: a day-level water level plus a within-day ranking tower.
 
 Why two towers
 --------------
@@ -160,12 +160,22 @@ def prepare_regime(table: pd.DataFrame) -> pd.DataFrame:
 
 
 def day_score(table: pd.DataFrame, fit_index: pd.Index, weight_breadth: float,
-              weight_dispersion: float) -> pd.Series:
-    """Dispersion always counts; breadth only as strongly as the measured regime justifies."""
+              weight_dispersion: float, gate_mode: str = "adaptive") -> pd.Series:
+    """Dispersion always counts; breadth only as strongly as the measured regime justifies.
+
+    ``gate_mode="off"`` fixes the multiplier at 1, which keeps the breadth channel at full
+    strength on test days. The trailing probe collapses there because test sessions are >=12
+    apart and their local persistence estimate is near zero, so the adaptive gate would halve
+    the only channel that carried validation -- an aggressive and avoidable choice when the
+    adjacent validation block showed strong persistence.
+    """
     dispersion = sum(rank_normal(table[c], fit_index) for c in DISPERSION) / len(DISPERSION)
     breadth = sum(BREADTH_DECAY ** k * table[f"breadth_prev{k}"] for k in range(5))
     breadth = rank_normal(breadth, fit_index)
-    gate = np.tanh(table["regime_smooth"].fillna(0.0) / REGIME_SCALE)
+    if gate_mode == "off":
+        gate = pd.Series(1.0, index=table.index)
+    else:
+        gate = np.tanh(table["regime_smooth"].fillna(0.0) / REGIME_SCALE)
     return weight_dispersion * dispersion + weight_breadth * gate * breadth
 
 
@@ -255,7 +265,7 @@ def validate_submission(sub: pd.DataFrame, sample_path: Path) -> dict[str, objec
             "mean": float(probs.mean()), "max": float(probs.max())}
 
 
-def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_override: float | None) -> None:
+def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_override: float | None, gate_mode: str = "adaptive") -> None:
     start = time.perf_counter()
     panel_cols = ["sample_id", "date_enc", "Stk_enc", *DAILY, *LAGS]
     net = pq.read_table(root / "Features" / "network_features.parquet",
@@ -288,7 +298,7 @@ def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_overri
 
         models = fit_row_tower(train.loc[train["date_enc"] <= first - 2], cols, kind)
         s_z = within_day_z(frame, score_rows(models, frame, cols, kind))
-        score = day_score(all_days, fit_index, weight_breadth, WEIGHT_DISPERSION)
+        score = day_score(all_days, fit_index, weight_breadth, WEIGHT_DISPERSION, gate_mode)
         days_in_fold = sorted(frame["date_enc"].unique())
         m_rows = frame["date_enc"].map(score.reindex(days_in_fold).to_dict()).to_numpy(dtype=np.float64)
 
@@ -338,7 +348,7 @@ def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_overri
     full_train = full_train.sort_values(["date_enc", "Stk_enc"]).reset_index(drop=True)
     models = fit_row_tower(full_train, cols, kind)
     s_z_test = within_day_z(test, score_rows(models, test, cols, kind))
-    final_score = day_score(all_days, labelled_days.index, weight_breadth, WEIGHT_DISPERSION)
+    final_score = day_score(all_days, labelled_days.index, weight_breadth, WEIGHT_DISPERSION, gate_mode)
     test_days = sorted(test["date_enc"].unique())
     m_test = test["date_enc"].map(final_score.reindex(test_days).to_dict()).to_numpy(dtype=np.float64)
     probs = 1.0 / (1.0 + np.exp(-(m_test + best_beta * s_z_test)))
@@ -360,7 +370,8 @@ def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_overri
                        "weight_dispersion": WEIGHT_DISPERSION,
                        "weight_breadth": weight_breadth,
                        "regime_probe": "trailing mean of adjacent label-lag correlations",
-                       "regime_smooth": REGIME_SMOOTH, "regime_scale": REGIME_SCALE},
+                       "regime_smooth": REGIME_SMOOTH, "regime_scale": REGIME_SCALE,
+                       "gate_mode": gate_mode},
                "beta_grid": grid.to_dict(orient="records"), "beta_rule": rule,
                "chosen_beta": best_beta, "baseline_reference": BASELINE,
                "folds": folds, "submission": stats,
@@ -378,12 +389,14 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=root)
     parser.add_argument("--row-model", choices=tuple(ROW_PRESETS), default="ranker_shallow")
     parser.add_argument("--weight-breadth", type=float, default=WEIGHT_BREADTH)
+    parser.add_argument("--regime-gate", choices=("adaptive", "off"), default="adaptive")
     parser.add_argument("--beta", type=float, default=None,
                         help="within-day weight; omit to auto-select against the objective gates, "
                              "0 disables the ranking tower")
     args = parser.parse_args()
-    run(args.data, args.out, args.row_model, args.weight_breadth, args.beta)
+    run(args.data, args.out, args.row_model, args.weight_breadth, args.beta, args.regime_gate)
 
 
 if __name__ == "__main__":
     main()
+
