@@ -1,7 +1,5 @@
 /.venv/
 /.venv-*/
-/.piptmp/
-/.tools/
 **/.venv/
 __pycache__/
 *.py[cod]
@@ -17,3 +15,6 @@ __pycache__/
 /kaggle.json
 /.DS_Store
 /Thumbs.db
+
+# experiment candidate submissions (working files; the official Submission.csv stays tracked)
+/Submission*.csv

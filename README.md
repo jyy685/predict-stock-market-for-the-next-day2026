@@ -17,6 +17,7 @@
 | `Train.parquet`、`Validation.parquet`、`Test.parquet`、`Relation.parquet` | 课程面板和关系数据 |
 | `Feature_dictionary.csv`、`Kline_history.npz` | 特征字典和匿名 K 线窗口库 |
 | `Submission_sample.csv`、`Submission.csv` | 官方格式模板和当前项目预测 |
+| `实验记录与接续说明.md` | 实验记录、回测口径、Kaggle 提交记录与接续建议（含 12 月 8 日冲榜日志） |
 
 ## 双塔模型（第二轮改进）
 
