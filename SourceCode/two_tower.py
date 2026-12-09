@@ -1,4 +1,4 @@
-﻿"""Two-tower pipeline: a day-level water level plus a within-day ranking tower.
+"""Two-tower pipeline: a day-level water level plus a within-day ranking tower.
 
 Why two towers
 --------------
@@ -63,7 +63,9 @@ NET = ["sh_deg", "sh_wsum", "sh_has_nbr", "sh_nbr_chg", "sh_nbr_turn", "sh_nbr_u
        "ana_deg", "ana_wsum", "ana_has_nbr", "ana_nbr_chg", "ana_nbr_turn", "ana_nbr_up0",
        "ana_diff_chg", "ana_diff_turn"]
 BREADTH_DECAY = 0.5
-DISPERSION = ("chg_iqr", "turn_iqr", "liq_sd")
+DISPERSION_VARIANTS = {"level3": ("chg_iqr", "turn_iqr", "liq_sd"),
+                       "level4": ("chg_iqr", "turn_iqr", "liq_sd", "chg_sd")}
+DISPERSION = DISPERSION_VARIANTS["level3"]
 WEIGHT_DISPERSION = 1.0
 WEIGHT_BREADTH = 0.25
 REGIME_SCALE = 0.05
@@ -160,7 +162,8 @@ def prepare_regime(table: pd.DataFrame) -> pd.DataFrame:
 
 
 def day_score(table: pd.DataFrame, fit_index: pd.Index, weight_breadth: float,
-              weight_dispersion: float, gate_mode: str = "adaptive") -> pd.Series:
+              weight_dispersion: float, gate_mode: str = "adaptive",
+              dispersion: tuple[str, ...] = DISPERSION) -> pd.Series:
     """Dispersion always counts; breadth only as strongly as the measured regime justifies.
 
     ``gate_mode="off"`` fixes the multiplier at 1, which keeps the breadth channel at full
@@ -169,7 +172,7 @@ def day_score(table: pd.DataFrame, fit_index: pd.Index, weight_breadth: float,
     the only channel that carried validation -- an aggressive and avoidable choice when the
     adjacent validation block showed strong persistence.
     """
-    dispersion = sum(rank_normal(table[c], fit_index) for c in DISPERSION) / len(DISPERSION)
+    dispersion = sum(rank_normal(table[c], fit_index) for c in dispersion) / len(dispersion)
     breadth = sum(BREADTH_DECAY ** k * table[f"breadth_prev{k}"] for k in range(5))
     breadth = rank_normal(breadth, fit_index)
     if gate_mode == "off":
@@ -265,7 +268,10 @@ def validate_submission(sub: pd.DataFrame, sample_path: Path) -> dict[str, objec
             "mean": float(probs.mean()), "max": float(probs.max())}
 
 
-def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_override: float | None, gate_mode: str = "adaptive") -> None:
+def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_override: float | None,
+        gate_mode: str = "adaptive", weight_dispersion: float = 1.0,
+        dispersion_key: str = "level3") -> None:
+    dispersion = DISPERSION_VARIANTS[dispersion_key]
     start = time.perf_counter()
     panel_cols = ["sample_id", "date_enc", "Stk_enc", *DAILY, *LAGS]
     net = pq.read_table(root / "Features" / "network_features.parquet",
@@ -298,7 +304,7 @@ def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_overri
 
         models = fit_row_tower(train.loc[train["date_enc"] <= first - 2], cols, kind)
         s_z = within_day_z(frame, score_rows(models, frame, cols, kind))
-        score = day_score(all_days, fit_index, weight_breadth, WEIGHT_DISPERSION, gate_mode)
+        score = day_score(all_days, fit_index, weight_breadth, weight_dispersion, gate_mode, dispersion)
         days_in_fold = sorted(frame["date_enc"].unique())
         m_rows = frame["date_enc"].map(score.reindex(days_in_fold).to_dict()).to_numpy(dtype=np.float64)
 
@@ -348,7 +354,7 @@ def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_overri
     full_train = full_train.sort_values(["date_enc", "Stk_enc"]).reset_index(drop=True)
     models = fit_row_tower(full_train, cols, kind)
     s_z_test = within_day_z(test, score_rows(models, test, cols, kind))
-    final_score = day_score(all_days, labelled_days.index, weight_breadth, WEIGHT_DISPERSION, gate_mode)
+    final_score = day_score(all_days, labelled_days.index, weight_breadth, weight_dispersion, gate_mode, dispersion)
     test_days = sorted(test["date_enc"].unique())
     m_test = test["date_enc"].map(final_score.reindex(test_days).to_dict()).to_numpy(dtype=np.float64)
     probs = 1.0 / (1.0 + np.exp(-(m_test + best_beta * s_z_test)))
@@ -363,11 +369,11 @@ def run(root: Path, out_dir: Path, kind: str, weight_breadth: float, beta_overri
     (out_dir / "Model").mkdir(parents=True, exist_ok=True)
     submission.to_csv(out_dir / "Submission.csv", index=False, float_format="%.6f")
     joblib.dump({"models": models, "kind": kind, "columns": cols,
-                 "weight_breadth": weight_breadth, "weight_dispersion": WEIGHT_DISPERSION,
+                 "weight_breadth": weight_breadth,
                  "beta": best_beta}, out_dir / "Model" / "two_tower.joblib")
     payload = {"row_model": kind, "seeds": list(SEEDS), "row_features": cols,
-               "day": {"breadth_decay": BREADTH_DECAY, "dispersion": list(DISPERSION),
-                       "weight_dispersion": WEIGHT_DISPERSION,
+               "day": {"breadth_decay": BREADTH_DECAY, "dispersion": list(dispersion),
+                       "weight_dispersion": weight_dispersion,
                        "weight_breadth": weight_breadth,
                        "regime_probe": "trailing mean of adjacent label-lag correlations",
                        "regime_smooth": REGIME_SMOOTH, "regime_scale": REGIME_SCALE,
@@ -389,14 +395,20 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=root)
     parser.add_argument("--row-model", choices=tuple(ROW_PRESETS), default="ranker_shallow")
     parser.add_argument("--weight-breadth", type=float, default=WEIGHT_BREADTH)
+    parser.add_argument("--weight-dispersion", type=float, default=WEIGHT_DISPERSION)
+    parser.add_argument("--dispersion", choices=tuple(DISPERSION_VARIANTS), default="level3")
     parser.add_argument("--regime-gate", choices=("adaptive", "off"), default="adaptive")
     parser.add_argument("--beta", type=float, default=None,
                         help="within-day weight; omit to auto-select against the objective gates, "
                              "0 disables the ranking tower")
     args = parser.parse_args()
-    run(args.data, args.out, args.row_model, args.weight_breadth, args.beta, args.regime_gate)
+    run(args.data, args.out, args.row_model, args.weight_breadth, args.beta, args.regime_gate,
+        args.weight_dispersion, args.dispersion)
 
 
 if __name__ == "__main__":
     main()
+
+
+
 
