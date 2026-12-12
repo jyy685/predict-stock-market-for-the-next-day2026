@@ -1,6 +1,6 @@
 {
   "selected": "dynamic_0.25_0.05",
-  "online": null,
+  "online": 0.63498,
   "submission": {
     "rows": 57138,
     "min": 0.238596717203,
@@ -8328,5 +8328,6 @@
     ],
     "epochs": 4,
     "selection": "0.35 sparse + 0.25 pooled + 0.20 daily + 0.20 worst_sparse; rolling only, dynamic and delta candidates"
-  }
+  },
+  "online_source": "2026-12-13 用户截图，Submission.csv，Complete。依据对话顺序归入 V4，截图未显示哈希。"
 }
