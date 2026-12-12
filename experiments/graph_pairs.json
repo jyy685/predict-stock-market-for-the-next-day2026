@@ -1,6 +1,6 @@
 {
   "candidate": "anchored_contrast_1.0_0.05",
-  "online": null,
+  "online": 0.62866,
   "submission": {
     "rows": 57138,
     "min": 0.242723159844,
@@ -1157,5 +1157,6 @@
         0.5062607600133472
       ]
     }
-  }
+  },
+  "online_source": "2026-12-13 用户截图，Complete，Submission.csv。根据提交上下文暂归 V3，截图无法校验文件哈希。"
 }
