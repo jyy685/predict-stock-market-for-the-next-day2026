@@ -3,3 +3,6 @@
 Results/V5/*.csv text eol=lf
 Model/V5/*.joblib -text
 Model/V5/*.zip -text
+Results/V6/**/*.csv text eol=lf
+Results/V6/*.csv text eol=lf
+Model/V6/*.joblib -text

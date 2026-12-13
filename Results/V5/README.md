@@ -2,7 +2,9 @@
 
 2026 年 12 月 14 日 · 南京大学《社会经济网络》 · 股票次日涨跌预测
 
-**本轮推荐 [Submission.csv](Submission.csv)，对应模型 `guard_only`。** 它保留原双塔对行情分散度的判断，用当日量价结构修正跨日排序。近期上涨更容易延续时，模型自动降低修正幅度。三个滚动窗口中有两个改善，末折基本持平。官方验证整体 AUC 提高，但验证期稀疏抽样出现回落。V5 尚无 Kaggle 分数，建议同时保留 V4。
+**本轮推荐 [Submission.csv](Submission.csv)，对应模型 `guard_only`。** 它保留原双塔对行情分散度的判断，用当日量价结构修正跨日排序。近期上涨更容易延续时，模型自动降低修正幅度。三个滚动窗口中有两个改善，末折基本持平。官方验证整体 AUC 提高，但验证期稀疏抽样出现回落。
+
+**12 月 14 日线上回填。** 分享聊天按文件名将 Kaggle 得分 0.63761 归入稳健版 `guard_only`，0.64117 归入激进版 `guard_combined`。两份本机 CSV 的 SHA-256 与 [manifest.json](manifest.json) 相符。激进版在 `outputs/market_v5/candidates/guard_combined.csv`，可用下文推理命令生成。[下一轮同口径对照](../V6/README.md)
 
 ## 1. 同一把尺子下的结果
 

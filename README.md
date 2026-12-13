@@ -2,9 +2,17 @@
 
 南京大学《社会经济网络》期末项目。使用截至预测日收盘可见的个股和经济网络信息，预测下一市场交易日上涨的概率。比赛使用整体 ROC-AUC，实验同时报告日均 AUC，用于检查同日个股排序。
 
+## V6 市场状态、网络扩散与 V7 分布检索（2026-12-14）
+
+本轮在 `experiment/regime-diffusion-v6-v7` 分支比较 52 组模型与对照。V6-A 在三个连续滚动窗口均超过 V5 激进版，间隔 12 日的滚动 AUC 为 0.58398，官方整体为 0.74331。它与 V5 激进版的滚动分差主要来自第二折，未通过整套替换条件。现有 Train-only 线上基准仍为 V5 激进版的 **0.64117**。
+
+[实验报告与复现说明](Results/V6/README.md) · [52 组指标](Results/V6/metrics.csv) · [分状态回测](Results/V6/states.csv) · [V6-A 预测](Results/V6/V6-A/Submission.csv) · [V6-B 预测](Results/V6/V6-B/Submission.csv) · [V7-A 预测](Results/V6/V7-A/Submission.csv)
+
+在仓库根目录运行 `python -B SourceCode/regime_v6.py --stage predict` 复现三个候选，运行 `python -B SourceCode/test_regime_v6.py` 复核。重训与评估使用 `--stage all`。
+
 ## V5 实验分支（2026-12-14）
 
-本分支推荐 [V5 预测文件](Results/V5/Submission.csv)。从 V4 到 V5，三折滚动 AUC 从 0.54801 升至 0.56053，间隔 12 日的稀疏滚动从 0.57157 升至 0.58338，官方验证整体从 0.69212 升至 0.69814。末折和官方验证期的稀疏抽样有回落。V5 尚未提交 Kaggle，根目录历史文件与 V4 存档保持原样。
+[V5 稳健版](Results/V5/Submission.csv) 的三折滚动 AUC 从 V4 的 0.54801 升至 0.56053，间隔 12 日的稀疏滚动从 0.57157 升至 0.58338，官方验证整体从 0.69212 升至 0.69814。末折和官方验证期的稀疏抽样有回落。分享聊天回报 V5 稳健版 Kaggle 得分 0.63761，激进版 0.64117。
 
 [查看实验报告与复现说明](Results/V5/README.md) · [55 组对照](Results/V5/metrics.csv) · [模型与权重](Model/V5)
 
