@@ -2,6 +2,14 @@
 
 南京大学《社会经济网络》期末项目。使用截至预测日收盘可见的个股和经济网络信息，预测下一市场交易日上涨的概率。比赛使用整体 ROC-AUC，实验同时报告日均 AUC，用于检查同日个股排序。
 
+## V5 实验分支（2026-12-14）
+
+本分支推荐 [V5 预测文件](Results/V5/Submission.csv)。从 V4 到 V5，三折滚动 AUC 从 0.54801 升至 0.56053，间隔 12 日的稀疏滚动从 0.57157 升至 0.58338，官方验证整体从 0.69212 升至 0.69814。末折和官方验证期的稀疏抽样有回落。V5 尚未提交 Kaggle，根目录历史文件与 V4 存档保持原样。
+
+[查看实验报告与复现说明](Results/V5/README.md) · [55 组对照](Results/V5/metrics.csv) · [模型与权重](Model/V5)
+
+按下文准备 Git LFS 和 Python 依赖后，运行 `python -B SourceCode/market_v5.py --stage predict` 从保存的权重复现 V5。重训全部实验时需安装 PyTorch，运行 `python -B SourceCode/market_v5.py --stage all`。
+
 ## 工作约定
 
 1. **动手前先看远端试验记录**：`git fetch` 后先读 [模型诊断与改进记录.md](模型诊断与改进记录.md) 各节结论，以及 `experiments/*.json` 里已有的结果，避免重复做已被否定的实验（目前已否定的方向见诊断文档第八至十、十四节）。
