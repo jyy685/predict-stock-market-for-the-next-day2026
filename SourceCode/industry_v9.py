@@ -79,7 +79,7 @@ def forecast(day, rows, local, origin, end):
     return block, preds
 
 
-def stress(block, preds):
+def schedule_scores(block, preds):
     selected = v8.schedules()
     masks = np.zeros((len(selected), 225))
     masks[np.arange(len(masks))[:, None], selected - 50] = 1.
@@ -88,6 +88,11 @@ def stress(block, preds):
     for name, values in preds.items():
         _, wins, pairs, _, _ = ev.block_metrics(y, dates, values)
         results[name] = ev.quadratic(masks, wins) / ev.quadratic(masks, pairs)
+    return results
+
+
+def stress(block, preds):
+    results = schedule_scores(block, preds)
     a = results[A] - results[LIVE]
     records = []
     for name, score in results.items():

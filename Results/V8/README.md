@@ -1,6 +1,8 @@
 # V8 用同一个分数比较跨日和同日股票
 
-**线上更新（2026-12-14）**。用户回报 [V8-B](blend/Submission.csv) 在 Kaggle 得分 **0.64340**，成为当前已回报的 Train-only 最佳版本。原文件名为 `Submission_V8_B_trend_blend.csv`，本地副本和归档的 SHA-256 均以 `5ffd96efff66` 开头。相比 V5 激进版提高 0.00223，距离 0.65 还差 0.00660。[V8-A](Submission.csv) 仍待独立验证。
+**线上更新（2026-12-14）**。用户回报 [V8-B](blend/Submission.csv) 在 Kaggle 得分 **0.64340**，成为当前已回报的 Train-only 最佳版本。原文件名为 `Submission_V8_B_trend_blend.csv`，本地副本和归档的 SHA-256 均以 `5ffd96efff66` 开头。相比 V5 激进版提高 0.00223，距离 0.65 还差 0.00660。
+
+用户随后回报 [V8-A](Submission.csv) 得分 **0.62053**，比 V8-B 低 0.02287。原文件名为 `Submission_V8_A_joint_rank.csv`，本地副本与归档的 SHA-256 前缀均为 `174f18d1ed74`。V8-A 的连续滚动优势没有延续到线上，间隔 12 日的稀疏回测和官方整体 AUC 都正确反映了这两个版本的相对高低。
 
 以下保留本轮提交前的实验口径，比较基准为 V5 激进版 0.64117，模拟中的增量目标为 0.00883。V8-B 组合结果不能单独证明 V8-A 的线上表现。
 
@@ -72,4 +74,4 @@ python -B SourceCode/joint_stability.py
 
 [单模型结果 JSON](../../experiments/joint_v8.json) · [组合结果 JSON](../../experiments/joint_blend.json) · [抽样与单模型](../../SourceCode/joint_rank.py) · [条件排序](../../SourceCode/context_rank.py) · [主流程](../../SourceCode/joint_v8.py) · [组合](../../SourceCode/joint_blend.py)
 
-**后续优先级**。V8-B 已评分。V8-A 与 V8-B 在 153 对测试日期中有 10 对平均 logit 次序不同，V6-C 仅 1 对。可先单独评估 V8-A，再检验行业内收盘在高低点的集中度是否提供额外信息，重点看稀疏日的大幅错排损失。
+**后续优先级**。V8-A 与 V8-B 在 153 对测试日期中有 10 对平均 logit 次序不同，V6-C 仅 1 对。维持 V8-B 作为基准，不据此增加 V8-A 的权重。V6-C 尚未单独评分，V8-A 在组合里的净贡献仍未知。[下一轮行业信号检验](../V9/README.md)

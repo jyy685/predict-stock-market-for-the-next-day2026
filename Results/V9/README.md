@@ -1,8 +1,22 @@
-# V8-B 评分后的两次提交选择
+# V8-A 和 V8-B 评分后的行业版候选
 
 用户提供的 Kaggle 回报显示，`Submission_V8_B_trend_blend.csv` 得分 **0.64340**，比此前已评分的 Train-only 最佳成绩 0.64117 高 0.00223。已核对本地同名文件与 [V8-B 归档](../V8/blend/Submission.csv) 的 SHA-256。以 0.65 为目标，还需提高 0.00660。本轮没有向 Kaggle 上传文件。
 
-建议先试 [V8-A](../V8/Submission.csv)，它相对 V8-B 的历史增量波动较大，能提供有区别的对照。若 V8-A 未超过 V8-B，可把 [V9 行业版](Submission_V9_industry_joint.csv) 用作另一次探索。若 V8-A 已超过 V8-B，先保留最后一次机会，行业版仍以 V8-B 为基础。V6-C 和 V8-B 的测试日期均分次序只差 1 对，优先级较低。
+用户随后回报 [V8-A](../V8/Submission.csv) 取得 **0.62053**，比 V8-B 低 **0.02287**。如要使用最后一次机会，建议试已生成的 [V9 行业版](Submission_V9_industry_joint.csv)。保留 V8-B 作为当前最佳版本。V9 在 V8-A 评分前已固定，本轮没有改动提交文件。
+
+## V8-A 失分后复核（2026-12-14）
+
+从同一批历史模拟中，筛出 V8-A 比 V8-B 低至少 0.02287 的 512 组，所有增量均相对同一组的 V8-B。
+
+| 方案 | 平均增量 | 领先组数 | 增量至少 0.00660 的组数 |
+|---|---:|---:|---:|
+| V9 行业版 | +0.00076 | 276 | 58 |
+| V6-C | −0.00094 | 152 | 0 |
+| V6-C 与 V8-A 等权 | −0.01418 | 4 | 0 |
+
+V9 的历史领先比例为 53.91%，平均增量远小于目标差距。把失分阈值改为 0.020 或 0.025，V9 的历史领先比例分别为 54.59% 和 53.94%。这些是事后条件统计，样本重叠，不能据此估计线上提分概率。V9 保留 V8-B 在全部 18 个测试日内的个股排序。相对 V8-B，V9 改变的 3 对日期均分次序中，有 2 对也被 V8-A 改动。汇总分数无法说明这些日期排序的正误。
+
+[条件结果](after_v8a.csv) · [用户回报与核验记录](../../experiments/v8_score_review.json) · [复现脚本](../../SourceCode/v8_score_review.py)
 
 ## 同一批模拟日期对照
 
@@ -39,6 +53,7 @@
 python -B SourceCode/industry_close.py
 python -B SourceCode/industry_v9.py --stage evaluate --export industry_joint
 python -B SourceCode/test_industry_v9.py
+python -B SourceCode/v8_score_review.py
 ```
 
 已有归档时可用 `python -B SourceCode/industry_v9.py --stage predict --export industry_joint` 单独生成文件。导出文件包含 57,138 行，SHA-256 前缀为 `aedb95d1a586`。V8-A 对应 `mixed`，V8-B 对应 `v6c_trend`。程序的旧筛选逻辑继续用 V5 两版作门槛，实验表中相对当前基准的区间和 18 日增量均以 V8-B 为对照。
