@@ -64,7 +64,7 @@ def measure(day, block, scores, seed):
     return metrics, distributions, subsets
 
 
-def summarize(folds, draws, subsets):
+def summarize(folds, draws, subsets, output_dir=RESULT):
     rolling = [str(k) for k in ev.ORIGINS]
     report = {}
     grouped = subsets[subsets.fold.isin(rolling)].groupby(["model", "axis", "state"])
@@ -75,7 +75,7 @@ def summarize(folds, draws, subsets):
     states = states.reset_index()
     states["fold"] = "rolling"
     combined = pd.concat([subsets, states], ignore_index=True)
-    combined.drop(columns=["wins", "pairs"]).to_csv(RESULT / "states.csv", index=False,
+    combined.drop(columns=["wins", "pairs"]).to_csv(output_dir / "states.csv", index=False,
                                                    float_format="%.9f", lineterminator="\n")
     for name, val in folds["250"].items():
         metrics = [folds[k][name] for k in rolling]
@@ -103,11 +103,11 @@ def summarize(folds, draws, subsets):
     return report
 
 
-def decision(summary):
-    # Keep the three research candidates fixed. A release has to hold up against both V5 models.
+def decision(summary, candidates=CANDIDATES):
+    # A release has to hold up against both V5 models.
     stable, trend = [summary[key] for key in CONTROLS]
     checks = {}
-    for name in CANDIDATES:
+    for name in candidates:
         row = summary[name]
         checks[name] = {
             "rolling": row["rolling"] >= stable["rolling"] - .002,

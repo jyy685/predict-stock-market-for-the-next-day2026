@@ -1,0 +1,15 @@
+{
+  "selected": "strong_and_coherent",
+  "selection_folds": [
+    "100",
+    "150"
+  ],
+  "calibration": {
+    "intercept": -0.0775795771096182,
+    "slope": 0.30314979858776975
+  },
+  "v5_sha256": {
+    "forecast.joblib": "258bb33293ec6d15df58d598d0642de8ca90c8cf40fca8056038fca7cddddd93",
+    "ranker.joblib": "2ce07b09517a22a52d2f5748d348f4f222f63da2a3e08107f30aa714dc5bfb54"
+  }
+}

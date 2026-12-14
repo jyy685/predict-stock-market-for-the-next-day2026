@@ -8,6 +8,7 @@ import pandas as pd
 
 import market_export as export
 import snapshot_features as sf
+import breadth_confirmation as confirmation
 from diffusion_features import build, distribution
 from regime_models import CANDIDATES, confirmed_trend, regimes
 from regime_v6 import EXPERIMENT, MODEL, RESULT, decision
@@ -68,6 +69,29 @@ class RegimeTests(unittest.TestCase):
             self.assertTrue(data.sample_id.is_unique)
             self.assertEqual(validate_submission(data, export.TEMPLATE)["rows"], 57138)
             self.assertEqual(export.sha256(path), manifest["submissions"][key]["sha256"])
+
+    def test_market_alignment_and_missing_flags(self):
+        stable = np.array([1., 1., 1., -1., 0.])
+        rows = pd.DataFrame({f"s{k}": np.r_[stable, stable * (-1)**k] for k in range(5)})
+        ids = np.repeat([0, 1], 5)
+        alignment, agree, _, today = confirmation.market_evidence(rows, ids, .5)
+        np.testing.assert_allclose(today, [.25, .25])
+        np.testing.assert_allclose(agree, [1., 0.])
+        np.testing.assert_allclose(alignment, [.25 / .29, -.25 / .29])
+
+    def test_two_fold_selection_and_market_only_change(self):
+        result = json.loads(confirmation.EXPERIMENT.read_text(encoding="utf-8"))
+        folds = result["folds"]
+        first_two = {key: folds[key] for key in confirmation.DEVELOPMENT}
+        choice, _ = confirmation.choose(first_two)
+        self.assertEqual(choice, result["config"]["selected"])
+        with self.assertRaises(ValueError):
+            confirmation.choose(folds)
+        for stats in folds.values():
+            self.assertEqual(stats[choice]["daily"], stats["guard_combined"]["daily"])
+        saved = json.loads((confirmation.RESULT / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(export.sha256(confirmation.CONFIG), saved["config_sha256"])
+        self.assertEqual(export.sha256(confirmation.RESULT / "Submission.csv"), saved["submission"]["sha256"])
 
 
 if __name__ == "__main__":
