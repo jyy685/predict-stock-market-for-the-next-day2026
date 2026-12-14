@@ -1,0 +1,41 @@
+{
+  "choices": [
+    "size_safe",
+    "both_strata",
+    "wick_width"
+  ],
+  "geometry": {
+    "usable": 849937,
+    "error_count": 0,
+    "days": 268,
+    "min_high": 21,
+    "min_low": 9
+  },
+  "base_sha256": "5ffd96efff664c310485353f607e6e4bf8e5324adb445fac2c12b790c22563cb",
+  "submissions": {
+    "size_safe": {
+      "rows": 57138,
+      "min": 0.405142934032,
+      "median": 0.5573594450735,
+      "mean": 0.5409515350612653,
+      "max": 0.69240270509,
+      "sha256": "08646f3bb4d7e14edc7940a78cfc9dc7708970848987b3e811de672b9837ca85"
+    },
+    "both_strata": {
+      "rows": 57138,
+      "min": 0.40565642842,
+      "median": 0.5490257255655,
+      "mean": 0.5385101632862728,
+      "max": 0.701712279681,
+      "sha256": "9d9e7ea67027e1817b6ec5e539b93bdfb888745aefa45ed81bec9a5d180e129d"
+    },
+    "wick_width": {
+      "rows": 57138,
+      "min": 0.40910895283,
+      "median": 0.560755409592,
+      "mean": 0.5397703965313118,
+      "max": 0.682726828018,
+      "sha256": "ed7fbe59e7b46a5abc795e5bc23d79cc09a53454b0d77aa462ef6bb16f1f1582"
+    }
+  }
+}

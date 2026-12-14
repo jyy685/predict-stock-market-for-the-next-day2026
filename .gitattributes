@@ -11,3 +11,4 @@ Model/V6-C/*.json text eol=lf
 Results/V8/*.csv text eol=lf
 Results/V8/blend/*.csv text eol=lf
 Results/V9/*.csv text eol=lf
+Results/V10/*.csv text eol=lf
