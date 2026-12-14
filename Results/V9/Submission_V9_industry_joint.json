@@ -1,0 +1,12 @@
+{
+  "model": "industry_joint",
+  "base": "v6c_trend",
+  "submission": {
+    "rows": 57138,
+    "min": 0.410114881225,
+    "median": 0.559350895191,
+    "mean": 0.5377916585610889,
+    "max": 0.680038151399,
+    "sha256": "aedb95d1a5861f14317de9bd4b72177258ab9db3b53537e6974db2fb4783e36c"
+  }
+}

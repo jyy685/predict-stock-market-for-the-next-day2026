@@ -1,0 +1,42 @@
+{
+  "V8-B": {
+    "day_flips": 0,
+    "kendall_distance": 1.1102230246251565e-16
+  },
+  "V8-A": {
+    "day_flips": 10,
+    "kendall_distance": 0.08806065832380083
+  },
+  "V6-C": {
+    "day_flips": 1,
+    "kendall_distance": 0.008838881331154791
+  },
+  "industry_breadth": {
+    "day_flips": 2,
+    "kendall_distance": 0.008157399371307217
+  },
+  "industry_close": {
+    "day_flips": 1,
+    "kendall_distance": 0.007064254928078606
+  },
+  "industry_joint": {
+    "day_flips": 3,
+    "kendall_distance": 0.012005755256864148
+  },
+  "excess_breadth": {
+    "day_flips": 1,
+    "kendall_distance": 0.007068911413631973
+  },
+  "excess_close": {
+    "day_flips": 0,
+    "kendall_distance": 0.0025579084121082896
+  },
+  "excess_joint": {
+    "day_flips": 0,
+    "kendall_distance": 0.005560156796862226
+  },
+  "placebo": {
+    "day_flips": 4,
+    "kendall_distance": 0.022162866145383153
+  }
+}
