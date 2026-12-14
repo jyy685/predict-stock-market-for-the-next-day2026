@@ -1,0 +1,34 @@
+{
+  "training": "Train 0-249",
+  "calibration": "Train OOF 100-249",
+  "model_files": {
+    "Model/V6/regime.joblib": "34b116c1668dea6f8d2acf5720ff1db7080704051dd73fb4dc6f4c4f72c481fd",
+    "Model/V5/ranker.joblib": "2ce07b09517a22a52d2f5748d348f4f222f63da2a3e08107f30aa714dc5bfb54"
+  },
+  "submissions": {
+    "V6-A": {
+      "rows": 57138,
+      "min": 0.410294037432,
+      "median": 0.5514168825750001,
+      "mean": 0.5301125572255343,
+      "max": 0.666662122346,
+      "sha256": "6192a96833c20131c7ec8266a40a5c2d6c20a25bdfd488425a14baaddc2c16e9"
+    },
+    "V6-B": {
+      "rows": 57138,
+      "min": 0.410947562466,
+      "median": 0.5508156549484999,
+      "mean": 0.5292238216368539,
+      "max": 0.663179011348,
+      "sha256": "a22568e6bd20b4d5dc1bc255ed17b60416faedfec8dc29e960b9576ff37bf7a0"
+    },
+    "V7-A": {
+      "rows": 57138,
+      "min": 0.426239752839,
+      "median": 0.5482452070670001,
+      "mean": 0.5296538645734025,
+      "max": 0.627004610216,
+      "sha256": "f4d9e0cd4866f1eb679ad858d0576f43bcc1a4cd459a5828bd33080ae3bc3fda"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "selected": "strong_and_coherent",
+  "submission": {
+    "rows": 57138,
+    "min": 0.406911990981,
+    "median": 0.55559514188,
+    "mean": 0.5345053160800058,
+    "max": 0.67269338526,
+    "sha256": "de0bee8b20cec280ee7ed981d9c488dc29dd9e2d8df128ea408fd3f4b6ba69cd"
+  },
+  "config_sha256": "87cf6bcd34911a5eaad8c15081942a1204dc0a9a8f0d1e5057c08ce988f570be"
+}

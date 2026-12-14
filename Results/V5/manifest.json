@@ -1,0 +1,68 @@
+{
+  "selected": "guard_only",
+  "fit": "Train 0-249",
+  "calibration": "Train OOF 100-249",
+  "inference": "Test 275-292",
+  "models_sha256": {
+    "forecast.joblib": "258bb33293ec6d15df58d598d0642de8ca90c8cf40fca8056038fca7cddddd93",
+    "ranker.joblib": "2ce07b09517a22a52d2f5748d348f4f222f63da2a3e08107f30aa714dc5bfb54"
+  },
+  "submission": {
+    "rows": 57138,
+    "min": 0.404173535812,
+    "median": 0.5603180741405,
+    "mean": 0.5366384543444093,
+    "max": 0.682106098049,
+    "sha256": "00fd417c7390b63bbf7a7189415e5b23c416b874144f97c26e6312e16d939e06"
+  },
+  "local_alternatives": {
+    "base": {
+      "rows": 57138,
+      "min": 0.405753466908,
+      "median": 0.5398456927749999,
+      "mean": 0.5149152406356243,
+      "max": 0.62662302428,
+      "sha256": "b44c23f32f4a10ea12e7ed99c68cbbfeecd7ec7663f3cf3a0cefa50de4667dd1"
+    },
+    "ridge100": {
+      "rows": 57138,
+      "min": 0.440086048945,
+      "median": 0.4475184232885,
+      "mean": 0.44693466148222577,
+      "max": 0.466545203064,
+      "sha256": "de2256d1c2ea850917df8e8229117e7aa366bbfcd7231165a0ad0ca965dbaf8e"
+    },
+    "full": {
+      "rows": 57138,
+      "min": 0.412874581173,
+      "median": 0.5535257082355,
+      "mean": 0.5369516082542615,
+      "max": 0.689254946427,
+      "sha256": "06023a535bc3565377c37a92daebaf58696eae49a718ca6ff5abb84ad76a797d"
+    },
+    "guard_combined": {
+      "rows": 57138,
+      "min": 0.398193083145,
+      "median": 0.541324423044,
+      "mean": 0.5234944695637939,
+      "max": 0.657372529147,
+      "sha256": "774e6a9e1d5f5f396f3ead373482488512a183d437d66b3ae55453443a8086f7"
+    },
+    "orthogonal": {
+      "rows": 57138,
+      "min": 0.403135125375,
+      "median": 0.555301558737,
+      "mean": 0.536338542229597,
+      "max": 0.684266102627,
+      "sha256": "9351d70ac296dbb66c1ff30f44e1a3c19711608d2b852a90bf50305ca93ddd1e"
+    },
+    "v6_blend": {
+      "rows": 57138,
+      "min": 0.415810776375,
+      "median": 0.5669001012899999,
+      "mean": 0.5460396475394803,
+      "max": 0.716437282527,
+      "sha256": "750667029e39380be7929eeec8020284c14f31958c6899522bf293f4b2714172"
+    }
+  }
+}
