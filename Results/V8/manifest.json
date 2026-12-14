@@ -1,0 +1,20 @@
+{
+  "primary": "mixed",
+  "training_rows": 794935,
+  "fit_through": 249,
+  "pooled_pairs": {
+    "pairs": 400000,
+    "cross": 398663,
+    "expected": 0.9967069666013345,
+    "observed": 0.9966575
+  },
+  "test_days": 18,
+  "submission": {
+    "rows": 57138,
+    "min": 0.379968205209,
+    "median": 0.5561510566345,
+    "mean": 0.5415397006929871,
+    "max": 0.697943595693,
+    "sha256": "174f18d1ed748d0aafca6ffe690abf465aba8ff6abcf1f71f30b699c6cfb825a"
+  }
+}

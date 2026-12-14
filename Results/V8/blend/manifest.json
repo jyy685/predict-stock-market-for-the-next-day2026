@@ -1,0 +1,15 @@
+{
+  "candidate": "v6c_trend",
+  "submission": {
+    "rows": 57138,
+    "min": 0.40760329583,
+    "median": 0.557579579567,
+    "mean": 0.5359670246390896,
+    "max": 0.67640223235,
+    "sha256": "5ffd96efff664c310485353f607e6e4bf8e5324adb445fac2c12b790c22563cb"
+  },
+  "reversed_mean_pairs_vs_v6c": {
+    "mixed": 9,
+    "blend": 1
+  }
+}
