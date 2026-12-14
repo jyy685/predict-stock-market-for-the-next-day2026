@@ -1,0 +1,15 @@
+{
+  "shadow_sha256": "7c3b169ed7744e58574ee280f89917a98f5af335b3d439f898dc40398e41964d",
+  "exploratory": true,
+  "bootstrap_draws": 2000,
+  "block_days": 5,
+  "seeds": 10,
+  "lower_mae": {
+    "count": 10,
+    "gap": 0
+  },
+  "mean_mae_change": {
+    "count": -0.0013004549461135026,
+    "gap": 0.0005279839675098394
+  }
+}

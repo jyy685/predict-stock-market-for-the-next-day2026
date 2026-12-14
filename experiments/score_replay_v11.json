@@ -1,0 +1,166 @@
+{
+  "version": "V11",
+  "seed": 172903,
+  "reference": "V8-B",
+  "score": 0.6434,
+  "features": [
+    "breadth0",
+    "mean5",
+    "dispersion5",
+    "persistence",
+    "base_chg_iqr",
+    "base_turn_iqr",
+    "size_split",
+    "sector_spread"
+  ],
+  "training_label_cutoffs": [
+    48,
+    98,
+    148,
+    198,
+    248
+  ],
+  "estimation_last_label": 248,
+  "decision": {
+    "relative_mae_reduction": 0.07338171877810751,
+    "count_wins": 2,
+    "gap_mae_change": 8.790196134085548e-05,
+    "passed": false,
+    "active": "tie"
+  },
+  "families": {
+    "V3": "graph",
+    "V4": "graph",
+    "V5 stable": "guard",
+    "V5 aggressive": "guard",
+    "V7-A": "retrieval",
+    "V8-B": "joint",
+    "V8-A": "joint",
+    "V9": "industry",
+    "size_safe": "width",
+    "both_strata": "width",
+    "wick_width": "width",
+    "agree": "width",
+    "adaptive_width": "joint"
+  },
+  "validation_windows": [
+    [
+      150,
+      199
+    ],
+    [
+      200,
+      249
+    ],
+    [
+      250,
+      274
+    ]
+  ],
+  "ledger_sha256": "43917eef5bf1030ed4a22fc62ae15e2d837dcedd6b1b03c3ca087bba79ce2981",
+  "methods": [
+    "tie",
+    "previous",
+    "worst",
+    "paired",
+    "knn",
+    "distribution",
+    "anchor",
+    "shrink"
+  ],
+  "protocol_sha256": "53130f624619c373ee4cab9352f18467702bbe9139e546f11c9114ba1d13c2ee",
+  "status": "Recorded before any Kaggle V10 or V11 outcome. No leaderboard fit.",
+  "metrics": {
+    "V3": {
+      "rolling": 0.5452303761869853,
+      "sparse": 0.5725244797223504,
+      "worst_sparse": 0.5517848376466302,
+      "frozen": 0.5500498065160456,
+      "val_pooled": 0.7055681922470477
+    },
+    "V4": {
+      "rolling": 0.5480090370762708,
+      "sparse": 0.5715743632904208,
+      "worst_sparse": 0.5546252840417432,
+      "frozen": 0.5530691640500625,
+      "val_pooled": 0.6921228712451686
+    },
+    "V5 stable": {
+      "rolling": 0.560525019950206,
+      "sparse": 0.5833783203879226,
+      "worst_sparse": 0.5798052220534635,
+      "frozen": 0.5605191646979748,
+      "val_pooled": 0.6981391795232935
+    },
+    "V5 aggressive": {
+      "rolling": 0.5519255033335907,
+      "sparse": 0.5794291245309592,
+      "worst_sparse": 0.5680514858052929,
+      "frozen": 0.5613233448025575,
+      "val_pooled": 0.7574662351557913
+    },
+    "V7-A": {
+      "rolling": 0.5355529316304881,
+      "sparse": 0.5550812310904131,
+      "worst_sparse": 0.5279763106913685,
+      "frozen": 0.5469020151548106,
+      "val_pooled": 0.6836361881733839
+    },
+    "V8-B": {
+      "rolling": 0.5587213109990236,
+      "sparse": 0.5831346391247304,
+      "worst_sparse": 0.5804457970549365,
+      "frozen": 0.5618692886129785,
+      "val_pooled": 0.7554157001756839
+    },
+    "V8-A": {
+      "rolling": 0.5618041348187218,
+      "sparse": 0.5645191045828103,
+      "worst_sparse": 0.551510382186866,
+      "frozen": 0.5604358684754862,
+      "val_pooled": 0.742024974924023
+    },
+    "V9": {
+      "rolling": 0.5590133032324749,
+      "sparse": 0.5805038295668488,
+      "worst_sparse": 0.5735288206537327,
+      "frozen": 0.5635512203293982,
+      "val_pooled": 0.7556163362808781
+    },
+    "size_safe": {
+      "rolling": 0.5625208722860249,
+      "sparse": 0.5853723688936366,
+      "worst_sparse": 0.5806960022171145,
+      "frozen": 0.5734753481085518,
+      "val_pooled": 0.7540314542571706
+    },
+    "both_strata": {
+      "rolling": 0.5646659765506147,
+      "sparse": 0.5849847058441817,
+      "worst_sparse": 0.580086859704021,
+      "frozen": 0.574143546581981,
+      "val_pooled": 0.7453422723790971
+    },
+    "wick_width": {
+      "rolling": 0.5602355627686045,
+      "sparse": 0.5846372311666378,
+      "worst_sparse": 0.5808842545756959,
+      "frozen": 0.5643879513399465,
+      "val_pooled": 0.7545748349075856
+    },
+    "agree": {
+      "rolling": 0.5606318075455993,
+      "sparse": 0.5852004897608517,
+      "worst_sparse": 0.5817389064563664,
+      "frozen": 0.564755769786671,
+      "val_pooled": 0.7537562183247498
+    },
+    "adaptive_width": {
+      "rolling": 0.5589704131210324,
+      "sparse": 0.5830025158062395,
+      "worst_sparse": 0.5789830173746624,
+      "frozen": 0.562815729346085,
+      "val_pooled": 0.7569110248132248
+    }
+  }
+}
