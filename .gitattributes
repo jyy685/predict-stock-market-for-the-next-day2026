@@ -14,3 +14,6 @@ Results/V9/*.csv text eol=lf
 Results/V10/*.csv text eol=lf
 Results/V11/*.csv text eol=lf
 Results/V11/protocol.md text eol=lf
+Results/V12/*.csv text eol=lf
+Results/V12/*.md text eol=lf
+Results/V12/*.json text eol=lf

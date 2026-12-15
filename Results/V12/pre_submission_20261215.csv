@@ -1,0 +1,2 @@
+version,file,sha256,reference,public_reference,benchmark_forecast,rolling_delta,sparse12_delta,historical18_delta,validation_delta
+V12_market_experts,Submission_V12_market_experts.csv,84b7414569d39d277c316e617e09b10345050c16870866e20ec295a35bb87b80,V8-B,0.64340,0.64340,0.0010682676,0.0029594108,0.0006016118,0.0003118013

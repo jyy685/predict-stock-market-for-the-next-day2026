@@ -1,0 +1,7 @@
+split,menu,draws,best_public_mean_gain,same_choice_private_gain,top_two_private_best_gain,private_below_base,both_private_below_base
+by_day,"V8-B,V9,size_safe",5000,0.0078341432,0.0015032654,0.0038669270,0.2830000000,0.0426000000
+by_day,"V8-B,global,gated,low_width,conditional,conditioned_stocks,V9,size_safe,equal,gated_reverse",5000,0.0098494156,0.0009600170,0.0022956991,0.3810000000,0.2152000000
+by_day_matched,"V8-B,V9,size_safe",512,0.0076732344,0.0011579095,0.0035227583,0.3085937500,0.0566406250
+by_day_matched,"V8-B,global,gated,low_width,conditional,conditioned_stocks,V9,size_safe,equal,gated_reverse",512,0.0094815829,0.0007174421,0.0021381997,0.4042968750,0.2207031250
+by_row,"V8-B,V9,size_safe",512,0.0048067780,0.0048121196,0.0048246970,0.0136718750,0.0000000000
+by_row,"V8-B,global,gated,low_width,conditional,conditioned_stocks,V9,size_safe,equal,gated_reverse",512,0.0051800340,0.0051491360,0.0051705957,0.0058593750,0.0019531250
