@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "source": "user reported Kaggle score",
+  "version": "size_safe",
+  "sha256": "08646f3bb4d7e14edc7940a78cfc9dc7708970848987b3e811de672b9837ca85",
+  "actual": 0.63107,
+  "benchmark": 0.6434,
+  "change": -0.01233,
+  "forecasts": {
+    "projected": 0.6434,
+    "experimental_shrink": 0.646625178,
+    "phase_forecast": 0.64563773,
+    "half_forecast": 0.644518865
+  },
+  "error": {
+    "projected": 0.01233,
+    "experimental_shrink": 0.015555178,
+    "phase_forecast": 0.01456773,
+    "half_forecast": 0.013448865
+  },
+  "interval": [
+    0.638273958,
+    0.648901003
+  ],
+  "covered": false,
+  "rows": 57138,
+  "dates": 18,
+  "movements": {
+    "size_safe": {
+      "same_within_day": true,
+      "rank_shift_correlation": 1.0,
+      "kendall_distance_to_V8B": 0.021980539098038543,
+      "kendall_distance_to_size_safe": 1.1102230246251565e-16
+    },
+    "both_strata": {
+      "same_within_day": true,
+      "rank_shift_correlation": 0.5169957467837126,
+      "kendall_distance_to_V8B": 0.0684607655640111,
+      "kendall_distance_to_size_safe": 0.0488180052055503
+    },
+    "wick_width": {
+      "same_within_day": true,
+      "rank_shift_correlation": 0.470843827344082,
+      "kendall_distance_to_V8B": 0.006496146537357028,
+      "kendall_distance_to_size_safe": 0.018781799397754595
+    },
+    "agree": {
+      "same_within_day": true,
+      "rank_shift_correlation": 0.4807989726024289,
+      "kendall_distance_to_V8B": 0.004099897997665414,
+      "kendall_distance_to_size_safe": 0.01937663801267664
+    },
+    "adaptive_width": {
+      "same_within_day": true,
+      "rank_shift_correlation": 0.26756389789148444,
+      "kendall_distance_to_V8B": 0.0031079801961121922,
+      "kendall_distance_to_size_safe": 0.021092936129671613
+    }
+  },
+  "caveat": "Full submitted rows. Correlation of rank shifts vs V8-B is not a score forecast."
+}

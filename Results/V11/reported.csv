@@ -1,0 +1,2 @@
+version,sha256,actual,gain,covered,error_projected,error_experimental_shrink,error_phase_forecast,error_half_forecast
+size_safe,08646f3bb4d7e14edc7940a78cfc9dc7708970848987b3e811de672b9837ca85,0.631070000,-0.012330000,0,0.012330000,0.015555178,0.014567730,0.013448865
