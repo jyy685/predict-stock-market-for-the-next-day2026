@@ -1,0 +1,60 @@
+{
+  "reference": "V21",
+  "primary": "learned",
+  "source_sha256": {
+    "Results/V26/protocol.md": "8e47427c33ab986d606073bcf7da7d824cef4f2deb893fb2fb2972af82cdf169",
+    "SourceCode/state_v26.py": "5f78e0c7ba35ff55f059f49e4f4c59ede35ce5ab8ec6ef415a149817d5af8c02",
+    "SourceCode/evaluate_v25.py": "1a64f2cc6da2b4183eae85397bf362aabdc73ab5a778ae8cb9f64b92f57aea93",
+    "SourceCode/evaluate_v26.py": "550a0e631900aa80c484e86f5e627eb4ceaa639357300139f0e05ef5aae6df73"
+  },
+  "weight": 0.2,
+  "history": {
+    "100": [
+      100,
+      100,
+      149
+    ],
+    "150": [
+      150,
+      150,
+      199
+    ],
+    "200": [
+      200,
+      200,
+      249
+    ],
+    "frozen": [
+      100,
+      150,
+      249
+    ],
+    "validation": [
+      250,
+      250,
+      274
+    ],
+    "offset_75": [
+      75,
+      75,
+      124
+    ],
+    "offset_125": [
+      125,
+      125,
+      174
+    ],
+    "offset_175": [
+      175,
+      175,
+      224
+    ],
+    "offset_225": [
+      225,
+      225,
+      274
+    ]
+  },
+  "final_fit": false,
+  "passing_checks": []
+}

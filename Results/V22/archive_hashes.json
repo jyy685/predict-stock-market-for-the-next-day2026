@@ -1,0 +1,29 @@
+{
+  "change": "Drop one blank line at EOF only. Original digest uses an additional LF.",
+  "files": {
+    "SourceCode/evaluation_v22.py": {
+      "original": "5a5457940f822e8953385c65c69b2d318cdb91de6bc41cd2b4f46f0f0b0e567e",
+      "normalized": "25b3d49f189ccb5f3fddcc8f20733802d2f1a2113c619c9d87e78d2d677ded08"
+    },
+    "SourceCode/features_v22.py": {
+      "original": "909cd003c3ae80479531bd9faa0245b181d6402a41a454938fa146185d3087da",
+      "normalized": "3b817f2b1ff5ecf9afa1480ffffb1ef624b0619f54e940521bdbc0561a305fb1"
+    },
+    "SourceCode/groups_v22.py": {
+      "original": "c32ca1e68de3bac8fc5cf616a6bfc03507a1fdabb0ee01a361b946c5ca7df4a8",
+      "normalized": "d16dccbbf3fca4b854c45c87399d35847115fccd3a37a838a6b6fac0d85abe06"
+    },
+    "SourceCode/mechanism_v22.py": {
+      "original": "b907983b344e8d06634800834f1c9352d160101f19f3c1c506612c1a25c371b4",
+      "normalized": "27f279a6f5588bfb4e5cdd910805b47ba85f9c5850a3a3a1ef70c084b0404a7e"
+    },
+    "SourceCode/model_v22.py": {
+      "original": "a08722597201087982255305fbd3f4a053717645d7068b4abd177ef29e7c1ace",
+      "normalized": "f02f4ddec639f669161c1e46e450259136f9f9a7403592d5307e54c3daf3ecb8"
+    },
+    "SourceCode/train_v22.py": {
+      "original": "0f222de9f3eee938a9632e5bfcb075acb546e8f3308a304b846714baadeaa9f9",
+      "normalized": "715e730bd40d804b433173003e22bb1e759ad92eefec433dbdcab57cded0e041"
+    }
+  }
+}

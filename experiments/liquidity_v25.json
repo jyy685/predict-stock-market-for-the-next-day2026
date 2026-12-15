@@ -1,0 +1,71 @@
+{
+  "reference": "V21",
+  "sha256": {
+    "Results/V25/protocol.md": "3417a6a18cf162d026e52fd6f6902ad38ffa475433edf942a3d2799e7dbc9063",
+    "SourceCode/liquidity_v25.py": "fadfb7cda28d2d3f15ae62f75015657139decb4fcdd6b401b6dd22fabeecf054",
+    "SourceCode/evaluate_v25.py": "1a64f2cc6da2b4183eae85397bf362aabdc73ab5a778ae8cb9f64b92f57aea93"
+  },
+  "model_list": [
+    "V21",
+    "only_impact",
+    "only_liq",
+    "only_three",
+    "only_two",
+    "reduce",
+    "remove",
+    "to_exhaustion",
+    "to_grid",
+    "to_impact",
+    "to_iqr",
+    "to_others"
+  ],
+  "final_fit": false,
+  "dates": {
+    "100": [
+      100,
+      100,
+      149
+    ],
+    "150": [
+      150,
+      150,
+      199
+    ],
+    "200": [
+      200,
+      200,
+      249
+    ],
+    "frozen": [
+      100,
+      150,
+      249
+    ],
+    "validation": [
+      250,
+      250,
+      274
+    ],
+    "offset_75": [
+      75,
+      75,
+      124
+    ],
+    "offset_125": [
+      125,
+      125,
+      174
+    ],
+    "offset_175": [
+      175,
+      175,
+      224
+    ],
+    "offset_225": [
+      225,
+      225,
+      274
+    ]
+  },
+  "selection": []
+}

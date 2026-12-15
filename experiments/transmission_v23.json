@@ -1,0 +1,91 @@
+{
+  "seed": 231215,
+  "permutations": 16,
+  "protocol": "Results/V23/protocol.md",
+  "candidate": "joint",
+  "controls": [
+    "breadth",
+    "mean5",
+    "base_chg_iqr",
+    "base_turn_iqr",
+    "base_liq_sd",
+    "gap_median",
+    "intra_median",
+    "ret_iqr",
+    "range_median",
+    "turn_iqr"
+  ],
+  "real_signals": [
+    "real_industry_catch",
+    "real_industry_retreat",
+    "real_industry_close",
+    "real_bridge_catch",
+    "real_bridge_retreat",
+    "real_bridge_close"
+  ],
+  "ridge_scales": [
+    1,
+    2
+  ],
+  "multiplier": 4.0,
+  "cap": 0.2,
+  "validation": true,
+  "repeats": 5000,
+  "windows": {
+    "100": {
+      "fit_end": 98,
+      "first": 100,
+      "last": 149
+    },
+    "150": {
+      "fit_end": 148,
+      "first": 150,
+      "last": 199
+    },
+    "200": {
+      "fit_end": 198,
+      "first": 200,
+      "last": 249
+    },
+    "frozen": {
+      "fit_end": 98,
+      "first": 150,
+      "last": 249
+    },
+    "offset_75": {
+      "fit_end": 73,
+      "first": 75,
+      "last": 124
+    },
+    "offset_125": {
+      "fit_end": 123,
+      "first": 125,
+      "last": 174
+    },
+    "offset_175": {
+      "fit_end": 173,
+      "first": 175,
+      "last": 224
+    },
+    "offset_225": {
+      "fit_end": 223,
+      "first": 225,
+      "last": 274
+    },
+    "validation": {
+      "fit_end": 248,
+      "first": 250,
+      "last": 274
+    },
+    "early": {
+      "fit_end": 48,
+      "first": 50,
+      "last": 274
+    }
+  },
+  "sha256": {
+    "transmission_v23.py": "5cf824549c9a6140ae0ce1f895e3648e689ba70a6242bddd9583cb5a562250c4",
+    "features_v23.py": "f4b8d44550552126eb6fa453e9c31b6f9d2b5d2ff69985a63a093984c753763f",
+    "protocol.md": "938960fba7a025f3c451ab2454c0f7cbf38f626cf5c6c52ddd393706b26109b9"
+  }
+}
