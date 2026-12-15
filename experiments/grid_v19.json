@@ -1,0 +1,36 @@
+{
+  "protocol": "0d8a926c50d8d229084ef8e3d83376792c9cf19eedd4334f0477732efe54ce42",
+  "uses_test": false,
+  "reference": "V14 nongraph",
+  "train_max": 248,
+  "checks": [
+    {
+      "reference": "V12",
+      "model": "V14"
+    },
+    {
+      "reference": "V12",
+      "model": "both"
+    },
+    {
+      "reference": "V12",
+      "model": "grid"
+    },
+    {
+      "reference": "V12",
+      "model": "tick"
+    },
+    {
+      "reference": "V14",
+      "model": "both"
+    },
+    {
+      "reference": "V14",
+      "model": "grid"
+    },
+    {
+      "reference": "V14",
+      "model": "tick"
+    }
+  ]
+}

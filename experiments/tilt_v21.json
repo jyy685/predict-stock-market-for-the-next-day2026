@@ -1,0 +1,19 @@
+{
+  "protocol": "1f4707d94686f9e124d80faffd09ee625808c7637bb78cd8a9e0649203f47468",
+  "uses_test": false,
+  "train_max": 248,
+  "parents": [
+    "V15",
+    "V19"
+  ],
+  "checks": [
+    {
+      "reference": "V12",
+      "checks": true
+    },
+    {
+      "reference": "V19",
+      "checks": true
+    }
+  ]
+}

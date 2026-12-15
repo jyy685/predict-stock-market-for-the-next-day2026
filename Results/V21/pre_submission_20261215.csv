@@ -1,0 +1,2 @@
+version,file,sha256,reference,public_reference,benchmark_forecast,rolling_delta,sparse12_delta,historical18_delta,validation_delta,shadow_forecast
+V21_price_network,Submission_V21_price_network.csv,112a3b90dc7fd36b346f3feabed40f6d8cafcdc6ec1ddb2363cd14ba9fb75380,V12,0.6456400000,0.6456400000,0.0005935336,0.0022959066,0.0006909018,0.0021061014,0.6463309018
