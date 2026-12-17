@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "question": "Does a principal-component factor of the cross-section predict the next-day market up-rate?",
+  "data_fact": "All 342 features are standardised within each day (day mean <= 0.017, sd ~ 1), so only the shape of the cross-section carries day-level information.",
+  "cross_section_pca": {
+    "construction": "Per day eigenvalue spectrum of the 342x342 (and 11x11 price-volume) feature correlation matrix.",
+    "stats": ["l1", "l1_share", "l2", "l2_over_l1", "top5_share", "top10_share", "effective_rank", "spectral_entropy", "n_above_one"],
+    "best": {
+      "pca_all_effective_rank": {"B": 0.4885, "C": 0.5093, "D": 0.5274, "E": 0.6794, "roll": 0.5084},
+      "pca_pv_l2": {"B": 0.4738, "C": 0.5152, "D": 0.5121, "E": 0.6770, "roll": 0.5004}
+    },
+    "verdict": "Validation-only pattern: E up to 0.68 while rolling folds stay at 0.50-0.53. No usable factor."
+  },
+  "time_series_pca": {
+    "construction": "PCA over days of 82 same-day cross-sectional statistics (rolling columns dropped to avoid Test mis-scaling).",
+    "components": 12,
+    "explained_variance_first5": [0.213, 0.1067, 0.0812, 0.0739, 0.0547],
+    "best_rolling": {"pc9": 0.5407, "pc2": 0.5344, "pc11": 0.5284},
+    "verdict": "No component reaches 0.55 on the rolling folds."
+  },
+  "conclusion": "A PCA/factor route to market prediction is not supported by the data: the day-level information is limited to cross-sectional shape, whose eigenvalue summaries are already well covered by the V135 moment scan and behave the same way (validation-only)."
+}

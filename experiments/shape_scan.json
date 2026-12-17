@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-17",
+  "question": "Do cross-sectional shape statistics of the other 331 features (never scanned by V135) predict the next-day market up-rate?",
+  "scan": {
+    "features": 342,
+    "stats_per_feature": 12,
+    "columns": 4104,
+    "evaluated": 2337,
+    "stats": ["iqr", "skew", "kurt", "q10", "q90", "med", "mad", "meanabs", "above1", "below1", "beyond2", "tailratio"]
+  },
+  "new_family": {
+    "feature080_iqr": {"B": 0.5550, "C": 0.5486, "D": 0.5482, "E": 0.6353, "roll": 0.5506},
+    "feature106_meanabs": {"B": 0.5528, "C": 0.5411, "D": 0.5459, "E": 0.5144, "roll": 0.5466},
+    "feature186_kurt": {"B": 0.5703, "C": 0.5361, "D": 0.5437, "E": 0.5787, "roll": 0.5500},
+    "note": "feature080 = other comprehensive income (annual); feature106 = owners' equity changes; feature186 = minority dividends. Mutually correlated 0.68-0.93, but only 0.10-0.16 with chg_iqr / breadth, so a genuinely separate channel."
+  },
+  "feature080_iqr_checks": {
+    "autocorrelation": 0.992,
+    "corr_with_date": -0.855,
+    "spearman_with_target": 0.130,
+    "detrended_spearman": 0.127,
+    "detrended_auc": {"B": 0.5570, "C": 0.5487, "D": 0.5293, "E": 0.6359},
+    "permutation_min_fold_95pct": 0.511,
+    "verdict": "Not a pure time trend; survives linear detrending."
+  },
+  "sparse18": {
+    "feature080_iqr": 0.54812,
+    "feature080+feature001_above1": 0.55178,
+    "all_new_candidates": 0.55092,
+    "base_day_tower": 0.56256,
+    "reference_V122": 0.57581,
+    "sampling": "2048 (here 1024) random 18-day subsets of 50-274 with gaps >= 12, combinatorial sampler (y_i = d_i - 11*i, y uniform from 50..87)."
+  },
+  "adds_to_day_tower": {
+    "base": {"definition": "dispersion(level3) + 0.5*breadth_decay0.5", "B": 0.5287, "C": 0.5262, "D": 0.5013, "E": 0.7574, "roll": 0.5187, "sparse18": 0.56256},
+    "w5_v0.5": {"definition": "base + 5*feature080_iqr + 0.5*feature001_above1", "B": 0.5595, "C": 0.5594, "D": 0.5454, "E": 0.7509, "roll": 0.5548, "sparse18": 0.56420},
+    "w4_u1_v0.5": {"definition": "base + 4*feature080_iqr + (feature106+feature186)/2 + 0.5*feature001_above1", "B": 0.5611, "C": 0.5564, "D": 0.5457, "E": 0.7663, "roll": 0.5544, "sparse18": 0.56434},
+    "w2.5_u1_v0.5": {"B": 0.5622, "C": 0.5514, "D": 0.5490, "E": 0.7656, "roll": 0.5542, "sparse18": 0.56562}
+  },
+  "reference": {
+    "V122": {"roll": 0.56542, "E": 0.75671, "sparse18": 0.57581}
+  },
+  "caveat": "2337 candidates were scored, so the best fold-minimum (~0.548) is near the multiple-testing frontier. feature080_iqr beats a single-column permutation test (95th pct 0.511) but not a 2337-way correction. Needs an out-of-sample replication before it is trusted.",
+  "conclusion": "The all-342 shape scan found a new, independent and mildly predictive family (feature080_iqr and neighbours). Adding it to the day tower lifts the rolling mean from 0.5187 to 0.5548 and the sparse-18 value from 0.5626 to 0.5656, but the result is still below V122 (0.56542 / 0.57581)."
+}
