@@ -1,0 +1,106 @@
+{
+  "notes": "One extra line feed dropped at end. The SHA-256 of the archived file plus an LF must match the original. Python AST equality checked. The corresponding fields in the listed manifests use archived digests.",
+  "files": {
+    "SourceCode/events_v28.py": {
+      "original": "1b9eeb7ec7c6bdd7c676009821fb3b3cccfa30cc4fa65861c6846ff0adf295c2",
+      "archived": "da7ed1f2cad9e313aab96a3ec7a10b2eeb9e6411c9cf915bac5da37cbf842b73",
+      "manifests": [
+        "experiments/extreme_v28.json"
+      ]
+    },
+    "Results/V30/protocol.md": {
+      "original": "28fcb38ce2ef13a6cd745bc80f5e14ef9c54f205246c4874d4778decc6e58be3",
+      "archived": "f9377ab413b30357f78524d0413eae0c34873507f256be7e9caad7f187a66072",
+      "manifests": [
+        "experiments/concentration_v30.json"
+      ]
+    },
+    "Results/V30/README.md": {
+      "original": "abd4425eb79178174e172508079ba88305e9f7a06e35cdcf13beffee3a4be210",
+      "archived": "ea6291209bce6f42c8ec910f0a48c26459cbbb5e51755c08125794a86c43c3fe",
+      "manifests": []
+    },
+    "SourceCode/audit_v30.py": {
+      "original": "19fb774ab9a65ed344d366ef816d7ae6a33d707849e1db2067a06a1e273984e3",
+      "archived": "8a4060a6d92249c436d4b95467ed4fe1e32a68f360e69313fccadf555856fdf5",
+      "manifests": []
+    },
+    "SourceCode/concentration_v30.py": {
+      "original": "666938ef2c84e9820ed0ea8806e35a316a5d6b01a826c152aed56b97647d5400",
+      "archived": "96cd8e99153a60851cadb5bf054fd67ed3f1914573c25840fdddcc67552331f1",
+      "manifests": [
+        "experiments/concentration_v30.json"
+      ]
+    },
+    "SourceCode/evaluate_v30.py": {
+      "original": "1b3f253ff94d09bbb0d0984b4fe45b5f83d44d74814aaf241e6cbf153e6163bb",
+      "archived": "fadb7b64384bb39773902ff143f6355906c7592416b2020cca9905b60844975b",
+      "manifests": [
+        "experiments/concentration_v30.json"
+      ]
+    },
+    "SourceCode/test_concentration_v30.py": {
+      "original": "5dd7f63ea70ca2da795265e065248ccbd28c160a7f3cd2b93c29747ababd302e",
+      "archived": "b7f0b3600bc31da8258454f5de523143ce386f93c7f1e41ad9fc7a3cd23441ed",
+      "manifests": []
+    },
+    "Results/V32/inference.md": {
+      "original": "3b122e5b548c090ef8c2417de30a8f795522ca05b6679fdf85bb2e1191a3d3fb",
+      "archived": "50635d34e623ca35228bdc9c37ae8e3ef05fdf07a564e61a9d14b204833ce4c9",
+      "manifests": []
+    },
+    "Results/V32/protocol.md": {
+      "original": "5da2bf2aa1031f37a0beac12d9a74e4c7b00ec6691f7fcc608d63fd46cbb93bf",
+      "archived": "dbb9fba3ccd286e0af3fb77eca22e9acdeae93f9a7ec1532e127667943891521",
+      "manifests": [
+        "experiments/amplitude_v32.json"
+      ]
+    },
+    "Results/V32/README.md": {
+      "original": "2d5166ed91cc6563ae19250b5baf88f5a02d1b64d0a99c2197bd8c7a0a81df69",
+      "archived": "4663978b003fba924685a6bdfaf5acd077867457ef552851116a8a2388ca8cd6",
+      "manifests": []
+    },
+    "SourceCode/amplitude_v32.py": {
+      "original": "23c4c34d365776e57ba7404c1ff46df6c4bd9b63e5ae9482eaa61b1343256a1a",
+      "archived": "49913c8e3b3076fb71728aa821e9b5a1d31a0573a275944d25a0a0091711602a",
+      "manifests": [
+        "experiments/amplitude_v32.json"
+      ]
+    },
+    "SourceCode/audit_v32.py": {
+      "original": "cc19de4c197a8f989ccdbd5c15cdd8bce2701cd2065f070b00430d6b29ac0caa",
+      "archived": "d5d3b94a616de5d41ccb817eb80a504c9bc8e698cbe54a5c064b7a76bebe2c99",
+      "manifests": []
+    },
+    "SourceCode/evaluate_v32.py": {
+      "original": "e4fc0a9068cb47858e9f22934a8900b3f442169169aec782fd2a8b4e1dcff2c5",
+      "archived": "30de46c5e01b5557ad2a5ad80c3a5fc1b74ee87fd615be1be0804ea037da032c",
+      "manifests": [
+        "experiments/amplitude_v32.json"
+      ]
+    },
+    "SourceCode/inference_v32.py": {
+      "original": "9fe75f3741d9f6325923bca6fae49533f15a3901a735e81ae76cbe886ab759b3",
+      "archived": "ae77ea011e3e85f8c2eada256d26be3bc351a6f5d7eb009b3b7fef4522abc7e8",
+      "manifests": []
+    },
+    "SourceCode/structure_v32.py": {
+      "original": "88b65b9be0b42582c087a1d09a3525dfd2e2cbcbefeeefe0c3b0770c01ba685c",
+      "archived": "cdb9cbf2fce71d1603b95e932c850340552d08e025f96069dba41764c34dae25",
+      "manifests": [
+        "Results/V32/structure_record.json"
+      ]
+    },
+    "SourceCode/test_amplitude_v32.py": {
+      "original": "d6504022f7f4d5dfbe568300891b06a1bed5bec88a8b91f668210eec6fd4233f",
+      "archived": "5a5b89a193ee56a86ffdfc928d3904aaa510eb8582a3007c09b2db92f3f9977d",
+      "manifests": []
+    },
+    "SourceCode/test_inference_v32.py": {
+      "original": "4463b41bfa848fbf79d0e5147be8b15340ac39cf9e9d6d4e27bcb57863e4a41a",
+      "archived": "c8d7836aacf54aaa4752a5dccb05d40e1a40a2e3bac600bbad680145c07a0e99",
+      "manifests": []
+    }
+  }
+}

@@ -1,0 +1,7 @@
+reference_last,period,n,joint_top,strong,active,both,max_joint_in_25,max_strong_in_25
+98,full_fit,99,10,2,36,1,7.0,1.0
+98,historical,150,1,2,52,0,1.0,1.0
+98,validation,25,13,13,22,9,13.0,13.0
+248,full_fit,249,22,3,88,0,11.0,1.0
+248,historical,150,5,2,52,0,3.0,1.0
+248,validation,25,16,11,22,11,16.0,11.0

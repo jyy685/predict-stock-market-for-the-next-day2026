@@ -1,0 +1,161 @@
+{
+  "primary": "shrink20",
+  "training_end": "origin-2",
+  "seed": 331215,
+  "blend": 0.2,
+  "shrink_days": 60.0,
+  "thresholds": [
+    0.3333333333333333,
+    0.6666666666666666
+  ],
+  "floor": 0.005,
+  "permute_blocks": 25,
+  "negative_controls": [
+    "placebo_0",
+    "placebo_1",
+    "placebo_2",
+    "placebo_3"
+  ],
+  "windows": {
+    "100": [
+      100,
+      100,
+      149
+    ],
+    "frozen": [
+      100,
+      150,
+      249
+    ],
+    "150": [
+      150,
+      150,
+      199
+    ],
+    "200": [
+      200,
+      200,
+      249
+    ],
+    "offset_75": [
+      75,
+      75,
+      124
+    ],
+    "offset_125": [
+      125,
+      125,
+      174
+    ],
+    "offset_175": [
+      175,
+      175,
+      224
+    ]
+  },
+  "models": [
+    "V21",
+    "shrink20",
+    "global20",
+    "scaled20",
+    "high20",
+    "local20",
+    "independent",
+    "placebo_0",
+    "placebo_1",
+    "placebo_2",
+    "placebo_3"
+  ],
+  "inputs": [
+    "v_lag",
+    "v_lagmean",
+    "v_lagmiss",
+    "v_size",
+    "v_turn",
+    "v_change_rank",
+    "v_location",
+    "v_body",
+    "v_upper",
+    "v_lower",
+    "v_range_rank",
+    "v_flat",
+    "v_missing",
+    "v_gap_rank",
+    "v_intra_rank",
+    "v_gap_up",
+    "v_gap_down",
+    "v_reversal",
+    "v_close_limit",
+    "v_ret",
+    "v_gap",
+    "v_intra",
+    "v_range",
+    "v_absgap",
+    "v_excursion",
+    "v_limit_up",
+    "v_limit_lo",
+    "v_pullback",
+    "v_bounce",
+    "v_liq_rank",
+    "v_tilt",
+    "v_gap_active",
+    "v_ret_active",
+    "v_tail_turn",
+    "tick_rank",
+    "tick_log",
+    "tick_unresolved",
+    "relative_step",
+    "price_impact",
+    "single_tick",
+    "turn_grid",
+    "liq_grid",
+    "turn_cost",
+    "turn_pressure",
+    "range_pressure"
+  ],
+  "scaled": [
+    "v_ret",
+    "v_gap",
+    "v_intra",
+    "v_range",
+    "v_absgap",
+    "v_excursion",
+    "v_pullback",
+    "v_bounce",
+    "v_gap_active",
+    "v_ret_active"
+  ],
+  "settings": {
+    "objective": "binary",
+    "learning_rate": 0.055,
+    "n_estimators": 64,
+    "max_depth": 4,
+    "num_leaves": 12,
+    "min_child_samples": 300,
+    "reg_lambda": 10.0,
+    "verbosity": -1,
+    "random_state": 20261215,
+    "n_jobs": 3,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "validation_used": false,
+  "test_used": false,
+  "validation_eligible": false,
+  "bootstrap": {
+    "block_length": 5,
+    "draws": 3000
+  },
+  "sha256": {
+    "evaluate_v33.py": "4e2b6611d15241d086a498d42ba9f020691eeff17db629a7881ac446e105d8fe",
+    "volatility_v33.py": "1b6c92b26a529d2a1895790c201cb7ebd4b3601660114dbf1f6d3a9e1bc63c93",
+    "evaluate_v27.py": "ec739e2a9309282cfa93a888743e79450d2b3f75ba65320b8ff6da27305f791b",
+    "ordinal_v27.py": "28fe3c96f269a9956e7b8728b82ffbc316bfe4813a496565c1b703f53eeb754c",
+    "test_v33.py": "2ebc9b0c47b1177c853eb8385685cc6ac7c6fd3a8f1d470f1d35f4dca9262c11",
+    "protocol.md": "fb69cdc34d6b03707800eab56685502e1f1cd8542e0110071c4f742e170ee50d",
+    "windows.csv": "615f7f4fe09794c7222dc3e13c48a9f99c84d4bec253ded0dc932c271dfe5c59",
+    "criteria.csv": "0150ab2ebae718e91d936b7899696c6327cf248f94bccc72853426d46833765e",
+    "summary.csv": "f274dc45ea3543aa725eeba8c52c68b9faf3fbbe2a1abe64d74f7b7f497c807d",
+    "similarity.csv": "b35da3a15af72f27b42fbec9863428aa20a6fc2c7be77a57ce2ba9084c2312cb"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "V121": "joint",
+  "V122": "only_tail",
+  "files": {
+    "V121": "Submission_V121_joint_breadth",
+    "V122": "Submission_V122_tail_sync"
+  },
+  "reason": "V121 improves pooled AUC in every historical block. V122 uses complementary extreme origins, improves in all Train blocks and limits validation loss versus unrestricted sync. Locked before Test inference. No public score tuning."
+}

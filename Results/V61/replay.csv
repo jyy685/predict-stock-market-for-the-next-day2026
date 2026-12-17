@@ -1,0 +1,5 @@
+group,next_start,winner,past,next_auc,n
+all,150,V47/within,0.587937251128,0.56287639846,154
+different,150,V52/cells_dispersion,0.587086208722,0.569762910214,33
+all,200,V52/cells_dispersion,0.578424559468,0.550054750981,154
+different,200,V52/net_dispersion,0.565817166832,0.546755740702,31

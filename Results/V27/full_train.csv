@@ -1,0 +1,3 @@
+model,feature_end,source_end,rows,days,features,models,min_trees,max_trees
+ordinal20,248,249,791464,249,45,3,64,64
+binary20,248,249,791464,249,45,1,64,64

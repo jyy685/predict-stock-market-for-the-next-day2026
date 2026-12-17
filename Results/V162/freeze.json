@@ -1,0 +1,26 @@
+{
+  "locked": "2026-12-17T10:16:19.479508+08:00",
+  "candidate": "one.close",
+  "fit": [
+    0,
+    249
+  ],
+  "limit": 1,
+  "filename": "Submission_V162_market_state_close.csv",
+  "probability_map": "expit(score)",
+  "hashes": {
+    "Results\\V162\\train_features.csv": "206ab4f4486595693de393bd8c3bdc5c1bab87a442d67205e9568833765b80c4",
+    "Results\\V162\\replay.csv": "c2c73d2a87cb8a245ac163468581fce0587cd588222d900cb200da5a3bea8d51",
+    "SourceCode\\frozen_v162.py": "89047193e17242faad7553991e581e24ea9ff9039f34ffdf56491ce9c82beb6e",
+    "SourceCode\\export_v162.py": "f87b4f50957d2a9f27cacd2be3aa2f200e9900bd1562aaf12f8b364821639676",
+    "SourceCode\\price_v14.py": "13f212ddcac9f8959b4bc5f1bc915113abf84e6115693d43cc6c256e0597d6ee",
+    "SourceCode\\features_v14.py": "480231f63afe56795d19ebc7a7c99bb35d27a3583604dd82d709770fe892df78",
+    "SourceCode\\ties_v154.py": "0034555a7a6e00d0e5b128b4ac12e7154fe3d48e745a55f8e4d0420ca4ecdee4",
+    "SourceCode\\diagnose_v156.py": "ff192fc86354501b16dd2ec7bdab9b14416a62596a9192cc5627d3aa3e53af74",
+    "Results\\V161\\review.csv": "56fb6549281528b54d98bf431f354eef433893e2a7239cf596e6294f511a0591"
+  },
+  "base_public": 0.65173,
+  "uniform_delta": 0.025887075900364577,
+  "stress_delta": 0.03245107808689261,
+  "note": "Exploratory. Historical scenarios do not predict a score. No leaderboard fitting."
+}

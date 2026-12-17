@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一模型，为什么相差 0.20？</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f4f5f3;color:#17304b;font:16px/1.6 "Microsoft YaHei",sans-serif;max-width:1120px;padding:28px 3%;font-variant-numeric:tabular-nums}
+section{background:white;padding:22px 26px;margin:18px 0;border:1px solid #dbe2e5;border-radius:14px}
+h1{font-size:clamp(24px,4.2vw,40px);margin:4px 0}h2{font-size:20px;margin:0 0 8px}
+p{margin:8px 0 14px}small,footer{color:#536b7d}b,header small{color:#006b60}strong{color:#ad471d}
+.row{display:grid;grid-template-columns:92px 1fr 78px 78px 78px;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #edf0f1}
+.row:last-child{border:0}.row span{text-align:right}.track{height:15px;position:relative;background:#e9eef0;border-radius:3px}
+.bar{position:absolute;height:100%;background:#13837a;border-radius:3px}.tick{position:absolute;height:21px;width:3px;top:-3px;background:#0c2f5a}
+.warn{background:#fff5ec}.scroll{overflow:auto}.rows{min-width:590px}
+select{font:inherit;color:#123958;border:1px solid #9ab2bd;border-radius:6px;padding:5px 10px;margin-bottom:10px}
+#interval{display:grid;grid-template-columns:repeat(9,1fr);min-width:660px;text-align:center;gap:5px}
+.rail{height:106px;background:linear-gradient(#f5f7f7 49.5%,#8da0ae 49.5% 50.5%,#f5f7f7 50.5%);position:relative}
+.rail i{position:absolute;left:28%;width:44%}
+@media(max-width:680px){section{padding:16px}body{padding:16px 3%}}
+</style><header><small>社会经济网络　/　V53 至 V55　/　2026.12.16</small>
+<h1>同一个 V21，为什么相差 0.20？</h1>
+<p>六段历史回测平均 <b>0.55509</b>，官方验证 <strong>0.75783</strong>，归档公榜 0.64605。三者对应不同日期和样本。</p></header>
+<section><h2>01　把同日股票全部打成相同分</h2>
+<p>每段 25 天。<b>绿色条是完整模型</b>，深色竖线是每天只保留 V21 均分。横轴从 0.45 到 0.80。最后一列单独衡量同一天内的选股顺序。</p>
+<div class="scroll"><div class="rows" id="periods"><div class="row"><small>日期编号</small><small>整体 ROC-AUC</small><span>完整</span><span>仅均分</span><span>日均</span></div></div></div>
+<p>验证期仅用每日均分就有 0.75908。整体分数高，仍可能掩盖个股排序出错。第 250 至 274 日为官方验证，其他行来自三个训练期回测窗口。</p></section>
+<section><h2>02　哪种本地指标选对了历史版本？</h2>
+<label for="metric">切换排序依据　</label><select id="metric"><option value="auc">连续 50 日</option><option value="sparse">固定间隔 12 日</option><option value="daily">日均 AUC</option><option value="validation">官方验证</option><option value="frozen">冻结回测</option></select>
+<div id="match"></div><div class="scroll"><div class="rows" id="models"></div></div>
+<small>条形长度按当前指标的最小值和最大值缩放。只包含能对齐历史预测与公榜的 11 版。相同分数取并列名次，55 次两两比较共享模型。</small></section>
+<section><h2>03　换一个日期间隔，结论就可能翻转</h2>
+<p>V52 仅离散度版相对 V21 的整体 AUC 差值。每个间隔遍历所有起点偏移后取平均。</p>
+<div class="scroll"><div id="interval"></div></div>
+<p><strong>间隔 10 至 13 日均落后</strong>，其余五种间隔均领先。没有证据可以由此推断真实测试集的抽样规则。</p></section>
+<footer>数据来源为项目 V36、V52 至 V55 归档。页面离线运行，没有调用 Kaggle 或外部服务。</footer>
+<script>
+const archive=[{"model": "V3", "public": 0.62866, "auc": 0.5452303762, "sparse": 0.5725244797, "daily": 0.5192796603, "validation": 0.7055681922, "frozen": 0.5398178287}, {"model": "V4", "public": 0.63498, "auc": 0.5480090371, "sparse": 0.571574363267, "daily": 0.520661853433, "validation": 0.6921228712, "frozen": 0.5403394932}, {"model": "V5 stable", "public": 0.63761, "auc": 0.560525019933, "sparse": 0.5833783204, "daily": 0.5192796603, "validation": 0.6981391795, "frozen": 0.5538288079}, {"model": "V5 aggressive", "public": 0.64117, "auc": 0.551925503333, "sparse": 0.579429124533, "daily": 0.517310743667, "validation": 0.7574662352, "frozen": 0.549064024}, {"model": "V7-A", "public": 0.61487, "auc": 0.535552931633, "sparse": 0.5550812311, "daily": 0.5192796603, "validation": 0.6836361882, "frozen": 0.5241644124}, {"model": "V8-B", "public": 0.6434, "auc": 0.558721311, "sparse": 0.583134639167, "daily": 0.517902406967, "validation": 0.7554157002, "frozen": 0.5530081909}, {"model": "V8-A", "public": 0.62053, "auc": 0.5618041348, "sparse": 0.5645191046, "daily": 0.5088210176, "validation": 0.7420249749, "frozen": 0.5580203255}, {"model": "V9", "public": 0.63911, "auc": 0.559013303233, "sparse": 0.5805038296, "daily": 0.517902406967, "validation": 0.7556163363, "frozen": 0.5540768765}, {"model": "size_safe", "public": 0.63107, "auc": 0.5625208723, "sparse": 0.5853723689, "daily": 0.517902406967, "validation": 0.7540314543, "frozen": 0.5580950639}, {"model": "V12", "public": 0.64564, "auc": 0.559789578533, "sparse": 0.5860940499, "daily": 0.530205708333, "validation": 0.7557275014, "frozen": 0.5534036244}, {"model": "V21", "public": 0.64605, "auc": 0.560383112133, "sparse": 0.588389956533, "daily": 0.537555073067, "validation": 0.7578336028, "frozen": 0.5542491703}],segments=[{"first": 100, "last": 124, "rate_sd": 0.190371989534, "oracle": 0.716116546138, "market": 0.597038490134, "full": 0.60163316264, "daily": 0.538797418857, "opportunity": 0.216116546138, "capture": 0.449009998855, "stock_effect": 0.00459467250609, "period": "100"}, {"first": 125, "last": 149, "rate_sd": 0.189761155042, "oracle": 0.714924077563, "market": 0.51523235966, "full": 0.522022148834, "daily": 0.511140699938, "opportunity": 0.214924077563, "capture": 0.0708732117539, "stock_effect": 0.00678978917358, "period": "100"}, {"first": 150, "last": 174, "rate_sd": 0.23546667312, "oracle": 0.772760930038, "market": 0.574976371649, "full": 0.579641345427, "daily": 0.54023721689, "opportunity": 0.272760930038, "capture": 0.274879439802, "stock_effect": 0.00466497377806, "period": "150"}, {"first": 175, "last": 199, "rate_sd": 0.239556740301, "oracle": 0.776916158599, "market": 0.548949195584, "full": 0.554038854137, "daily": 0.544780286626, "opportunity": 0.276916158599, "capture": 0.176765400155, "stock_effect": 0.00508965855264, "period": "150"}, {"first": 200, "last": 224, "rate_sd": 0.206022158847, "oracle": 0.736780739382, "market": 0.496268247232, "full": 0.500111172018, "daily": 0.547805655697, "opportunity": 0.236780739382, "capture": -0.0157603729823, "stock_effect": 0.00384292478532, "period": "200"}, {"first": 225, "last": 249, "rate_sd": 0.238856393125, "oracle": 0.777833575142, "market": 0.562168791927, "full": 0.573078077273, "daily": 0.54256916034, "opportunity": 0.277833575142, "capture": 0.223762703608, "stock_effect": 0.010909285346, "period": "200"}, {"first": 250, "last": 274, "rate_sd": 0.327068428045, "oracle": 0.872553081771, "market": 0.759083654098, "full": 0.757833602812, "daily": 0.575035545824, "opportunity": 0.372553081771, "capture": 0.695427488792, "stock_effect": -0.00125005128636, "period": "validation"}],steps=[{"step": 8, "phase": 0.00292566474438, "triple": -0.0134430452584, "lag": 0.00166702153709, "rho_phase": 0.654545454545, "rho_triple": -0.0909090909091}, {"step": 9, "phase": 0.0120911603026, "triple": 0.00882960115559, "lag": 0.0140181253483, "rho_phase": 0.545454545455, "rho_triple": -0.118181818182}, {"step": 10, "phase": -0.00472915150978, "triple": -0.0129658612093, "lag": -0.0180945834707, "rho_phase": 0.763636363636, "rho_triple": 0.690909090909}, {"step": 11, "phase": -0.00477063089458, "triple": -0.00742047286404, "lag": -0.00990036581257, "rho_phase": 0.681818181818, "rho_triple": 0.390909090909}, {"step": 12, "phase": -0.00547923492531, "triple": -0.0142979901413, "lag": -0.0122484288738, "rho_phase": 0.781818181818, "rho_triple": 0.890909090909}, {"step": 13, "phase": -0.00919058978861, "triple": -0.00646877052412, "lag": -0.00949276268419, "rho_phase": 0.790909090909, "rho_triple": 0.845454545455}, {"step": 14, "phase": 0.015692282843, "triple": 0.00476591571902, "lag": 0.0147556091275, "rho_phase": 0.345454545455, "rho_triple": 0.218181818182}, {"step": 15, "phase": 0.0167326628884, "triple": 0.0237969625605, "lag": 0.0572551402862, "rho_phase": -0.0363636363636, "rho_triple": -0.3}, {"step": 16, "phase": 0.0110347480348, "triple": 0.00765916608332, "lag": 0.0256733599041, "rho_phase": 0.327272727273, "rho_triple": 0.3}];
+const by=id=>document.getElementById(id), fmt=x=>x.toFixed(5);
+for(const r of segments){
+by('periods').innerHTML+='<div class="row '+(r.first===250?'warn':'')+'">'+r.first+'–'+r.last+
+'<div class="track"><div class="bar" style="width:'+((r.full-.45)/.35*100)+'%"></div><div class="tick" style="left:'+((r.market-.45)/.35*100)+'%"></div></div><span>'+fmt(r.full)+'</span><span>'+fmt(r.market)+'</span><span>'+fmt(r.daily)+'</span></div>'}
+function redraw(){
+const key=by('metric').value, a=[...archive].sort((x,y)=>y[key]-x[key]), hi=a[0][key],lo=a.at(-1)[key];
+let n=0,t=0;for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++){if(a[i][key]-a[j][key]<=1e-9)t++;else if(a[i].public>a[j].public)n++}
+by('match').innerHTML='<b>55 对中选对 '+n+' 对</b>，本地并列 '+t+' 对。';
+by('models').innerHTML='<div class="row"><small>版本</small><small>本地指标</small><span>本地</span><span>公榜</span><span>公榜序位</span></div>'+
+a.map(r=>'<div class="row '+(r.model==='V21'?'warn':'')+'"><small>'+r.model+'</small><div class="track"><div class="bar" style="width:'+(100*(r[key]-lo)/(hi-lo))+'%"></div></div><span>'+fmt(r[key])+'</span><span>'+fmt(r.public)+'</span><span>'+(1+a.filter(z=>z.public>r.public).length)+'</span></div>').join('')}
+by('metric').onchange=redraw;redraw();
+by('interval').innerHTML=steps.map(r=>'<div>'+r.step+' 日<div class="rail"><i style="height:'+Math.abs(r.phase*2700)+'%;'+(r.phase>0?'bottom:50%;background:#13837a':'top:50%;background:#bb542d')+'"></i></div><small>'+(r.phase>0?'+':'')+fmt(r.phase)+'</small></div>').join('')
+</script></html>

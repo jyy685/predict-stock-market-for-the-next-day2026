@@ -1,0 +1,53 @@
+{
+  "generated": false,
+  "submission": false,
+  "reference": "V8-B",
+  "names": [
+    "V3",
+    "V4",
+    "V5 stable",
+    "V5 aggressive",
+    "V7-A",
+    "V8-B",
+    "V8-A",
+    "V9",
+    "size_safe",
+    "V12",
+    "V21"
+  ],
+  "windows": {
+    "100": [
+      100,
+      100,
+      149
+    ],
+    "150": [
+      150,
+      150,
+      199
+    ],
+    "200": [
+      200,
+      200,
+      249
+    ],
+    "validation": [
+      250,
+      250,
+      274
+    ],
+    "frozen": [
+      100,
+      150,
+      249
+    ]
+  },
+  "seed": 2026121536,
+  "reps": 2000,
+  "permutations": 5000,
+  "hashes": {
+    "SourceCode/pair_scores_v36.py": "f4561c89bf2f7ab86c38833d25fbe624ec0d0f491d3ae1ec1163e11428a3d380",
+    "SourceCode/replay_v36.py": "4d25dd145bc729234a7c3731fc2b962fa4463399c24b0aff8b2f67fc38dd3524",
+    "Results/V36/protocol.md": "22385e8213d4dc4cf78b1472ea596ff58c22081b76074d9d17014bd8aa0c2258"
+  }
+}

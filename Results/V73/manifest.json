@@ -1,0 +1,26 @@
+{
+  "fit": [
+    0,
+    249
+  ],
+  "rows_train": 794935,
+  "source": "112a3b90dc7fd36b346f3feabed40f6d8cafcdc6ec1ddb2363cd14ba9fb75380",
+  "decision": "58a3feea7e42838ce07ecf396f5a45fa0ffb8e92d12d3c95b043ab4d33c306dc",
+  "beta": {
+    "up_lock": 0.5306390242580254,
+    "up_back": -0.4121072935774102,
+    "down_lock": -0.9866933215611405,
+    "down_back": -0.16163774278986376
+  },
+  "reference": 0.01900705849978577,
+  "replay": [
+    0.5680955079877315,
+    0.5720284183834665,
+    0.5437230733028149
+  ],
+  "rows": 57138,
+  "minimum": 0.345421235496,
+  "maximum": 0.664273600981,
+  "verified_prior_files": 16,
+  "sha256": "7089afab20e9d4aed0913494e5b173ba4c4599e15d5687dae615714ba3fbdb03"
+}

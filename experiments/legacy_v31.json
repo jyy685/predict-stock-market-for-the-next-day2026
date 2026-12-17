@@ -1,0 +1,20 @@
+{
+  "reference": "V21",
+  "primary": "new_network",
+  "validation": true,
+  "train_eligible": [
+    "legacy25",
+    "new_network",
+    "new_plain",
+    "pooled",
+    "pooled_half"
+  ],
+  "sha256": {
+    "Results/V31/protocol.md": "97e14f408dae2cf3faf96d1f610165e9b45dbb890d062a58f87d228911c260af",
+    "SourceCode/legacy_v31.py": "810a548f3bfdb62318a73a874f625121ed8cdc1aed167eb88d391b96f298b51c",
+    "SourceCode/evaluate_v29.py": "60f53dc235615cedfde7012c342add6ea26b6bdcf29be127f93ff488f92a8982",
+    "SourceCode/evaluate_v25.py": "1a64f2cc6da2b4183eae85397bf362aabdc73ab5a778ae8cb9f64b92f57aea93",
+    "SourceCode/evaluate_v31.py": "2774ba657a8587fb654fa898525cdb824db2f28e4315adcdfc45cff08f5515e5"
+  },
+  "final_fit": false
+}

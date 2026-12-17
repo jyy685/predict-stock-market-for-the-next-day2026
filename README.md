@@ -2,6 +2,20 @@
 
 南京大学《社会经济网络》期末项目。使用截至预测日收盘可见的个股和经济网络信息，预测下一市场交易日上涨的概率。比赛使用整体 ROC-AUC，实验同时报告日均 AUC，用于检查同日个股排序。
 
+## 截至 V163 的结果 · 2026-12-17
+
+**公榜最高 [V122 同行同步差](Results/V122/README.md) 为 0.65173**，比 V73 高 0.00529。最近一次 [V162 纯市场模型](Results/V162/README.md) 为 0.54272。V163 复核了这次落差，没有新增提交。
+
+[结果总览](Results/README.md) · [逐版研究索引](Results/versions.md) · [23 条公榜记录](Results/public_scores.csv) · [V122 提交文件](Results/V122/Submission_V122_tail_sync.csv) · [V163 复盘](Results/V163/README.md) · [接续说明](实验记录与接续说明.md)
+
+| 关注点 | 阅读入口 |
+|---|---|
+| 哪个方案在线上表现最好 | [V121 与 V122 的共同冻结记录](Results/V121/freeze.json)和[V122 归因](Results/V124/README.md) |
+| 本地估分为什么会失准 | [历史回放](Results/V126/README.md)、[选日敏感性](Results/V134/README.md)和[阶段偏移](Results/V163/README.md) |
+| 单一统计量能否代替个股模型 | [成交离散度](Results/V142/README.md)、[重复值与分位](Results/V155/README.md)和[状态切换](Results/V160/README.md) |
+
+以下按研究阶段保留当时的判断。分数、名次、待提交计划和剩余额度只对应记录当天。
+
 ## V22–V26 市场方向与跨日排序（2026-12-15）
 
 保留 [V21](Results/V21/README.md) 为正式基准，**公榜 0.64605**。新增五条市场研究路径都没有在时间窗口和不同抽样方式下稳定改进。未生成这五个版本的提交文件。

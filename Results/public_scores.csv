@@ -1,0 +1,24 @@
+﻿模型,Kaggle公榜AUC,拟合口径或记录说明,三折整体AUC均值,Validation整体AUC,公榜来源_仓库相对路径
+首版 lgbm_stock_only_mkt,0.59740,早期基线，未复核,,,README.md
+双塔 β=0.25,0.63408,Train,,,实验记录与接续说明.md
+宽度门控 β=0.25,0.62819,Train+Validation,,,实验记录与接续说明.md
+日度 ridge α=100,0.64319,Train+Validation,,,实验记录与接续说明.md
+V2 ens3,0.63182,Train+Validation,,,实验记录与接续说明.md
+valcorr k10,0.62761,Train，Validation 选规则,,,实验记录与接续说明.md
+D1,0.60461,队友记录，配置待确认,,,实验记录与接续说明.md
+rel20,0.57879,队友记录，配置待确认,,,实验记录与接续说明.md
+V3,0.62866,Train,0.54523,0.70557,Results/V126/scores.csv
+V4,0.63498,Train,0.54801,0.69212,Results/V126/scores.csv
+V5 stable,0.63761,Train,0.56053,0.69814,Results/V126/scores.csv
+V5 aggressive,0.64117,Train,0.55193,0.75747,Results/V126/scores.csv
+V7-A,0.61487,Train,0.53555,0.68364,Results/V126/scores.csv
+V8-B,0.64340,Train,0.55872,0.75542,Results/V126/scores.csv
+V8-A,0.62053,Train,0.56180,0.74202,Results/V126/scores.csv
+V9,0.63911,Train,0.55901,0.75562,Results/V126/scores.csv
+V10 size_safe,0.63107,Train,0.56252,0.75403,Results/V11/reported.csv
+V12,0.64564,Train,0.55979,0.75573,Results/V12/reported.csv
+V21,0.64605,Train,0.56038,0.75783,Results/V21/reported.csv
+V73,0.64644,Train,0.56128,0.75824,Results/V73/reported.csv
+V121,0.63977,Train,0.56790,0.76112,Results/V121/reported.csv
+V122,0.65173,Train,0.56542,0.75671,Results/V122/reported.csv
+V162,0.54272,Train,0.58263,0.75059,Results/V162/reported.csv

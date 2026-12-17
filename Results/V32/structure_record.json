@@ -1,0 +1,15 @@
+{
+  "seed": 2026123201,
+  "repeats": 2000,
+  "pairs_per_group": 80,
+  "reference": "c7abe1dc9246cd9f4311dfdc554ea706c7e5a7270e63d525fbc20dbfa25669a5",
+  "locked_daily": "1af26835f60664801add4b31022580cf92f11bf2cf81ac9a5621d689799e44b5",
+  "code_sha256": "cdb9cbf2fce71d1603b95e932c850340552d08e025f96069dba41764c34dae25",
+  "design_sha256": "6376fc3d7319ce8c1e8e5d40c2783452472020a58941c05df3389f0d50857431",
+  "draws_sha256": "79828854a93ccde4d4ef9d0b68fd0b3a9596c73880799d0068b565cf20409c82",
+  "tables": {
+    "structure.csv": "832ba51889a4f74ebd6212c1a2a9a64ede80caba00d8ddb3654f9ae4f2489a90",
+    "structure_phases.csv": "61c4369be71e359851194a556e4dd53e1b92c7891b02d47be4eb2ae323290a07",
+    "structure_draws.csv": "4a34d2b8b255241d39bbf64f27d91d421299c38e9fdf94f230051bd1ffaf88dc"
+  }
+}

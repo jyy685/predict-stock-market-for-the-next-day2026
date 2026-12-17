@@ -1,0 +1,2 @@
+date_beijing,version,file,local_sha256,status,public_score,previous_best,gain,remaining_reported,source
+2026-12-16,V73_event_adaptive,Submission_V73_event_adaptive.csv,7089afab20e9d4aed0913494e5b173ba4c4599e15d5687dae615714ba3fbdb03,Complete,0.64644,0.64605,0.00039,2,user supplied Kaggle receipt

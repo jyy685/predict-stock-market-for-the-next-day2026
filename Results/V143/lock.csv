@@ -1,0 +1,13 @@
+field,direction,source
+low.div,1,fixed
+low.s8,1,fixed
+low.shape,1,fixed
+low.iqr,1,fixed
+low.distinct,1,fixed
+turn.div,1,fixed
+move.medabs,1,fixed
+low.clump,-1,prefix
+liq.clump,-1,prefix
+move.tail,-1,prefix
+active.tail,-1,prefix
+turn.up,1,prefix

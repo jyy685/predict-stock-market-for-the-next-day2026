@@ -1,0 +1,10 @@
+tag,choice,prior
+100,activity,98
+150,activity,148
+200,spectral,198
+frozen,activity,98
+validation,activity,248
+early,spectral,48
+offset_75,activity,73
+offset_125,activity,123
+offset_175,spectral,173

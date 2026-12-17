@@ -32,3 +32,20 @@ Results/V2[2-6]/*.md text eol=lf
 Results/V2[2-6]/*.json text eol=lf
 SourceCode/*_v2[2-6].py text eol=lf
 experiments/*_v2[2-6].json text eol=lf
+
+# V27-V163 archives include SHA-256 locks on both LF and CRLF files.
+# Preserve exact original bytes across checkouts, including scripts and protocols.
+Results/V2[7-9]/** -text
+SourceCode/*_v2[7-9].py -text
+Results/V[3-9][0-9]/** -text
+SourceCode/*_v[3-9][0-9].py -text
+Results/V1[0-5][0-9]/** -text
+SourceCode/*_v1[0-5][0-9].py -text
+Results/V16[0-3]/** -text
+SourceCode/*_v16[0-3].py -text
+SourceCode/final_pair_review.py -text
+SourceCode/test_dec16.py -text
+Results/rules_20261215/** -text
+experiments/*_v2[7-9].json -text
+experiments/*_v3[0-7].json -text
+Results/public_scores.csv text eol=lf

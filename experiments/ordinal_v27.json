@@ -1,0 +1,189 @@
+{
+  "uses_test": false,
+  "validation_labels_for_fit": false,
+  "diagnostics": true,
+  "main": "ordinal20",
+  "fallback": "band20",
+  "thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "blend": 0.2,
+  "inputs": [
+    "v_lag",
+    "v_lagmean",
+    "v_lagmiss",
+    "v_size",
+    "v_turn",
+    "v_change_rank",
+    "v_location",
+    "v_body",
+    "v_upper",
+    "v_lower",
+    "v_range_rank",
+    "v_flat",
+    "v_missing",
+    "v_gap_rank",
+    "v_intra_rank",
+    "v_gap_up",
+    "v_gap_down",
+    "v_reversal",
+    "v_close_limit",
+    "v_ret",
+    "v_gap",
+    "v_intra",
+    "v_range",
+    "v_absgap",
+    "v_excursion",
+    "v_limit_up",
+    "v_limit_lo",
+    "v_pullback",
+    "v_bounce",
+    "v_liq_rank",
+    "v_tilt",
+    "v_gap_active",
+    "v_ret_active",
+    "v_tail_turn",
+    "tick_rank",
+    "tick_log",
+    "tick_unresolved",
+    "relative_step",
+    "price_impact",
+    "single_tick",
+    "turn_grid",
+    "liq_grid",
+    "turn_cost",
+    "turn_pressure",
+    "range_pressure"
+  ],
+  "settings": {
+    "objective": "binary",
+    "learning_rate": 0.055,
+    "n_estimators": 64,
+    "max_depth": 4,
+    "num_leaves": 12,
+    "min_child_samples": 300,
+    "reg_lambda": 10.0,
+    "verbosity": -1,
+    "random_state": 20261215,
+    "n_jobs": 3,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "seed": 271215,
+  "windows": {
+    "100": [
+      100,
+      100,
+      149
+    ],
+    "frozen": [
+      100,
+      150,
+      249
+    ],
+    "150": [
+      150,
+      150,
+      199
+    ],
+    "200": [
+      200,
+      200,
+      249
+    ],
+    "offset_75": [
+      75,
+      75,
+      124
+    ],
+    "offset_125": [
+      125,
+      125,
+      174
+    ],
+    "offset_175": [
+      175,
+      175,
+      224
+    ],
+    "offset_225": [
+      225,
+      225,
+      274
+    ],
+    "validation": [
+      250,
+      250,
+      274
+    ],
+    "early": [
+      50,
+      50,
+      274
+    ]
+  },
+  "models": [
+    "V21",
+    "ordinal20",
+    "band20",
+    "binary20",
+    "raw20",
+    "equal20",
+    "median20",
+    "shuffle20",
+    "independent",
+    "replace"
+  ],
+  "sha256": {
+    "evaluate_v27.py": "ec739e2a9309282cfa93a888743e79450d2b3f75ba65320b8ff6da27305f791b",
+    "ordinal_v27.py": "28fe3c96f269a9956e7b8728b82ffbc316bfe4813a496565c1b703f53eeb754c",
+    "targets_v27.py": "2c9b6ef9b6c32c61d15f990ce32df6ae833ed0f258ba88da06fd6945881889c1",
+    "protocol.md": "2f4605bf337321608db0ab379f6710f9dd2e1ab2713e6b0fc1ff060648c6160f",
+    "target_note.md": "fded10b11abe4150e12a8cd4f5cdfbbbfd4b6854d3614b3bd6e71d28120720a4",
+    "stress_v27.py": "aa4baa8e553ce7f1861e836c8e946cd6e18f09cc4ab3d720ed5b72db4faa4d63",
+    "inference_v27.py": "da867c648ac6b453e3e1f38931dbe9f7e22bc6a9294eef660c0431a28ad60793",
+    "stress_note.md": "2db2102b50d9fc53ca4d44d6275bc43863c4d8cf46491cdfdc763b596d1a31bd",
+    "verify_v27.py": "bf7a9f7f8212c8360d0b65ae39fb37dcbff348cc6a5fe6f9d01a32e6ad5d0ac9",
+    "audit_v27.py": "21af3deec15a7601213f5a11e94511b5dcbde71bd1d0c0d3815ef7a3dfb39128"
+  },
+  "stress": {
+    "shuffle_seeds": [
+      271215,
+      271216,
+      271217,
+      271218,
+      271219
+    ],
+    "weights": [
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  "full_train_check": [
+    {
+      "model": "ordinal20",
+      "feature_end": 248,
+      "source_end": 249,
+      "rows": 791464,
+      "days": 249,
+      "features": 45,
+      "models": 3,
+      "min_trees": 64,
+      "max_trees": 64
+    },
+    {
+      "model": "binary20",
+      "feature_end": 248,
+      "source_end": 249,
+      "rows": 791464,
+      "days": 249,
+      "features": 45,
+      "models": 1,
+      "min_trees": 64,
+      "max_trees": 64
+    }
+  ]
+}

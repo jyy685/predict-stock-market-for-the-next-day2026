@@ -1,0 +1,13 @@
+field,direction,source
+width.relative,1,fixed
+range.ind,1,fixed
+tick.med,1,fixed
+cost.med,1,fixed
+cost.relative,1,fixed
+product.turn,1,fixed
+product.cap,1,prefix
+mirror.diff,1,prefix
+cost.typical,1,prefix
+width.mean,1,prefix
+range.flat,-1,prefix
+tick.mean,1,prefix

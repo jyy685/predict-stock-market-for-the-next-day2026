@@ -1,0 +1,11 @@
+cohort,metric,n,rho,correct,ties,pairs,winner,winner_public
+all,auc,11,0.190909090909,33,0,55,size_safe,0.63107
+all,sparse,11,0.781818181818,45,0,55,V21,0.64605
+all,daily,11,0.351912198624,31,6,55,V21,0.64605
+all,validation,11,0.809090909091,45,0,55,V21,0.64605
+all,frozen,11,0.218181818182,34,0,55,size_safe,0.63107
+without_12_21,auc,9,0.166666666667,20,0,36,size_safe,0.63107
+without_12_21,sparse,9,0.6,26,0,36,size_safe,0.63107
+without_12_21,daily,9,-0.207019667803,12,6,36,V4,0.63498
+without_12_21,validation,9,0.683333333333,27,0,36,V5 aggressive,0.64117
+without_12_21,frozen,9,0.183333333333,21,0,36,size_safe,0.63107

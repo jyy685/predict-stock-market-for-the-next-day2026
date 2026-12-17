@@ -1,0 +1,7 @@
+period,mode,event,direction
+100,fixed99,-industry_prior +turn +hot_loc,+lock +turn_disp +compression
+100,expand,-industry_prior +turn +hot_loc,+lock +turn_disp +compression
+150,fixed99,-industry_prior +turn +hot_loc,+lock +turn_disp +compression
+150,expand,-shareholder_central -reversals -shareholder_late,-asym -skew -shareholder_late
+200,fixed99,-industry_prior +turn +hot_loc,+lock +turn_disp +compression
+200,expand,-hist4 +accelerate -mean4,+gap_width -shareholder_late +analyst_prior
