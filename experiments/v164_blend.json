@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-17",
+  "what": "V164 = V122 day ordering + lambda * cross-sectional shape composite (feature080_iqr, feature106_meanabs, feature186_kurt)",
+  "composite": {
+    "members": ["feature080_iqr", "feature106_meanabs", "feature186_kurt"],
+    "rolling": {"B": 0.5660, "C": 0.5393, "D": 0.5811, "roll": 0.5621},
+    "validation": 0.5542,
+    "corr_with_V122_day_order": -0.229
+  },
+  "test_period_observations": {
+    "feature080_iqr": {"275_281": 0.0052, "282_292": 0.0501, "ratio": 9.68,
+                        "train_validation_range": [0.0052, 0.0193]},
+    "note": "The test-day values of feature080_iqr after day 282 lie entirely outside the train/validation range. breadth_prev0 rises from 0.384 to 0.593 over the same break, and the relation table edge count jumps 2.3x at day 282.",
+    "composite_z": {"before_282": [-1.2, -1.7], "after_282": 0.75}
+  },
+  "submitted": {
+    "file": "outputs/V164_v122_comp_l0.75/Submission.csv",
+    "lambda": 0.75,
+    "sha256_prefix": "258a29d923e525ba",
+    "day_order_corr_with_V122": 0.765,
+    "public": 0.58191
+  },
+  "candidates_not_submitted": {
+    "V164_v122_comp_l0.5": {"day_order_corr_with_V122": 0.856, "sha256_prefix": "7a5624539db4"},
+    "V164_v122_comp_l1.0": {"day_order_corr_with_V122": 0.604, "sha256_prefix": "766a83cf32ce"},
+    "V164_v122_f080_l0.5": {"day_order_corr_with_V122": 0.794, "sha256_prefix": "b5095ce09992"},
+    "V164_v122_f080_l1.0": {"day_order_corr_with_V122": 0.686, "sha256_prefix": "6f9323d68a71"}
+  },
+  "reference": {
+    "V122": {"rolling": 0.56542, "validation": 0.75671, "public": 0.65173},
+    "public_noise_18days": 0.06,
+    "public_noise_30pct": 0.11
+  },
+  "verdict": "Failed on the leaderboard (0.58191 vs V122 0.65173, -0.070). Together with quiet 0.57023, rel20 0.57879, D1 0.60461 and the two-tower 0.63408, this is the fifth independent day-level candidate to finish below V122. The day-level factor line is closed; V122 remains the best record."
+}
