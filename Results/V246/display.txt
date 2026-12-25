@@ -1,0 +1,5 @@
+0/2
+Success Submission_V246_C_size.csv Complete · author: 江叶音符 · 18 seconds ago public score: 0.72225
+Success Submission_V246_B_degree.csv Complete · author: 江叶音符 · a minute ago public score: 0.69875
+Success Submission_V246_A_edge.csv Complete · author: 江叶音符 · 2 minutes ago public score: 0.70149
+Success Submission_V216_smooth_X.csv Complete · author: 江叶音符 · 2 days ago · description: V216 smooth X - daily turnover ranks, return frequencies and network stock scores. Train OOF calibration. public score: 0.70762

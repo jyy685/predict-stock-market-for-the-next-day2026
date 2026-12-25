@@ -1,0 +1,35 @@
+{
+  "locked": "2026-12-19T00:21:24.013542+08:00",
+  "method": "V171 mirror.mixed",
+  "file": "Submission_V172_mirror_residual.csv",
+  "signs": [
+    -1,
+    1,
+    -1
+  ],
+  "slope": 0.15,
+  "bounds": [
+    0.2,
+    0.8
+  ],
+  "fit": [
+    0,
+    249
+  ],
+  "limit": 1,
+  "hashes": {
+    "Results/V122/Submission_V122_tail_sync.csv": "5b06fcb3f88028b0399c18fc7071dbfe40170c74f063ed6d17450038f2a64031",
+    "Results/V122/manifest.json": "6881bb66c035eaf02a6b36cc978a5b659779d9d435cacda7dc5304fd80665178",
+    "Results/V172/train_features.csv": "0f1e0c7dce07535b30d99a2efe6134ac2b7f3de357f6f047aee0d547f399a8b2",
+    "Results/V172/replay.csv": "676e01c430132ed4b930ec542ab8bad3a8b79fc03609d329539a94ab445976f9",
+    "Results/V172/omission.csv": "18051aae2e768da20ab3d3feee67f2a4d091fc58d3d6c42bb92829c0706b4bf3",
+    "Results/V172/permutations.csv": "888a2fee633c0afc2bddea62ad9f71dcef872db97f722f63258aa398636fbe31",
+    "Results/V171/stress.csv": "9f33e0e71850fe4af8eaf200dbc80ae81753bca62f19332b0ffeec2fdb31b0e6",
+    "Results/V169/lock.csv": "ce9e9721073ca1d7414b71c1647e4307d14928a41cd9e04dcb1055fb028eae93",
+    "SourceCode/mirror_v169.py": "28314fd9e9ae03708f84fc780e4b244608c226f1189a67f29877414fcf5616d1",
+    "SourceCode/frozen_v172.py": "b8832f91a011c83c8089c66400a755c692e9109ff15055023ffcf0d58190209a",
+    "SourceCode/export_v172.py": "4c6905328610ac6f3f6e0a3c907ea02fb629b3f028cb725d38db006a06f7c459",
+    "SourceCode/features_v14.py": "480231f63afe56795d19ebc7a7c99bb35d27a3583604dd82d709770fe892df78",
+    "SourceCode/price_v14.py": "13f212ddcac9f8959b4bc5f1bc915113abf84e6115693d43cc6c256e0597d6ee"
+  }
+}

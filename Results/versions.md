@@ -207,3 +207,64 @@
 | [V161](V161/README.md) | 收盘位置能否区分高波动日的方向 | [目录](V161/) |
 | [V162](V162/README.md) | 纯市场收盘位置版的冻结与提交 | [目录](V162/) · [公榜 0.54272](V162/reported.csv) |
 | [V163](V163/README.md) | V156–V163　识别市场状态与跨期偏移 | [目录](V163/) |
+
+## V164–V173
+
+| 编号 | 研究问题或记录 | 目录与补充 |
+|---|---|---|
+| [V164](https://github.com/jyy685/predict-stock-market-for-the-next-day2026/commit/a89afc36109f5e70c6840b93f2cc45a771b0b44b) | 队友全特征扫描和财务因子融合 | 主分支 0.58191，quiet 0.57023 |
+| [V165](V165/README.md) | 条件随机化秩和能否识别方向 | [目录](V165/) |
+| [V166](V166/README.md) | 持续与反转股票的交易差异 | [目录](V166/) |
+| [V167](V167/README.md) | 分歧日和极端日的增量 | [目录](V167/) |
+| [V168](V168/README.md) | 秩和信号从哪里来 | [目录](V168/) |
+| [V169](V169/README.md) | 镜像后比较同幅度的上涨与下跌股票 | [目录](V169/) |
+| [V170](V170/README.md) | 价格镜像分数单独用于不同的市场阶段 | [目录](V170/) |
+| [V171](V171/README.md) | 给定当前市场强弱，哪些变化仍与次日相关 | [目录](V171/) |
+| [V172](V172/README.md) | 从条件秩和到分歧日价格路径修正 | [目录](V172/) · [公榜 0.65515](V172/reported.csv) |
+| [V173](V173/README.md) | 更换参照后检查其余六个候选 | [目录](V173/) |
+| [V174](V174/README.md) | 手册市场统计量与连续排序 | [公榜 0.69244](V174/reported.csv) |
+| [V175](V175/README.md) | 涨跌幅与换手率联合分布的奇偶分解 | [分窗对照](V175/scores.csv) |
+| [V176](V176/README.md) | 市场方向与集中度交互 | [方向](V176/direction.csv) |
+| [V177](V177/README.md) | V174 标准分乘以两倍当日上涨占比 | [公榜 0.66547](V177/reported.csv) |
+| [V178](V178/README.md) | 标准分正负与日期配对归因 | [复盘](V178/attribution.csv) |
+| [V179](V179/README.md) | V174 的换手组内离散度分解 | [目录](V179/) |
+| [V180](V180/README.md) | 同日参照与前缀残差对照 | [目录](V180/) |
+| [V181](V181/README.md) | 零涨跌与市场中位的双重距离 | [目录](V181/) |
+| [V182](V182/README.md) | 重复值众数和方向切换 | [目录](V182/) |
+| [V183](V183/README.md) | 跨期、极端和删股检验 | [目录](V183/) |
+| [V184](V184/README.md) | 只收缩偏移异常的日期 | [目录](V184/) |
+| [V185](V185/README.md) | 高换手尾部占比预警 | [目录](V185/) |
+| [V186](V186/README.md) | 事件阈值校正与整轮复盘 | [目录](V186/) |
+| [V187](V187/README.md) | 解析平均众数，减少成分变化造成的跳变 | [结果](V187/scores.csv) |
+| [V188](V188/README.md) | 保留 V174 的日序并处理个股同分 | [公榜 0.69550](V188/reported.csv) |
+| [V189](V189/README.md) | 众数市场层和相同的个股顺序 | [公榜 0.68447](V189/reported.csv) |
+| [V190](V190/README.md) | 近分日期允许个股交错的压力测试 | [结果](V190/stress.csv) |
+| [V191](V191/README.md) | 用原始量价统计量调整个股幅度 | [对照](V191/summary.csv) |
+| [V192](V192/README.md) | 限制中间个股的跨日影响 | [对照](V191/summary.csv) |
+| [V193](V193/README.md) | 用涨跌幅独特率区分调整方向 | [统计量](V193/prices.csv) |
+| [V194](V194/README.md) | V122 日均市场分调节个股两侧幅度 | [公榜 0.70292](V194/reported.csv) |
+| [V195](V195/README.md) | 组合和强基准压力测试 | [模拟](V195/stress.csv) |
+| [V196](V196/README.md) | 近分日期分歧与增量来源 | [分解表](V196/attribution.csv) |
+| [V197](V197/README.md) | 极端配对权重与敏感性 | [结果](V197/contribution.csv) |
+| [V198](V198/README.md) | 日均分和个股宽度分解 | [结果](V198/summary.csv) |
+| [V199](V199/README.md) | 事件预警与宽度压缩 | [结果](V199/summary.csv) |
+| [V200](V200/README.md) | 辅助市场分修正 | [结果](V200/summary.csv) |
+| [V201](V201/README.md) | 独特率按换手率分解 | [结果](V201/credit.csv) |
+| [V202](V202/README.md) | 日期稀疏抽样 | [结果](V202/stress.csv) |
+| [V203](V203/README.md) | 控制涨跌幅的重复值差异 | [结果](V203/summary.csv) |
+| [V204](V204/README.md) | 等权组合日均修正 | [结果](V204/summary.csv) |
+| [V205](V205/README.md) | 连续增强辅助方向 | [结果](V205/summary.csv) |
+| [V206](V206/README.md) | 独立复算和打乱换手对照 | [结果](V206/audit.csv) |
+| [V207](V207/README.md) | 参考期与滑动窗口复盘 | [结果](V207/rolling.csv) |
+| [V208](V208/README.md) | 字典 42 个公司特征与 42 个网络特征 | [结果](V208/columns.csv) |
+| [V209](V209/README.md) | 固定 V205 分数重排个股 | [结果](V209/summary.csv) |
+| [V210](V210/README.md) | 负方向编码及年报列 | [结果](V210/summary.csv) |
+| [V211](V211/README.md) | 网络日度修正与自身对照 | [结果](V211/summary.csv) |
+| [V212](V212/README.md) | 公司日度修正与年报动态 | [结果](V212/summary.csv) |
+| [V213](V213/README.md) | 按日训练上涨下跌专家 | [结果](V213/summary.csv) |
+| [V214](V214/README.md) | 按日居中的岭回归 | [结果](V214/summary.csv) |
+| [V215](V215/README.md) | 控制量价后的网络差异 | [结果](V215/summary.csv) |
+| [V216](V216/README.md) | 原市场分和条件独特率调整 | [结果](V216/summary.csv) |
+| [V217](V217/README.md) | 有条件使用字典个股排名 | [结果](V217/summary.csv) |
+| [V218](V218/README.md) | 邻居排名及双基准核验 | [结果](V218/audit.csv) |
+| [V219](V219/README.md) | 单日函数与字典研究总结 | [结果](V219/replay.csv) |

@@ -1,0 +1,4 @@
+time_approx_BJT,file,status,author,validation,public_score,vs_V216,before,after,selection,sha256
+2026-12-21 21:09,Submission_V233_wave.csv,Complete,江叶音符,0.7265395580520682,0.70637,-0.00125,3,2,0/2,0d35f033304de41cdc61548cbbdf8be416fa3cacfb35c364c32454ab6d328064
+2026-12-21 21:11,Submission_V233_zero_trio.csv,Complete,江叶音符,0.7134169772040748,0.69661,-0.01101,2,1,0/2,8afe0b1dbfa3c7551f48582067fac80c0cd8c202805dd4c379511c2829aa5099
+2026-12-21 21:12,Submission_V230_half_degree.csv,Complete,江叶音符,0.7188905209124707,0.70705,-0.00057,1,0,0/2,ffe2506bf6324ebeccd01660dccce7bdb8d475cd3646dcd0bcc1437bbe729a4a

@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-19T00:48:58.925887+08:00",
+  "file": "Submission_V174_turnover_rank.csv",
+  "train": [
+    0,
+    249
+  ],
+  "method": {
+    "mu": 0.42556679128592484,
+    "sd": 0.06286392235638853,
+    "model": "sigmoid((mu-S)/(4 sd))"
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "Results\\V174\\protocol.md": "a737ad03be4b42cda9032e1e21729bf4f323b43a2b25124f842bb93e3123db22",
+    "Results\\V174\\history.csv": "a9e319fe3f03cf436bd3e082be79f287b43d86e4e375e96ea79d129caf81d8cd",
+    "Results\\V174\\replay.csv": "f1d95fd723c2290ff170bb1a4ba7c5fbe7e12384e4ad2d5a3ac79cec75e31c52"
+  }
+}

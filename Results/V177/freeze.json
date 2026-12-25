@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-19T00:55:17.201845+08:00",
+  "file": "Submission_V177_turnover_breadth.csv",
+  "train": [
+    0,
+    249
+  ],
+  "method": {
+    "mu": 0.42556679128592484,
+    "sd": 0.06286392235638853,
+    "model": "sigmoid(2*b*(mu-S)/(4*sd))"
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\direction_v177.py": "8ccb692f6f05ea5712c8099d7f17d939337925956852afd1a84c1f26ed48b132",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "Results\\V174\\freeze.json": "488638bb777a9d232f6480ce7b3aa6f840d01f303212575ed6aac62e36be661f",
+    "Results\\V177\\audit.csv": "ebfbc323384b46e6539cb139641bfa6e6235330f7874389fcebb08f78a333c6a",
+    "Results\\V177\\protocol.md": "c5e2013bc3361a41e1bc15f4eeff4af498b5b3b2a01f0b52f481358f9adec989",
+    "Results\\V177\\resample.csv": "9e08a8d603a09ab7ec371e93fba3282b33d8e74f57017f0d6e8439cfd344b00c",
+    "Results\\V177\\pools.csv": "3b7db5e5dca039392ee773b82acba75d205d7fe863ffe1aca9e25dfaa1466ad6",
+    "Results\\V176\\rolling.csv": "3dcf5896c80ec9afce4e806c11a3a7f720aedf1fb243f181295782e77f3acc54"
+  }
+}

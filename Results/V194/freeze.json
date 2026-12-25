@@ -1,0 +1,43 @@
+{
+  "time": "2026-12-19T15:28:09.103029+08:00",
+  "file": "Submission_V194_asymmetric_stock.csv",
+  "train": [
+    0,
+    249
+  ],
+  "method": {
+    "k": 2,
+    "market": "V174",
+    "m": "tanh(mean(raw_122))",
+    "rank": "V188",
+    "mapping": {
+      "slope": 0.3085350814953046,
+      "intercept": -0.07486070022420475
+    },
+    "center": {
+      "market": "V174",
+      "within": "V172 centered ranks (V19 order)",
+      "eps": 1e-07,
+      "mu": -0.42556679128592484,
+      "sd": 0.06286392235638853
+    }
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\publish_v194.py": "4250dfe526b7df208643563029ce1b4fb3911866ee76d6134bc1dc3a4e196512",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "SourceCode\\confidence_v191.py": "e1046747c8a0a3ca95cb30f80b8b8f10f8f29eaee02de4cfcecb703029109278",
+    "SourceCode\\asymmetric_v194.py": "c3d4b940ec75b49b1cc1b9a7f59c7531ad976e22a4fec1be69b354d3bdcd935e",
+    "SourceCode\\stress_v195.py": "71162554d8c9a60e8ea3456396cb25258c2ef5d16c0dfdd3c006b87a8da4449e",
+    "Results\\V194\\audit.csv": "33f1ea12f52669e7f0ff759e9d5ab9e86fb7d8eb5717ea36598bd130c44a954c",
+    "Results\\V194\\protocol.md": "145123e81e19cd5f81b69095e21dd0dafeea737867da29b0b75fc72728f1c55d",
+    "Results\\V194\\summary.csv": "472237b8ffbe72320817da99344ff58bfd5a84fcc164c99831c9dc11aa32d27e",
+    "Results\\V194\\windows.csv": "ffbffe8fa63fd440b01e5487f67457d36c7ef2c07ddec931f689a81180b99c61",
+    "Results\\V195\\stress.csv": "1a5d5cc729aa06127037f2e480bf827c1a455f5efc84c7b5be61fe43c3db74f6",
+    "Results\\V122\\Submission_V122_tail_sync.csv": "5b06fcb3f88028b0399c18fc7071dbfe40170c74f063ed6d17450038f2a64031",
+    "Results\\V188\\Submission_V188_market_stock_order.csv": "f8195718d7277b5c7fdf5d8ca6fcbaf38f3dda03dd8bdfdb7cc86da2deb16170",
+    "Results\\V188\\freeze.json": "88e8074f1086a9f16cfff241e9008fc5b374f43413dffaeff1e2dc1112b4f438",
+    "Results\\V122\\manifest.json": "6881bb66c035eaf02a6b36cc978a5b659779d9d435cacda7dc5304fd80665178",
+    "Results\\V188\\manifest.json": "01375b0a37a6e53c4f1be2c8f476e0780afd49a6274e1e63db43134d64a290b3",
+    "Results\\V193\\protocol.md": "683d7f28ba2bb59773ed62fea692b29afc421ea9de33aec45dd542ec7ce735b7"
+  }
+}

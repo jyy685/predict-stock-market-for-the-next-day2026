@@ -1,0 +1,32 @@
+{
+  "time": "2026-12-19T15:04:37.767043+08:00",
+  "file": "Submission_V189_modal_stock_order.csv",
+  "train": [
+    0,
+    249
+  ],
+  "method": {
+    "market": "thin90",
+    "within": "V172 centered ranks (V19 order)",
+    "eps": 1e-07,
+    "mu": -0.3864794172956119,
+    "sd": 0.08833510655678037
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\publish_v189.py": "3971ea9bbb6aeeaf4e20db53b637295872bdff0f3162c9471964de985cea1412",
+    "SourceCode\\ties_v188.py": "9e1910ef542cfaa26c02afef0c6ff682c1685ce161fd5ee1897d6fb948735fc2",
+    "SourceCode\\modal_v187.py": "e6d82702078f6840db3c6b395635c1fbaf2727f4e83e38aebc9fa275ab2b2d28",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "Results\\V187\\protocol.md": "204b74143c718ef209b48df0d36fbdad0294cfa4234184379ab92c066da4b094",
+    "Results\\V187\\daily.csv": "5792bc931c90cd634d68a6a3f54ce5563eb41af0287aeb91b5a1c71464da0c19",
+    "Results\\V187\\scores.csv": "cb59fa756e204295b84bc62c9dc9827c908aa7c79ee2b7a99a5a26307ed8be80",
+    "Results\\V188\\summary.csv": "a972762e7feec6a7fd83f90a393763fe30c8456c579bc308ff90c0979815aff9",
+    "Results\\V189\\audit.csv": "289e6194f4c2fc6c2ef74faf5d4cb79a00a5581dce721f72311925ff955ff82a",
+    "Results\\V174\\Submission_V174_turnover_rank.csv": "a99f17b83fea46088131d75176a87ceaae9e3b34f27bcd02c4ffcd78dece1b89",
+    "Results\\V172\\Submission_V172_mirror_residual.csv": "44c6e261a867f1af5c4d8b62bd92b2f575c61887c0946ea99e98ead11e706710",
+    "Results\\V172\\freeze.json": "94aecd67feb36f950c306cd0c3b3f03018e12b48b4479055b97d29b3cac967a6",
+    "Results\\V172\\manifest.json": "ff850d8445982bf9066eca70e27fb6fea09bbbac49735a65c8e6506afced4d71",
+    "Results\\V174\\freeze.json": "488638bb777a9d232f6480ce7b3aa6f840d01f303212575ed6aac62e36be661f",
+    "Results\\V174\\manifest.json": "3e7e6288ff603ae75eba812bb370a568905cfe583a597533f5cc3683a7e4f213"
+  }
+}

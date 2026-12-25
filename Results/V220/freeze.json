@@ -1,0 +1,46 @@
+{
+  "time": "2026-12-20T12:35:15.253349+08:00",
+  "train": [
+    0,
+    249
+  ],
+  "mapping_train": [
+    100,
+    248
+  ],
+  "history": [
+    0,
+    48
+  ],
+  "aux": {
+    "slope": 0.3085350814953046,
+    "intercept": -0.07486070022420475
+  },
+  "methods": {
+    "smooth_X": {
+      "file": "Submission_V216_smooth_X.csv",
+      "intercept": 0.7744645631107658,
+      "slope": 2.2897094994541036
+    },
+    "scale50": {
+      "file": "Submission_V220_scale50.csv",
+      "intercept": 0.8436006404226901,
+      "slope": 4.812875996585397
+    }
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\publish_v220.py": "40c5c9e548838f7fd5ab51c0c1845975fdae925b0ac8e78f3992411c3809ba4a",
+    "SourceCode\\compare_v220.py": "a0ce07b3fb546b0676f309f7e8784f90b7fbfd1bd9c1d85c4e224487c4045272",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "SourceCode\\score_day_v216.py": "d76ef6522a28832147e312d770b8f72f922aa1deafd55d7c48d1aa07d44616ef",
+    "Results\\V219\\reference.csv": "6e54ba94baa472eb4d6115a566d88684e2fb7518fa8d4ddc2626795e64260246",
+    "Results\\V122\\manifest.json": "6881bb66c035eaf02a6b36cc978a5b659779d9d435cacda7dc5304fd80665178",
+    "Results\\V122\\Submission_V122_tail_sync.csv": "5b06fcb3f88028b0399c18fc7071dbfe40170c74f063ed6d17450038f2a64031",
+    "Results\\V219\\replay.csv": "3694ca174178b3967647c97ad3745dafb035966e385be48fb0575b55dfde9ad8",
+    "Results\\V220\\mapping.csv": "5962f9e4c6b9129efaa5585ee1805698196b77dde0d75084c3b72f624ac0fc85",
+    "Results\\V220\\windows.csv": "e5f7ac4854a34f5e2befc90ffd2df074da345f64134a813830933b5ff3228010",
+    "Results\\V220\\stress.csv": "5bf9ef91ac237dee947fa44dc65c3bd1bd5fcce6703875a93f01a11ae539928a",
+    "Results\\V220\\decision.md": "5fab0c012055a372c5401e544ccaa95d158efffd454d4cc9066b7eedbd0ff3e2",
+    "Results\\V220\\protocol.md": "d972570de22fb16ff6434dd4c8d9751668584d3c1cc1c5e0d058b5a07ebbc93f"
+  }
+}

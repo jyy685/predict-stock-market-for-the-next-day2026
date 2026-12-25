@@ -1,0 +1,46 @@
+{
+  "time": "2026-12-21T01:31:36.189933+08:00",
+  "train": [
+    0,
+    249
+  ],
+  "mapping_train": [
+    100,
+    248
+  ],
+  "history": [
+    0,
+    48
+  ],
+  "aux": {
+    "slope": 0.3085350814953046,
+    "intercept": -0.07486070022420475
+  },
+  "methods": {
+    "wing": {
+      "file": "Submission_V223_wing.csv",
+      "intercept": -0.22905919023696164,
+      "slope": 4.385915571647234
+    }
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\publish_v223.py": "75ac267a49f0019e03cf876fa18bb94d18718e882d4f40037b800e57caab64d5",
+    "SourceCode\\eval_v223.py": "a66d89dc08c699476441fa6277e944867f5418d3078efffa6cc5a5386c10a6e0",
+    "SourceCode\\replay_v223.py": "a3b8eff6c479d15ef63dc2636fc378c2bd4f53c0c5d6e5f75e411a13148006c5",
+    "SourceCode\\states_v222.py": "cc15226748b54cfd3cb9826261d1bca27a0f58045f34611c13ddc1be9a3912ee",
+    "SourceCode\\collisions_v221.py": "e9baaa5cc6cb6ef75a0d56453e73c82d5d48023859483a36614cc2da053a2bf7",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "SourceCode\\score_day_v216.py": "d76ef6522a28832147e312d770b8f72f922aa1deafd55d7c48d1aa07d44616ef",
+    "Results\\V219\\reference.csv": "6e54ba94baa472eb4d6115a566d88684e2fb7518fa8d4ddc2626795e64260246",
+    "Results\\V122\\manifest.json": "6881bb66c035eaf02a6b36cc978a5b659779d9d435cacda7dc5304fd80665178",
+    "Results\\V122\\Submission_V122_tail_sync.csv": "5b06fcb3f88028b0399c18fc7071dbfe40170c74f063ed6d17450038f2a64031",
+    "Results\\V219\\replay.csv": "3694ca174178b3967647c97ad3745dafb035966e385be48fb0575b55dfde9ad8",
+    "Results\\V223\\reference.csv": "ddb2336ad2a4845f93f4b64527c0cd4ca1de11a11a7202e5834e8f6c25bad662",
+    "Results\\V223\\replay.csv": "0a53a960db1c623de2c2a5c1f1adf00da31b8868ce826f7377ee4ad3acd95f87",
+    "Results\\V223\\mapping.csv": "707a514c943b489bbdf8e441fd3d8ab2e3a1e2907cc8697a437f2fc730e19b78",
+    "Results\\V223\\windows.csv": "a013cbcc41788648974cd9ca0d40d9bb7565acc15f83a82da209537d742ffeda",
+    "Results\\V223\\stress.csv": "84dde4f9dc6fcc631769dbe29626a0bfded051676b27e88464d66e27f90172fa",
+    "Results\\V223\\decision.md": "b8aa529e2470ee185d394ba9d615d9ca906b0fc880e7861e21fff414f54e992b",
+    "Results\\V223\\protocol.md": "b616de62146178a2d626955e62c7bd57daeec9b934099a8ab4575cdf24a5cf7a"
+  }
+}

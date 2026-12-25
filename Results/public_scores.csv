@@ -22,3 +22,11 @@ V73,0.64644,Train,0.56128,0.75824,Results/V73/reported.csv
 V121,0.63977,Train,0.56790,0.76112,Results/V121/reported.csv
 V122,0.65173,Train,0.56542,0.75671,Results/V122/reported.csv
 V162,0.54272,Train,0.58263,0.75059,Results/V162/reported.csv
+quiet,0.57023,队友提交，参见主分支,,,https://github.com/jyy685/predict-stock-market-for-the-next-day2026/commit/a89afc36109f5e70c6840b93f2cc45a771b0b44b
+V164,0.58191,队友提交，含验证期参考分位和测试期标准化,,,https://github.com/jyy685/predict-stock-market-for-the-next-day2026/commit/a89afc36109f5e70c6840b93f2cc45a771b0b44b
+V172,0.65515,Train,0.56856,0.75928,Results/V172/reported.csv
+V174,0.69244,Train,0.53261,0.68087,Results/V174/reported.csv
+V177,0.66547,Train,0.53940,0.76413,Results/V177/reported.csv
+V188,0.69550,Train,0.53320,0.68255,Results/V188/reported.csv
+V189,0.68447,Train,0.53724,0.77467,Results/V189/reported.csv
+V194,0.70292,Train,0.54063,0.68854,Results/V194/reported.csv

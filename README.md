@@ -1,12 +1,36 @@
 # 股票次日涨跌预测
 
+2026-12-20 仅本地更新至 [V219](Results/V219/README.md)。已复算 84 列字典，保留原有个股排序。[V216](Results/V216/README.md) 作为日度修正候选。公榜记录仍为 V194 0.70292，本轮未提交。
+
+2026-12-19 仅本地更新至 [V207](Results/V207/README.md)。公榜记录仍为 [V194 0.70292](Results/V194/reported.csv)。本地优先 [V205 连续版](Results/V205/README.md)，保留 V204 对照，未提交。
+
+## 截至 V196 · 2026-12-19 15:29
+
+**[V194 公榜 0.70292](Results/V194/README.md)**，比 V188 高 0.00742，第 6。今日机会已用完。[正式文件](Results/V194/Submission_V194_asymmetric_stock.csv) · [研究复盘](Results/V196/README.md) · [31 条成绩](Results/public_scores.csv)
+
 南京大学《社会经济网络》期末项目。使用截至预测日收盘可见的个股和经济网络信息，预测下一市场交易日上涨的概率。比赛使用整体 ROC-AUC，实验同时报告日均 AUC，用于检查同日个股排序。
 
-## 截至 V163 的结果 · 2026-12-17
+## 截至 V190 · 2026-12-19 下午
+
+**[V188 公榜 0.69550](Results/V188/reported.csv)**，第 6 名。V174 决定日期先后，V19 区分同日个股。[正式文件](Results/V188/Submission_V188_market_stock_order.csv) · [工作记录和下一步](Results/V190/README.md) · [30 条回执台账](Results/public_scores.csv)
+
+## V179–186 历史研究 · 2026-12-19
+
+[跨期偏移与极端方向](Results/V186/README.md) · [诊断图](Results/V186/diagnostics.png)。保留 V174 基准，未提交。
+
+## 截至 V178 的结果 · 2026-12-19
+
+**[V174](Results/V174/README.md) 公榜 0.69244**，较 V172 提高 0.03729。保留手册单变量的连续排序。另一个方向交互方案 [V177](Results/V177/README.md) 为 0.66547。[研究结论与接续](Results/V178/README.md) · [成绩台账](Results/public_scores.csv) · [V174 文件](Results/V174/Submission_V174_turnover_rank.csv)
+
+## 截至 V173 的结果 · 2026-12-19
+
+**[V172](Results/V172/README.md) 公榜 0.65515**，相对 V122 提高 0.00342。保留个股顺序，只在分歧日叠加三个条件交易信号。[回执](Results/V172/reported.csv) · [预测文件](Results/V172/Submission_V172_mirror_residual.csv) · [完整成绩](Results/public_scores.csv) · [V173 剩余候选审查](Results/V173/README.md)。
+
+## V163 阶段记录 · 2026-12-17
 
 **公榜最高 [V122 同行同步差](Results/V122/README.md) 为 0.65173**，比 V73 高 0.00529。最近一次 [V162 纯市场模型](Results/V162/README.md) 为 0.54272。V163 复核了这次落差，没有新增提交。
 
-[结果总览](Results/README.md) · [逐版研究索引](Results/versions.md) · [23 条公榜记录](Results/public_scores.csv) · [V122 提交文件](Results/V122/Submission_V122_tail_sync.csv) · [V163 复盘](Results/V163/README.md) · [接续说明](实验记录与接续说明.md)
+[结果总览](Results/README.md) · [逐版研究索引](Results/versions.md) · [公榜记录](Results/public_scores.csv) · [V122 提交文件](Results/V122/Submission_V122_tail_sync.csv) · [V163 复盘](Results/V163/README.md) · [接续说明](实验记录与接续说明.md)
 
 | 关注点 | 阅读入口 |
 |---|---|

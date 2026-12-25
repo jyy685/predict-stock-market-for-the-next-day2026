@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-22T09:16:33.015184+08:00",
+  "lock": "35ef9465ca5973788ed793816067a6260ce09eccb144b65b20243ceb7f8914cc",
+  "files": {
+    "Submission_V246_A_edge.csv": "803212b1e53e5e9a670f3277ac7400b83807abb8d931b307f281b8e832478393",
+    "Submission_V246_B_degree.csv": "bf9d8a2887cbcf17292f953502e8b0877bd4fa3e64c0855fc3cea19a637930ae",
+    "Submission_V246_C_size.csv": "a02489e2bb2aa253105373a3679a598e91b5b1aae8abcb82efd0e674d534e0a3"
+  },
+  "rows": 57138,
+  "previous": 57,
+  "V216_replay": true
+}

@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-21T21:09:01.514311+08:00",
+  "original": "82f1c14fdc6faa8aafd9ee770579285fa48c3e2fb0b60914dc08f2a1a76e28ca",
+  "freeze": "6fc14047e01e0269271b8d7ae774001ff4133ee6534911a5b2480d2a67017fb2",
+  "correction": "50172d53e2c6167b148e57b841acaa7a168b23a983aafecd4b2c142d0d2ecbeb",
+  "before": "assert np.isfinite(a.values).all()",
+  "after": "assert a.sample_id.notna().all() and np.isfinite(a.drop(columns='sample_id').to_numpy(float)).all()"
+}

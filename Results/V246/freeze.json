@@ -1,0 +1,59 @@
+{
+  "time": "2026-12-22T09:16:24.393749+08:00",
+  "train": [
+    0,
+    249
+  ],
+  "reference": [
+    0,
+    48
+  ],
+  "spread": [
+    0,
+    248
+  ],
+  "mapping": [
+    100,
+    248
+  ],
+  "methods": {
+    "V216": {
+      "file": "Submission_V216_smooth_X.csv",
+      "intercept": 0.7744645631107658,
+      "slope": 2.2897094994541036
+    },
+    "net": {
+      "intercept": -0.2542687448981927,
+      "slope": 2.415659135416141,
+      "file": "Submission_V246_A_edge.csv"
+    },
+    "degree": {
+      "intercept": -0.23162851586227026,
+      "slope": 4.427985968135463,
+      "file": "Submission_V246_B_degree.csv"
+    },
+    "size": {
+      "intercept": -0.24487633226363534,
+      "slope": 4.8533352297997086,
+      "file": "Submission_V246_C_size.csv"
+    }
+  },
+  "aux": {
+    "slope": 0.3085350814953046,
+    "intercept": -0.07486070022420475
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\close_v246.py": "111dc05a7c9154a79d87794c39d534afa117e6289e0237afd74910cf142cea94",
+    "Results\\V122\\Submission_V122_tail_sync.csv": "5b06fcb3f88028b0399c18fc7071dbfe40170c74f063ed6d17450038f2a64031",
+    "Results\\V122\\manifest.json": "6881bb66c035eaf02a6b36cc978a5b659779d9d435cacda7dc5304fd80665178",
+    "SourceCode\\features_v14.py": "480231f63afe56795d19ebc7a7c99bb35d27a3583604dd82d709770fe892df78",
+    "SourceCode\\price_v14.py": "13f212ddcac9f8959b4bc5f1bc915113abf84e6115693d43cc6c256e0597d6ee",
+    "SourceCode\\candle_range.py": "5830f98bc6478f80078fa418c5593046fdedc173d30139385d1c0efac9a16536",
+    "SourceCode\\score_day_v216.py": "d76ef6522a28832147e312d770b8f72f922aa1deafd55d7c48d1aa07d44616ef",
+    "SourceCode\\final_market.py": "ef065b9aafe50b418ff57f92803bfe068d6492878841a34e4f1a8332f8739c81",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "Results\\V246\\decision.md": "1eb45471cbadb7dcecc4b3cd2d55ed6119739068bcbfcfe025c7aa3b5805397b",
+    "Results\\V246\\history.csv": "dc73c00142e33662dcfab216f235838a5211dfbbf8d7ec7d02d62d7de2e375d5",
+    "Results\\V246\\replay.csv": "671568f88a8b951b29afff363334ed52e9cfefc442ca41a10a916f0d78a92e3c"
+  }
+}

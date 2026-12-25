@@ -1,0 +1,64 @@
+{
+  "time": "2026-12-21T21:08:19.043696+08:00",
+  "train": [
+    0,
+    249
+  ],
+  "mapping_train": [
+    100,
+    248
+  ],
+  "history": [
+    0,
+    48
+  ],
+  "spread": [
+    0,
+    248
+  ],
+  "aux": {
+    "slope": 0.3085350814953046,
+    "intercept": -0.07486070022420475
+  },
+  "methods": {
+    "wave": {
+      "file": "Submission_V233_wave.csv",
+      "intercept": -0.23875974448417983,
+      "slope": 4.902023745353829
+    },
+    "zero_trio": {
+      "file": "Submission_V233_zero_trio.csv",
+      "intercept": -0.2311489107788164,
+      "slope": 4.801601119106847
+    },
+    "V230": {
+      "file": "Submission_V230_half_degree.csv",
+      "intercept": -0.24046376247093615,
+      "slope": 4.52929616771818
+    }
+  },
+  "hashes": {
+    "D:\\南大课程相关\\大三上\\社会经济网络\\predict-stock-market-for-the-next-day2026\\SourceCode\\publish_v234.py": "82f1c14fdc6faa8aafd9ee770579285fa48c3e2fb0b60914dc08f2a1a76e28ca",
+    "Results\\V122\\manifest.json": "6881bb66c035eaf02a6b36cc978a5b659779d9d435cacda7dc5304fd80665178",
+    "Results\\V122\\Submission_V122_tail_sync.csv": "5b06fcb3f88028b0399c18fc7071dbfe40170c74f063ed6d17450038f2a64031",
+    "Results\\V234\\history.csv": "f14f9b8a9941da3aee925b1eeaddf1f109ca58e7411340580abc517ec3f615cb",
+    "Results\\V234\\decision.md": "e1008d769d68b3d335241ab912ceee10e8721f94a54bc87286600692ab2ff0f5",
+    "Results\\V234\\replay.csv": "7f9c16f49653d14a23e36f1cb7aa02b4f7faac78d2986bc5eba1b8469c616cf4",
+    "SourceCode\\day_v234.py": "13821d9c8a51248fb24d909c7bff305812262ec009ff131383452a8b52bbe981",
+    "SourceCode\\features_v14.py": "480231f63afe56795d19ebc7a7c99bb35d27a3583604dd82d709770fe892df78",
+    "SourceCode\\price_v14.py": "13f212ddcac9f8959b4bc5f1bc915113abf84e6115693d43cc6c256e0597d6ee",
+    "SourceCode\\candle_range.py": "5830f98bc6478f80078fa418c5593046fdedc173d30139385d1c0efac9a16536",
+    "SourceCode\\event_v96.py": "a3d83f941f88e82fbe7e821b8f193d77c90f0210638f859a78368a7e9ffb802e",
+    "SourceCode\\score_day_v216.py": "d76ef6522a28832147e312d770b8f72f922aa1deafd55d7c48d1aa07d44616ef",
+    "SourceCode\\manual_v174.py": "b7dbb409653e4c57231d88c92d759f5ab5f1613ad42fa0a548232ab1034a5cb6",
+    "SourceCode\\groups_v231.py": "63cdd10d0838967b70f128f903cf90ea17f7a12fd5b1245b8ca2ad3c2a74183e",
+    "SourceCode\\lead_v232.py": "3996184c216dcde13a5f4414512ef94dfdda5686b8525437a8081c7c8715c817",
+    "SourceCode\\eval_v233.py": "1afdfcc018386748d5780c716e5af481208963c4172c5c3527db69bae1aac8ab",
+    "Results\\V233\\mapping.csv": "3757666f971467c1ce961a45bee8e4ac8012be6e916cf42fdfcb70d956ade352",
+    "Results\\V233\\windows.csv": "f432f3a4674b5286ea96e4495b7c9f1292011d873d74f877e68761b9d0b3d8bc",
+    "Results\\V233\\lock.md": "c54812a4bdb11dd0d1b3f5fd1e5101bdecad11db686d6dc6d308f8ddf7823fa4",
+    "Results\\V233\\stress.csv": "250477e6b5927c91f60377d5407eb1d58db706484ced78fb5df04148b6561a41",
+    "Results\\V233\\summary.csv": "760da97574eb66aab64905d281373d69dba417ce1bdb01009c5fb22da1d251d4",
+    "Results\\V231\\protocol.md": "e37d69e4bd1f076cfee245bb1128d349993b9bcc1854df8056e51ea8f81bfafc"
+  }
+}

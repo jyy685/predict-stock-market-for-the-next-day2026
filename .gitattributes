@@ -49,3 +49,15 @@ Results/rules_20261215/** -text
 experiments/*_v2[7-9].json -text
 experiments/*_v3[0-7].json -text
 Results/public_scores.csv text eol=lf
+
+# Preserve V165-V246 file hashes and original line endings, as for V27-V163.
+Results/V16[5-9]/** -text
+Results/V1[7-9][0-9]/** -text
+Results/V2[0-3][0-9]/** -text
+Results/V24[0-6]/** -text
+SourceCode/*_v16[5-9].py -text
+SourceCode/*_v1[7-9][0-9].py -text
+SourceCode/*_v2[0-3][0-9].py -text
+SourceCode/*_v24[0-6].py -text
+SourceCode/v24[0-6]_*.py -text
+SourceCode/final_market.py -text

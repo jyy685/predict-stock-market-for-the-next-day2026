@@ -1,0 +1,17 @@
+bucket,agree,size,mean,tag
+0,False,771,0.48119325551232167,early
+0,True,744,0.5497311827956989,early
+1,False,749,0.4819759679572764,early
+1,True,783,0.565772669220945,early
+2,False,738,0.44986449864498645,early
+2,True,742,0.5660377358490566,early
+3,False,730,0.4849315068493151,early
+3,True,732,0.5628415300546448,early
+0,False,7,0.5714285714285714,validation
+0,True,7,0.5714285714285714,validation
+1,False,4,0.25,validation
+1,True,5,0.2,validation
+2,False,2,0.0,validation
+2,True,2,0.5,validation
+3,False,5,0.6,validation
+3,True,8,1.0,validation
